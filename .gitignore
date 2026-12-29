@@ -1,0 +1,8 @@
+Saved/
+Binaries/
+DerivedDataCache/
+Intermediate/
+.vs/
+*.sln
+StagedBuilds/
+/Builds/

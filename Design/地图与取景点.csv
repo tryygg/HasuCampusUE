@@ -1,0 +1,522 @@
+﻿地点,用途,页码,卡位,顺序,关卡,定位标签,坐标 X（厘米）,坐标 Y（厘米）,定位点 Z（厘米）,朝向 Yaw（度）,俯仰 Pitch（度）,说明
+莲之空女学院,默认入口,,,0,L_campus,Postmark_main,-300,3800,97.0,-90.0,8.021,main
+正入口,地图入口,3,6,1,L_campus,Postmark_dormEntry,-34639.5,23706.833,-1484.0,-113.199,1.432,宿舍台阶前
+操场直道,地图入口,2,6,2,L_campus,Postmark_track,-14700,1800,-1438.0,-14.37,-6.303,体育馆旁
+部室棟 · 楼门,地图入口,2,8,3,L_campus,Postmark_clubEntry,-16600,9200,-1255.0,90.0,2.578,台阶上方
+屋顶 · 藤架与花坛,地图入口,1,6,4,L_campus,Postmark_pergola,-1000.5,-1899.0,1546.0,-115.21,-6.875,长椅和花坛
+蓮ノ湖 · 栈桥,地图入口,2,9,5,L_campus,Postmark_pier,-18422.0,-9370.0,-1793.0,-95.73,-5.73,木桥尽头
+蓮ノ湖 · 南岸,地图入口,2,10,6,L_campus,Postmark_shore,-19300,-8600,-1808.0,-74.53,-5.73,水畔林荫路
+校舍后草坪,地图入口,1,7,7,L_campus,Postmark_lawn,-1500,-4360.0,99.0,-8.64,-2.292,树荫小径
+校舍后方 · 物置,地图入口,1,8,8,L_campus,Postmark_shed,2600,-4400,96.0,-108.908,0.859,园艺小屋
+日本庭园,地图入口,2,12,9,L_campus,Postmark_teahouse,-23620.0,-3360.0,-1435.0,10.268,-3.438,茶室与朱桥
+音乐堂门廊,地图入口,3,1,10,L_campus,Postmark_recital,-10360.0,7551.0,-1045.0,126.073,-3.151,大厅外
+体育馆架空层,地图入口,3,2,11,L_campus,Postmark_arcade,-11100,2599.0,-1435.0,165.091,2.292,回廊与立柱
+校舍连廊,地图入口,1,5,12,L_campus,Postmark_gallery,-2447.4,-2080.3,165.0,165.0,-18.335,长阶与树荫
+食堂露台,地图入口,3,4,13,L_campus,Postmark_terrace,-5890.0,890.0,-672.0,-107.189,6.303,面向学园
+校舍正入口,地图入口,1,2,14,L_campus,Postmark_porch,124.0,-830.0,96.0,-92.005,14.324,踏上石阶
+屋顶花园,地图入口,1,4,15,L_campus,Postmark_garden,-207.5,-2178.5,1546.0,-156.463,-7.448,校舍天台
+樱花道,地图入口,1,1,16,L_campus,Postmark_avenue,-300,3800,97.0,-90.0,8.021,从正门出发
+中庭,地图入口,1,9,17,L_campus,Postmark_court,-3440.0,2850.0,-223.0,-91.719,2.865,学园祭摊位
+校舍前广场,地图入口,1,3,18,L_campus,Postmark_square,-1300,200,88.0,-54.477,14.897,钟楼前方
+食堂,地图入口,3,3,19,L_campus,Postmark_food,-5200,1500,-459.0,-134.691,5.73,门前空地
+音乐堂,地图入口,2,5,20,L_campus,Postmark_hall,-10830.0,9045.0,-1128.0,-70.749,8.021,彩带装饰的入口
+体育馆,地图入口,3,10,21,L_campus,Postmark_gym,-9050.0,3450.0,-697.0,-133.545,8.021,运动场外侧
+野外舞台,地图入口,2,3,22,L_campus,Postmark_stage,-5850.0,10660.0,-697.0,153.69,2.292,限时樱花装置
+摊位主街,地图入口,2,4,23,L_campus,Postmark_market,-6160.0,7300,-697.0,-92.865,0.917,学园祭
+部室棟,地图入口,2,7,24,L_campus,Postmark_club,-16200,7200,-1438.0,81.314,5.157,红砖楼前
+正门公交站,地图入口,1,12,25,L_campus,Postmark_bus,-1900,8130.0,96.0,13.132,0.573,通往金泽
+寮 · 门前坡道,地图入口,2,11,26,L_campus,Postmark_trail,-30352.296,25218.252,-1707.0,-28.226,2.865,沿湖上坡
+寮 · 正门前,地图入口,3,7,27,L_campus,Postmark_dormGate,-31956.947,26158.34,-1508.0,169.406,3.438,回寮的路
+上山路 · 山下,地图入口,3,8,28,L_campus,Postmark_hill,-15786.464,17289.373,-2430.0,26.258,2.292,公交车道
+上山路 · 坡道,地图入口,3,9,29,L_campus,Postmark_slope,-5107.342,18735.214,-1011.0,-72.144,2.292,沿路上山
+寮前庭 · 喷泉,地图入口,3,5,30,L_campus,Postmark_fountain,-33720.355,25749.961,-1488.0,-113.199,1.432,宿舍小院
+停车场,地图入口,1,10,31,L_campus,Postmark_parking,5200,3000,329.0,10.268,1.146,音乐堂旁
+第二音乐堂,地图入口,1,11,32,L_campus,Postmark_hall2,13300,3100,329.0,8.549,6.875,八重咲入口方向
+操场主舞台,地图入口,2,1,33,L_campus,Postmark_live,-16050.0,2120.0,-1438.0,-165.401,6.303,按 E 切换布景
+舞台后台,地图入口,2,2,34,L_campus,Postmark_backstage,-19920.0,3010.0,-1438.0,-105.47,1.719,设备与帐篷
+校舍,默认入口,,,0,L_room_school,Postmark_main,2471.927,-2100.413,790.5,161.197,-8.021,main
+一楼大厅,地图入口,6,7,1,L_room_school,Postmark_lobby1f,-1.753,-2837.5,96.0,-90.0,-3.094,校舍
+鞋柜门厅,地图入口,4,1,2,L_room_school,Postmark_foyer,-2.5,-1822.5,96.0,-90.0,-3.094,校舍
+一楼走廊,地图入口,4,2,3,L_room_school,Postmark_schoolHall,2887.506,-2330.972,96.0,-164.999,-2.292,校舍
+校舍 · 楼梯,取景点,,,4,L_room_school,Postmark_stair1f,2875.582,-2615.695,131.0,-75.044,-3.094,stair1f
+二楼走廊,地图入口,6,8,5,L_room_school,Postmark_hall2f,2887.506,-2330.972,443.25,-164.999,-2.292,校舍
+学园偶像部展示室,地图入口,4,6,6,L_room_school,Postmark_exhibit,1753.487,-1619.534,96.0,8.035,-3.094,校舍
+校舍 · 二楼大厅,取景点,,,7,L_room_school,Postmark_lobby2f,-1.753,-3222.5,443.25,90.0,-1.719,lobby2f
+校舍 · 楼梯,取景点,,,8,L_room_school,Postmark_stair2f,2875.582,-2615.695,478.25,-75.044,-3.094,stair2f
+三楼走廊,地图入口,6,9,9,L_room_school,Postmark_hall3f,2887.506,-2330.972,790.5,-164.999,-2.292,校舍
+一年级教室,地图入口,4,3,10,L_room_school,Postmark_classroom1,2471.927,-2100.413,443.25,161.197,-8.021,校舍
+校舍 · 三楼大厅,取景点,,,11,L_room_school,Postmark_lobby3f,-1.753,-2837.5,790.5,-90.0,-3.094,lobby3f
+校舍 · 楼梯,取景点,,,12,L_room_school,Postmark_stair3f,2875.582,-2615.695,825.5,-75.044,-3.094,stair3f
+四楼走廊,地图入口,6,5,13,L_room_school,Postmark_hall4f,2887.506,-2330.972,1137.75,-164.999,-2.292,校舍
+二年级教室,地图入口,4,4,14,L_room_school,Postmark_classroom,2471.927,-2100.413,790.5,161.197,-8.021,校舍
+校舍 · 四楼大厅,取景点,,,15,L_room_school,Postmark_lobby4f,68.247,-2847.5,1137.75,-90.0,-3.094,lobby4f
+天台温室,地图入口,6,10,16,L_room_school,Postmark_stair4f,2881.187,-2617.303,1172.75,-75.044,-3.094,从四楼楼梯前往
+三年级教室,地图入口,4,5,17,L_room_school,Postmark_classroom3,2471.927,-2100.413,1137.75,161.197,-8.021,校舍
+保健室,地图入口,4,8,18,L_room_school,Postmark_infirmary,1404.187,-2359.754,96.0,138.852,-3.094,校舍
+校舍 · 图书馆门前,取景点,,,19,L_room_school,Postmark_libraryHall,-1450.938,-2854.447,96.0,75.044,-3.094,libraryHall
+学生会室门前,地图入口,4,10,20,L_room_school,Postmark_councilHall,-1450.164,-2851.548,1137.75,75.044,-3.094,校舍
+图书馆,地图入口,4,7,21,L_room_school,Postmark_library,-2245.053,-2549.165,96.0,130.667,-3.094,校舍
+学生会室,地图入口,4,9,22,L_room_school,Postmark_council,-1364.264,-2471.855,1137.75,123.791,-3.094,校园生活
+主控间,地图入口,4,11,23,L_room_school,Postmark_control,-516.602,-2282.19,1137.75,-46.469,-3.094,放送室
+配信录音间,地图入口,4,12,24,L_room_school,Postmark_broadcast,-675.708,-2281.091,1137.75,165.044,-3.094,放送室
+部室棟,默认入口,,,0,L_room_club,Postmark_main,379.4,309.5,96.0,137.028,-6.875,main
+二楼走廊,地图入口,5,3,1,L_room_club,Postmark_hallway,92.5,32.5,96.0,-5.202,-2.292,部室棟
+部室,地图入口,5,1,2,L_room_club,Postmark_clubroom,379.4,309.5,96.0,137.028,-6.875,105 期
+一楼门厅,地图入口,6,11,3,L_room_club,Postmark_club1f,-62.5,-467.5,-224.0,89.977,-3.094,部室棟
+大仓库与圣堂,地图入口,5,4,4,L_room_club,Postmark_storehouse,-57.5,593.5,-224.0,90.0,-3.094,部室棟
+部室棟 · 部室（103、104 期）,默认入口,,,0,L_room_clubearly,Postmark_main,172.5,392.5,96.0,-132.972,-6.875,main
+旧部室,地图入口,5,2,1,L_room_clubearly,Postmark_clubEarly,172.5,392.5,96.0,-132.972,-6.875,103、104 期
+练习室,默认入口,,,0,L_room_practice,Postmark_main,-267.5,-207.5,96.0,26.883,-6.303,main
+练习室,地图入口,5,5,1,L_room_practice,Postmark_practice,-267.5,-207.5,96.0,26.883,-6.303,排练与镜墙
+音乐堂 · 大厅,默认入口,,,0,L_room_recital,Postmark_main,2.5,2497.5,-31.0,-90.0,3.151,main
+大厅,地图入口,5,6,1,L_room_recital,Postmark_music,2.5,2497.5,-31.0,-90.0,3.151,音乐堂
+舞台,地图入口,5,7,2,L_room_recital,Postmark_musicStage,0.0,30.0,96.0,90.0,-3.151,音乐堂
+舞台侧台,地图入口,5,8,3,L_room_recital,Postmark_wing,-952.5,-112.5,96.0,-151.352,-3.094,音乐堂
+第二音乐堂 · 八重咲观众席,默认入口,,,0,L_room_hall2,Postmark_main,0.0,2500.0,106.0,-90.0,5.73,main
+八重咲观众席,地图入口,5,9,1,L_room_hall2,Postmark_yae,0.0,2500.0,106.0,-90.0,5.73,第二音乐堂
+八重咲舞台,地图入口,5,10,2,L_room_hall2,Postmark_yaeStage,0.0,-270.0,96.0,90.0,3.724,第二音乐堂
+门厅,地图入口,6,12,3,L_room_hall2,Postmark_yaeFoyer,2.5,4747.5,101.0,-176.0,-3.094,第二音乐堂
+体育馆 · 篮球场,默认入口,,,0,L_room_gym,Postmark_main,-602.5,1197.5,96.0,-69.946,-3.094,main
+篮球场,地图入口,5,11,1,L_room_gym,Postmark_sports,-602.5,1197.5,96.0,-69.946,-3.094,体育馆
+食堂 · 用餐区与露台,默认入口,,,0,L_room_dining,Postmark_main,2.5,-557.5,96.0,89.977,-3.094,main
+用餐区与露台,地图入口,5,12,1,L_room_dining,Postmark_dining,2.5,-557.5,96.0,89.977,-3.094,食堂
+寮 · 一楼,默认入口,,,0,L_room_dorm1f,Postmark_main,137.5,1567.5,96.0,-96.303,-3.438,main
+一楼谈话室,地图入口,6,1,1,L_room_dorm1f,Postmark_lounge,137.5,1567.5,96.0,-96.303,-3.438,寮
+玄关,地图入口,6,2,2,L_room_dorm1f,Postmark_dormEntrance,105.281,2491.166,96.0,-87.645,-3.094,寮
+调理室,地图入口,6,3,3,L_room_dorm1f,Postmark_kitchen,-709.854,1302.964,96.0,161.378,-3.094,寮
+大浴场,地图入口,6,4,4,L_room_dorm1f,Postmark_bath,-825.108,-838.439,96.0,-161.205,-3.094,寮
+一楼楼梯,地图入口,6,6,5,L_room_dorm1f,Postmark_dormStair,378.081,-1414.688,96.0,-86.348,0.0,宿舍
+寮 · 二楼,默认入口,,,0,L_room_dorm2f,Postmark_main,2.5,1162.5,96.0,-90.0,-3.839,main
+二楼走廊,地图入口,7,1,1,L_room_dorm2f,Postmark_corridor,2.5,1162.5,96.0,-90.0,-3.839,宿舍
+日野下花帆,地图入口,7,2,2,L_room_dorm2f,Postmark_kaho,-387.5,589.61,96.0,173.107,-9.11,宿舍 · 房间
+村野さやか,地图入口,7,3,3,L_room_dorm2f,Postmark_sayaka,387.5,-589.53,96.0,-6.893,-9.11,宿舍 · 房间
+大沢瑠璃乃,地图入口,7,4,4,L_room_dorm2f,Postmark_rurino,387.5,655.4,96.0,-6.893,-9.11,宿舍 · 房间
+乙宗梢,地图入口,7,5,5,L_room_dorm2f,Postmark_kozue,387.5,324.37,96.0,-6.893,-9.11,宿舍 · 房间
+夕霧綴理,地图入口,7,6,6,L_room_dorm2f,Postmark_tsuzuri,387.5,-920.44,96.0,-6.893,-9.11,宿舍 · 房间
+藤島慈,地图入口,7,7,7,L_room_dorm2f,Postmark_megumi,387.5,-258.52,96.0,-6.893,-9.11,宿舍 · 房间
+百生吟子,地图入口,7,8,8,L_room_dorm2f,Postmark_ginko,-377.5,-319.46,96.0,174.28,-9.11,宿舍 · 房间
+徒町小鈴,地图入口,7,9,9,L_room_dorm2f,Postmark_kosuzu,-387.5,-655.42,96.0,173.107,-9.11,宿舍 · 房间
+安養寺姫芽,地图入口,7,10,10,L_room_dorm2f,Postmark_hime,-387.5,-986.32,96.0,173.107,-9.11,宿舍 · 房间
+セラス 柳田 リリエンフェルト,地图入口,7,11,11,L_room_dorm2f,Postmark_ceras,-387.5,1256.58,96.0,153.584,-13.3,宿舍 · 房间
+桂城泉,地图入口,7,12,12,L_room_dorm2f,Postmark_izumi,-387.5,920.63,96.0,173.107,-9.11,宿舍 · 房间
+日野下花帆 · 玄关,取景点,,,13,L_room_dorm2f,Postmark_kaho_door,-212.5,634.61,96.0,-177.754,-7.047,kaho_door
+村野さやか · 玄关,取景点,,,14,L_room_dorm2f,Postmark_sayaka_door,212.5,-634.53,96.0,2.246,-7.047,sayaka_door
+大沢瑠璃乃 · 玄关,取景点,,,15,L_room_dorm2f,Postmark_rurino_door,212.5,610.4,96.0,2.246,-7.047,rurino_door
+乙宗梢 · 玄关,取景点,,,16,L_room_dorm2f,Postmark_kozue_door,212.5,279.37,96.0,2.246,-7.047,kozue_door
+夕霧綴理 · 玄关,取景点,,,17,L_room_dorm2f,Postmark_tsuzuri_door,212.5,-965.44,96.0,2.246,-7.047,tsuzuri_door
+藤島慈 · 玄关,取景点,,,18,L_room_dorm2f,Postmark_megumi_door,217.5,-303.52,96.0,2.246,-7.047,megumi_door
+百生吟子 · 玄关,取景点,,,19,L_room_dorm2f,Postmark_ginko_door,-212.5,-279.46,96.0,-177.754,-7.047,ginko_door
+徒町小鈴 · 玄关,取景点,,,20,L_room_dorm2f,Postmark_kosuzu_door,-212.5,-610.42,96.0,-177.754,-7.047,kosuzu_door
+安養寺姫芽 · 玄关,取景点,,,21,L_room_dorm2f,Postmark_hime_door,-212.5,-941.32,96.0,-177.754,-7.047,hime_door
+セラス 柳田 リリエンフェルト · 玄关,取景点,,,22,L_room_dorm2f,Postmark_ceras_door,-212.5,1296.58,96.0,-177.754,-7.047,ceras_door
+桂城泉 · 玄关,取景点,,,23,L_room_dorm2f,Postmark_izumi_door,-212.5,965.63,96.0,-177.754,-7.047,izumi_door
+卯辰山,地图入口,8,1,0,L_utatsu,Postmark_main,-18.0,713.0,98.0,-91.2,-1.8,见晴台俯瞰金泽
+长椅,取景点,,,1,L_utatsu,Postmark_bench,246.5,430.0,97.29,-121.742,-7.563,bench
+山径,取景点,,,2,L_utatsu,Postmark_path,-40.0,822.0,98.0,-90.0,-4.756,path
+金泽市街,取景点,,,3,L_utatsu,Postmark_overlook,213.0,324.8,97.6,-113.147,-6.417,overlook
+兼六园,地图入口,8,2,0,L_kenrokuen,Postmark_main,282.6,437.7,152.1,-109.595,-7.105,霞之池与徽轸灯笼
+兼六园,取景点,,,1,L_kenrokuen,Postmark_lantern,182.0,29.0,162.8,-101.746,-8.308,lantern
+兼六园,取景点,,,2,L_kenrokuen,Postmark_garden,-586.0,321.0,152.0,-32.933,-5.386,garden
+兼六园,取景点,,,3,L_kenrokuen,Postmark_oldpine,-932.0,274.0,152.0,-149.874,7.105,oldpine
+兼六园,取景点,,,4,L_kenrokuen,Postmark_stream,-3116.2,155.0,152.0,-93.839,-2.005,stream
+金泽站,地图入口,8,3,0,L_station,Postmark_main,0,3373.1,96.0,-90.0,7.391,鼓门与迎宾穹顶
+金泽站,取景点,,,1,L_station,Postmark_gate,-24.0,2564.0,96.0,-90.115,11.86,gate
+金泽站,取景点,,,2,L_station,Postmark_post,-286.4,1179.3,96.0,-110.111,16.329,post
+金泽站,取景点,,,3,L_station,Postmark_dome,-204.0,-1980.0,96.0,-81.635,19.251,dome
+金泽站,取景点,,,4,L_station,Postmark_foyer,-698.0,-6242.0,96.0,83.216,5.959,foyer
+金泽站,取景点,,,5,L_station,Postmark_entrance,168.0,-6056.0,96.0,-91.203,2.349,entrance
+东茶屋街,地图入口,8,4,0,L_higashi,Postmark_main,54.7,5484.1,96.0,-92.578,6.417,二番丁与宗友茶室
+东茶屋街,取景点,,,1,L_higashi,Postmark_willow,126.6,5592.3,96.0,-98.652,8.308,willow
+东茶屋街,取景点,,,2,L_higashi,Postmark_shima,218.3,1619.3,96.0,-178.236,12.376,shima
+东茶屋街,取景点,,,3,L_higashi,Postmark_avenue,-64.6,3783.5,96.0,-88.281,5.042,avenue
+东茶屋街,取景点,,,4,L_higashi,Postmark_cross,10.8,-2614.7,96.0,-178.178,6.131,cross
+东茶屋街,取景点,,,5,L_higashi,Postmark_kaika,-231.9,-592.4,96.0,-18.552,6.646,kaika
+东茶屋街,取景点,,,6,L_higashi,Postmark_reverse,131.3,-4809.7,96.0,92.784,4.125,reverse
+东茶屋街,取景点,,,7,L_higashi,Postmark_plaza,-1298.6,5545.8,96.0,1.387,5.959,plaza
+东茶屋街,取景点,,,8,L_higashi,Postmark_sweet,35.1,5421.7,96.0,86.596,3.495,sweet
+东茶屋街,取景点,,,9,L_higashi,Postmark_fruit,220.9,5736.7,96.0,88.831,-39.076,fruit
+东茶屋街,取景点,,,10,L_higashi,Postmark_soyu,-2969.8,4397.5,96.0,-91.089,3.495,soyu
+东茶屋街,取景点,,,11,L_higashi,Postmark_lane,-2495.7,5230.9,96.0,-92.349,7.105,lane
+东茶屋街,取景点,,,12,L_higashi,Postmark_craft,-2924.4,3911.5,97.6,179.473,-26.184,craft
+东茶屋街,取景点,,,13,L_higashi,Postmark_tea,-2911.9,3660.1,116.8,-97.964,-19.309,tea
+东茶屋街,取景点,,,14,L_higashi,Postmark_tokonoma,-2902.3,3346.9,116.8,121.547,-21.028,tokonoma
+近江町市场,地图入口,8,5,0,L_omicho,Postmark_main,-242.5,13.8,96.0,0.0,4.125,一服横丁与鲜鱼摊
+近江町市场,取景点,,,1,L_omicho,Postmark_oden,350.2,148.5,96.0,-1.936,2.807,oden
+近江町市场,取景点,,,2,L_omicho,Postmark_pot,528.5,137.4,96.0,11.127,-38.159,pot
+近江町市场,取景点,,,3,L_omicho,Postmark_neko,505.4,223.6,96.0,18.404,-16.845,neko
+近江町市场,取景点,,,4,L_omicho,Postmark_table,446.6,-75.1,96.0,-76.937,-25.554,table
+近江町市场,取景点,,,5,L_omicho,Postmark_shop,410.2,11.2,96.0,-0.046,-0.917,shop
+近江町市场,取景点,,,6,L_omicho,Postmark_market,-98.4,1492.3,96.0,-93.552,5.844,market
+近江町市场,取景点,,,7,L_omicho,Postmark_seafood,25.2,1098.6,96.0,-34.079,-13.522,seafood
+近江町市场,取景点,,,8,L_omicho,Postmark_ice,71.5,3282.0,96.0,-87.708,2.521,ice
+近江町市场,取景点,,,9,L_omicho,Postmark_lattice,136.5,-893.4,96.0,-85.13,7.105,lattice
+近江町市场,取景点,,,10,L_omicho,Postmark_return,1153.0,14.0,96.0,179.759,2.12,return
+近江町市场,取景点,,,11,L_omicho,Postmark_crossing,18.4,-4993.5,96.0,-79.239,4.455,crossing
+近江町市场,取景点,,,12,L_omicho,Postmark_naka,2742.767,-7077.797,96.0,28.35,2.361,naka
+近江町市场,取景点,,,13,L_omicho,Postmark_yamaka,3152.179,-6698.94,96.0,-37.605,-3.857,yamaka
+近江町市场,取景点,,,14,L_omicho,Postmark_lane,3912.119,-6380.849,96.0,-52.497,0.77,lane
+近江町市场,取景点,,,15,L_omicho,Postmark_shin,5791.513,-7717.851,96.0,-151.531,0.127,shin
+近江町市场,取景点,,,16,L_omicho,Postmark_steps,2505.7,-9822.4,96.0,79.597,6.502,steps
+近江町市场,取景点,,,17,L_omicho,Postmark_gallery,5522.911,-8055.338,569.2,-152.254,0.466,gallery
+近江町市场,取景点,,,18,L_omicho,Postmark_denbei,4286.854,-9057.9,569.2,154.021,1.412,denbei
+近江町市场,取景点,,,19,L_omicho,Postmark_emza,938.9,-14275.6,96.0,-65.756,5.733,emza
+近江町市场,取景点,,,20,L_omicho,Postmark_maki,4253.771,-6101.021,96.0,-31.501,-8.652,maki
+近江町市场,取景点,,,21,L_omicho,Postmark_maki_grapes,4649.142,-6387.666,96.0,-52.815,-51.28,maki_grapes
+近江町市场,取景点,,,22,L_omicho,Postmark_maki_counter,4557.299,-6198.249,96.0,-57.972,-15.183,maki_counter
+近江町市场,取景点,,,23,L_omicho,Postmark_maki_fruit,4381.357,-6255.814,96.0,-76.364,-41.654,maki_fruit
+近江町市场,取景点,,,24,L_omicho,Postmark_maki_market,3720.477,-6515.478,96.0,17.2,-0.63,maki_market
+近江町市场,取景点,,,25,L_omicho,Postmark_hirai,1723.8,-9283.0,569.2,-171.635,-6.875,hirai
+近江町市场,取景点,,,26,L_omicho,Postmark_hirai_door,2326.2,-9276.8,569.2,-177.651,0.917,hirai_door
+近江町市场,取景点,,,27,L_omicho,Postmark_hirai_bowl,1636.2,-9113.7,569.2,151.982,-40.852,hirai_bowl
+近江町市场,取景点,,,28,L_omicho,Postmark_hirai_hall,1065.4,-9376.0,569.2,14.759,-8.365,hirai_hall
+近江町市场,取景点,,,29,L_omicho,Postmark_hirai_display,2123.6,-9079.1,569.2,162.525,-10.542,hirai_display
+主计町茶屋街,地图入口,8,6,0,L_kazuemachi,Postmark_main,-5049.1,-148.7,97.3,-94.985,5.271,浅野川与暗坂
+主计町茶屋街,取景点,,,1,L_kazuemachi,Postmark_corner,-5067.5,-499.3,96.5,-93.037,3.151,corner
+主计町茶屋街,取景点,,,2,L_kazuemachi,Postmark_steps,-3803.7,-1119.0,97.1,-90.688,6.532,steps
+主计町茶屋街,取景点,,,3,L_kazuemachi,Postmark_eaves,-4153.2,-1110.6,97.0,-1.764,2.235,eaves
+主计町茶屋街,取景点,,,4,L_kazuemachi,Postmark_tea,-2820.0,411.5,96.0,-170.099,2.464,tea
+主计町茶屋街,取景点,,,5,L_kazuemachi,Postmark_river,-7695.4,407.1,96.0,170.477,1.146,river
+主计町茶屋街,取景点,,,6,L_kazuemachi,Postmark_across,4465.5,2523.9,142.2,-167.177,2.75,across
+主计町茶屋街,取景点,,,7,L_kazuemachi,Postmark_bridge,-10681.0,1322.0,127.0,-16.833,3.495,bridge
+玉泉院丸庭园,地图入口,8,7,0,L_gyokusen,Postmark_main,-1992.5,-531.2,350.8,-15.344,-9.11,金泽城的池泉与石垣
+玉泉院丸庭园,取景点,,,1,L_gyokusen,Postmark_bridge,271.7,-1076.1,96.0,-94.87,-2.005,bridge
+玉泉院丸庭园,取景点,,,2,L_gyokusen,Postmark_pond,-1113.8,351.0,111.2,-31.215,3.953,pond
+玉泉院丸庭园,取景点,,,3,L_gyokusen,Postmark_maple,214.5,-1702.8,166.9,113.124,-5.959,maple
+玉泉院丸庭园,取景点,,,4,L_gyokusen,Postmark_cascade,1437.0,-3306.7,96.0,5.512,19.309,cascade
+玉泉院丸庭园,取景点,,,5,L_gyokusen,Postmark_parasol,1265.7,2964.7,96.0,-135.092,0.63,parasol
+玉泉院丸庭园,取景点,,,6,L_gyokusen,Postmark_teahouse,462.9,250.1,96.0,-161.963,7.391,teahouse
+玉泉院丸庭园,取景点,,,7,L_gyokusen,Postmark_terrace,-1767.8,431.7,350.8,-24.339,-12.376,terrace
+金泽城 石川门,地图入口,8,8,0,L_ishikawa,Postmark_main,-158.4,6080.9,96.0,-95.844,4.469,石川桥与白壁橹
+金泽城 石川门,取景点,,,1,L_ishikawa,Postmark_photo,-192.3,4841.6,96.0,-103.636,5.386,photo
+金泽城 石川门,取景点,,,2,L_ishikawa,Postmark_tower,83.6,2531.6,96.0,-115.382,10.542,tower
+金泽城 石川门,取景点,,,3,L_ishikawa,Postmark_entry,122.1,1419.0,96.0,-94.641,7.506,entry
+金泽城 石川门,取景点,,,4,L_ishikawa,Postmark_court,-412.6,-1081.6,96.0,-13.453,18.564,court
+金泽城 石川门,取景点,,,5,L_ishikawa,Postmark_exit,2371.8,-996.7,96.0,-161.391,15.413,exit
+金泽城 石川门,取景点,,,6,L_ishikawa,Postmark_bridge,24.6,4707.4,96.0,116.906,1.604,bridge
+尾山神社,地图入口,8,9,0,L_oyama,Postmark_main,41.4,2263.2,-352.3,-90.974,27.559,神门的彩色玻璃
+尾山神社,取景点,,,1,L_oyama,Postmark_torii,61.4,4427.1,-406.1,-92.12,18.507,torii
+尾山神社,取景点,,,2,L_oyama,Postmark_glass,1.1,2259.3,-338.8,-90.0,39.362,glass
+尾山神社,取景点,,,3,L_oyama,Postmark_arch,-142.3,731.5,96.0,-84.156,7.792,arch
+尾山神社,取景点,,,4,L_oyama,Postmark_hall,12.3,-2779.1,96.0,-91.891,9.855,hall
+尾山神社,取景点,,,5,L_oyama,Postmark_offering,-90.2,-4033.8,96.0,-82.609,22.632,offering
+尾山神社,取景点,,,6,L_oyama,Postmark_fortune,-1832.1,-4133.3,96.0,-116.757,4.412,fortune
+尾山神社,取景点,,,7,L_oyama,Postmark_garden,3484.6,-5187.2,96.0,-12.02,-9.798,garden
+石川县立图书馆,地图入口,8,10,0,L_library,Postmark_main,-641.2,406.9,838.5,-71.436,-5.271,圆形书架与空中回廊
+石川县立图书馆,取景点,,,1,L_library,Postmark_ring,-483.1,2411.7,1201.5,-80.26,-9.568,ring
+石川县立图书馆,取景点,,,2,L_library,Postmark_compass,-490.0,-160.0,96.0,-61.008,18.678,compass
+石川县立图书馆,取景点,,,3,L_library,Postmark_stacks,-612.3,-1032.1,343.5,-32.189,-2.292,stacks
+石川县立图书馆,取景点,,,4,L_library,Postmark_deck,-1344.2,409.8,838.5,-59.977,-4.068,deck
+明治纪念之标,地图入口,8,11,0,L_meiji,Postmark_main,-154.3,3018.9,96.0,-86.734,8.193,兼六园的铜像与草坪
+明治纪念之标,取景点,,,1,L_meiji,Postmark_monument,12.9,1618.8,96.0,-91.776,16.788,monument
+明治纪念之标,取景点,,,2,L_meiji,Postmark_bronze,28.1,1018.2,96.0,-90.974,36.154,bronze
+明治纪念之标,取景点,,,3,L_meiji,Postmark_lawn,701.8,3564.5,96.0,-102.949,6.99,lawn
+明治纪念之标,取景点,,,4,L_meiji,Postmark_lateral,635.0,1618.0,96.0,-111.486,11.975,lateral
+明治纪念之标,取景点,,,5,L_meiji,Postmark_discovery,-1611.3,4120.3,96.0,-68.228,10.485,discovery
+长町武家屋敷迹,地图入口,8,12,0,L_nagamachi,Postmark_main,-165.8,989.2,96.0,-69.03,1.604,土墙与大野庄用水
+长町武家屋敷迹,取景点,,,1,L_nagamachi,Postmark_bridge,344.5,97.3,96.0,-91.375,-6.646,bridge
+长町武家屋敷迹,取景点,,,2,L_nagamachi,Postmark_south,165.1,123.4,96.0,68.366,-12.032,south
+长町武家屋敷迹,取景点,,,3,L_nagamachi,Postmark_winter,-473.7,-859.1,96.0,-102.089,1.203,winter
+长町武家屋敷迹,取景点,,,4,L_nagamachi,Postmark_corner,1221.5,4030.6,96.0,-112.746,-2.922,corner
+长町武家屋敷迹,取景点,,,5,L_nagamachi,Postmark_gate,-31.0,1245.8,96.0,-143.629,1.432,gate
+长町武家屋敷迹,取景点,,,6,L_nagamachi,Postmark_alley,-1356.4,-48.4,96.0,-6.405,2.235,alley
+西茶屋街,地图入口,9,1,0,L_nishi,Postmark_main,142.2,1444.0,96.0,-99.167,-0.802,忍者武器馆与甘纳豆
+西茶屋街,取景点,,,1,L_nishi,Postmark_museum,138.1,-3558.3,96.0,-149.187,1.891,museum
+西茶屋街,取景点,,,2,L_nishi,Postmark_hall,-619.0,-3861.1,96.0,-180.0,-4.756,hall
+西茶屋街,取景点,,,3,L_nishi,Postmark_target,-1152.2,-3867.9,96.0,-180.0,-4.412,target
+西茶屋街,取景点,,,4,L_nishi,Postmark_shop,121.2,4163.4,96.0,-165.229,1.318,shop
+西茶屋街,取景点,,,5,L_nishi,Postmark_matcha,-1145.2,3835.4,96.0,-179.725,-37.414,matcha
+西茶屋街,取景点,,,6,L_nishi,Postmark_street,-44.3,-2626.1,96.0,95.076,1.089,street
+加贺友禅会馆,地图入口,9,2,0,L_yuzen,Postmark_main,-68.4,254.1,96.0,-76.879,-8.422,和服与手绘染色
+加贺友禅会馆,取景点,,,1,L_yuzen,Postmark_loom,29.6,-485.0,96.0,-97.162,-7.62,loom
+加贺友禅会馆,取景点,,,2,L_yuzen,Postmark_lotus,14.4,54.5,96.0,-71.264,-40.795,lotus
+加贺友禅会馆,取景点,,,3,L_yuzen,Postmark_wash,-22.0,57.9,96.0,-101.803,-40.107,wash
+加贺友禅会馆,取景点,,,4,L_yuzen,Postmark_shop,12.0,192.3,96.0,118.052,-10.772,shop
+寺町屋 风心庵,地图入口,9,3,0,L_fushin,Postmark_main,-66.8,174.2,96.0,-54.763,4.526,风铃堂
+寺町屋 风心庵,取景点,,,1,L_fushin,Postmark_wall,169.3,-69.6,96.0,17.43,2.578,wall
+寺町屋 风心庵,取景点,,,2,L_fushin,Postmark_chimes,-26.2,-98.4,96.0,-44.335,25.096,chimes
+寺町屋 风心庵,取景点,,,3,L_fushin,Postmark_entry,32.1,892.8,91.6,-87.078,9.74,entry
+寺町屋 风心庵,取景点,,,4,L_fushin,Postmark_rear,0,-378.2,96.0,103.327,-4.183,rear
+金泽茶屋,地图入口,9,4,0,L_chaya,Postmark_main,86.4,273.8,96.0,-102.892,-6.933,料理旅馆的宴席
+金泽茶屋,取景点,,,1,L_chaya,Postmark_table,-43.4,-146.1,96.0,-101.23,-35.753,table
+金泽茶屋,取景点,,,2,L_chaya,Postmark_iris,-66.7,-453.1,96.0,-133.086,-9.339,iris
+金泽茶屋,取景点,,,3,L_chaya,Postmark_banquet,-461.8,-89.4,96.0,-21.99,-15.584,banquet
+和栗白露,地图入口,9,5,0,L_hakuro,Postmark_main,-76.7,258.2,96.0,-68.228,-9.282,栗丝甜点与障子窗
+和栗白露,取景点,,,1,L_hakuro,Postmark_silk,185.4,111.4,96.0,-101.287,-47.441,silk
+和栗白露,取景点,,,2,L_hakuro,Postmark_shoji,-111.7,-165.2,96.0,-11.619,-6.704,shoji
+和栗白露,取景点,,,3,L_hakuro,Postmark_rear,-26.3,-373.8,96.0,104.014,-12.662,rear
+冰菓子 Ritsuka,地图入口,9,6,0,L_ritsuka,Postmark_main,-28.6,376.7,96.0,-98.48,-7.62,茶屋里的刨冰
+冰菓子 Ritsuka,取景点,,,1,L_ritsuka,Postmark_ice,-95.6,-165.7,96.0,-130.795,-33.346,ice
+冰菓子 Ritsuka,取景点,,,2,L_ritsuka,Postmark_door,9.5,821.4,91.6,-92.292,-0.344,door
+冰菓子 Ritsuka,取景点,,,3,L_ritsuka,Postmark_sweets,-76.0,-34.5,96.0,-121.112,-20.684,sweets
+冰菓子 Ritsuka,取景点,,,4,L_ritsuka,Postmark_vase,71.3,-280.4,96.0,-64.561,-3.495,vase
+香屋,地图入口,9,7,0,L_koya,Postmark_main,-77.3,-7.5,96.0,-73.843,-18.22,香道与香袋
+香屋,取景点,,,1,L_koya,Postmark_door,-197.0,1004.7,91.6,-72.238,3.782,door
+香屋,取景点,,,2,L_koya,Postmark_bags,104.2,-158.1,96.0,-97.85,-55.233,bags
+香屋,取景点,,,3,L_koya,Postmark_incense,-109.1,-158.0,96.0,-90.401,-53.858,incense
+香屋,取景点,,,4,L_koya,Postmark_shop,-245.9,540.7,96.0,-53.617,-11.402,shop
+金箔工房 Katani,地图入口,9,8,0,L_katani,Postmark_main,-65.5,9.6,96.0,-78.312,-11.287,贴箔与手镜
+金箔工房 Katani,取景点,,,1,L_katani,Postmark_gold,149.8,-5.2,96.0,-90.974,-16.501,gold
+金箔工房 Katani,取景点,,,2,L_katani,Postmark_mirror,116.4,-135.7,96.0,-104.84,-45.206,mirror
+金箔工房 Katani,取景点,,,3,L_katani,Postmark_shop,-95.1,597.1,96.0,-74.989,-10.371,shop
+金箔工房 Katani,取景点,,,4,L_katani,Postmark_gate,156.6,1161.6,91.6,-102.261,1.776,gate
+茜屋,地图入口,9,9,0,L_akaneya,Postmark_main,-83.7,586.5,96.0,-78.197,-2.292,加贺友禅工房
+茜屋,取景点,,,1,L_akaneya,Postmark_door,-16.6,1062.7,91.6,-87.823,0.802,door
+茜屋,取景点,,,2,L_akaneya,Postmark_dye,-78.1,265.4,96.0,-160.703,-5.329,dye
+茜屋,取景点,,,3,L_akaneya,Postmark_tote,-6.0,-358.8,96.0,-99.11,-43.659,tote
+茜屋,取景点,,,4,L_akaneya,Postmark_room,107.1,-223.4,96.0,-113.72,-7.964,room
+to-an,地图入口,9,10,0,L_toan,Postmark_main,-195.4,228.6,96.0,-65.535,-6.016,九谷烧陶艺体验
+to-an,取景点,,,1,L_toan,Postmark_wheel,-5.0,-158.6,96.0,-80.833,-40.623,wheel
+to-an,取景点,,,2,L_toan,Postmark_gallery,113.6,51.3,96.0,-22.047,-4.813,gallery
+to-an,取景点,,,3,L_toan,Postmark_flowers,-28.0,-38.2,96.0,-67.368,21.199,flowers
+to-an,取景点,,,4,L_toan,Postmark_door,-123.6,821.6,91.6,-75.504,5.5,door
+金泽 Kurumi,地图入口,9,11,0,L_kurumi,Postmark_main,-87.3,78.4,96.0,-75.332,-18.965,水引饰品工房
+金泽 Kurumi,取景点,,,1,L_kurumi,Postmark_knot,-6.6,-104.3,96.0,-111.772,-49.847,knot
+金泽 Kurumi,取景点,,,2,L_kurumi,Postmark_ornaments,99.1,362.8,96.0,-119.221,-32.601,ornaments
+金泽 Kurumi,取景点,,,3,L_kurumi,Postmark_gate,-294.1,831.2,91.6,-55.852,4.412,gate
+八百萬本铺,地图入口,9,12,0,L_yaoyorozu,Postmark_main,62.9,480.3,96.0,-98.365,-7.735,金扇屏风与九谷烧
+八百萬本铺,取景点,,,1,L_yaoyorozu,Postmark_front,-141.0,1345.8,91.6,-78.025,12.548,front
+八百萬本铺,取景点,,,2,L_yaoyorozu,Postmark_wares,261.4,-271.1,96.0,1.559,-8.938,wares
+八百萬本铺,取景点,,,3,L_yaoyorozu,Postmark_gifts,7.2,280.5,96.0,-85.932,-24.007,gifts
+八百萬本铺,取景点,,,4,L_yaoyorozu,Postmark_room,35.1,61.2,401.2,-87.021,-11.287,room
+八百萬本铺,取景点,,,5,L_yaoyorozu,Postmark_daruma,77.4,-50.6,401.2,-99.626,-18.335,daruma
+海鲜丼家 平井,地图入口,10,1,0,L_hirai,Postmark_main,-12.0,389.3,96.0,-81.635,-6.875,近江町市场馆店
+海鲜丼家 平井,取景点,,,1,L_hirai,Postmark_door,-18.2,991.7,96.0,-87.651,0.917,door
+海鲜丼家 平井,取景点,,,2,L_hirai,Postmark_bowl,-181.3,301.7,96.0,-118.018,-40.852,bowl
+海鲜丼家 平井,取景点,,,3,L_hirai,Postmark_hall,81.0,-269.1,96.0,104.759,-8.365,hall
+海鲜丼家 平井,取景点,,,4,L_hirai,Postmark_display,-215.9,789.1,96.0,-107.475,-10.542,display
+牧果实店,地图入口,10,2,0,L_maki,Postmark_main,-176.8,621.7,96.0,-66.222,-8.652,近江町的时令水果
+牧果实店,取景点,,,1,L_maki,Postmark_grapes,-15.1,160.9,96.0,-87.536,-51.28,grapes
+牧果实店,取景点,,,2,L_maki,Postmark_counter,17.3,368.9,96.0,-92.693,-15.183,counter
+牧果实店,取景点,,,3,L_maki,Postmark_fruit,-160.1,421.8,96.0,-111.085,-41.654,fruit
+牧果实店,取景点,,,4,L_maki,Postmark_market,-851.2,584.8,96.0,-17.521,-0.63,market
+西餐厅 Otsuka,地图入口,10,3,0,L_ootsuka,Postmark_main,21.9,376.3,96.0,-96.761,-6.99,金泽蛋包饭
+西餐厅 Otsuka,取景点,,,1,L_ootsuka,Postmark_rice,-123.2,111.8,96.0,-123.346,-38.847,rice
+西餐厅 Otsuka,取景点,,,2,L_ootsuka,Postmark_street,102.7,894.2,91.6,-105.642,2.12,street
+西餐厅 Otsuka,取景点,,,3,L_ootsuka,Postmark_left,84.0,-357.6,96.0,108.139,-9.798,left
+西餐厅 Otsuka,取景点,,,4,L_ootsuka,Postmark_portrait,-59.5,147.4,96.0,-145.806,-11.516,portrait
+金泽屋咖啡店,地图入口,10,4,0,L_kanazawaya,Postmark_main,86.6,162.7,96.0,-106.673,-4.412,本店的手冲咖啡
+金泽屋咖啡店,取景点,,,1,L_kanazawaya,Postmark_window,-47.0,-374.9,96.0,-68.17,4.927,window
+金泽屋咖啡店,取景点,,,2,L_kanazawaya,Postmark_latte,34.4,218.6,96.0,118.796,-30.825,latte
+金泽屋咖啡店,取景点,,,3,L_kanazawaya,Postmark_handbrew,-137.1,208.4,96.0,108.197,-21.715,handbrew
+金泽屋咖啡店,取景点,,,4,L_kanazawaya,Postmark_rear,73.1,-342.7,96.0,107.108,-3.266,rear
+金泽乌鸡庵,地图入口,10,5,0,L_ukeian,Postmark_main,-22.5,720.4,91.6,-89.771,3.552,东山店的金箔冰淇淋
+金泽乌鸡庵,取景点,,,1,L_ukeian,Postmark_soft,72.4,153.7,96.0,3.048,-33.174,soft
+金泽乌鸡庵,取景点,,,2,L_ukeian,Postmark_cakes,42.3,182.7,96.0,160.794,-27.731,cakes
+金泽乌鸡庵,取景点,,,3,L_ukeian,Postmark_counter,37.4,-73.8,96.0,-100.542,-7.85,counter
+金泽乌鸡庵,取景点,,,4,L_ukeian,Postmark_case,-134.1,548.1,91.6,-104.324,-9.454,case
+和菓子村上,地图入口,10,6,0,L_murakami,Postmark_main,-85.224,150.386,96.0,-72.066,-10.256,长町店的团子与茶
+和菓子村上,取景点,,,1,L_murakami,Postmark_tea,-82.9,13.2,96.0,-142.827,-33.232,tea
+和菓子村上,取景点,,,2,L_murakami,Postmark_case,154.2,350.3,96.0,-69.03,-28.304,case
+和菓子村上,取景点,,,3,L_murakami,Postmark_salon,7.1,-449.1,96.0,111.864,-8.938,salon
+和菓子村上,取景点,,,4,L_murakami,Postmark_door,-121.2,964.1,91.6,-74.931,-0.344,door
+八番拉面,地图入口,10,7,0,L_hachiban,Postmark_main,73.7,482.7,96.0,-97.907,-5.672,站西本町店
+八番拉面,取景点,,,1,L_hachiban,Postmark_corn,87.1,126.2,96.0,17.659,-34.664,corn
+八番拉面,取景点,,,2,L_hachiban,Postmark_bar,-92.5,245.9,96.0,-155.718,-13.923,bar
+八番拉面,取景点,,,3,L_hachiban,Postmark_menu,78.2,-476.3,96.0,114.27,-6.188,menu
+八番拉面,取景点,,,4,L_hachiban,Postmark_front,42.2,-451.7,96.0,-90.974,-0.688,front
+金泽寿司,地图入口,10,8,0,L_oshizushi,Postmark_main,-85.6,249.3,96.0,-74.416,-9.969,押寿司体验厨房
+金泽寿司,取景点,,,1,L_oshizushi,Postmark_press,34.6,-19.0,96.0,-109.767,-44.404,press
+金泽寿司,取景点,,,2,L_oshizushi,Postmark_bar,-231.1,131.0,96.0,-57.284,-15.699,bar
+金泽寿司,取景点,,,3,L_oshizushi,Postmark_counter,146.6,-283.4,96.0,113.926,-11.058,counter
+茶房 柳庵,地图入口,10,9,0,L_yanagi,Postmark_main,126.4,229.1,96.0,-113.09,-3.782,窗边的金箔蜜豆
+茶房 柳庵,取景点,,,1,L_yanagi,Postmark_willow,191.6,-346.7,96.0,-140.535,-10.256,willow
+茶房 柳庵,取景点,,,2,L_yanagi,Postmark_sweets,-175.1,-169.8,96.0,174.717,-31.283,sweets
+茶房 柳庵,取景点,,,3,L_yanagi,Postmark_windows,-317.0,-395.7,96.0,-19.412,-3.209,windows
+茶房 柳庵,取景点,,,4,L_yanagi,Postmark_tea,160.5,262.2,96.0,-24.167,-27.33,tea
+牛重 寺冈,地图入口,10,10,0,L_teraoka,Postmark_main,7.0,381.4,96.0,-86.906,-8.709,能登牛排饭
+牛重 寺冈,取景点,,,1,L_teraoka,Postmark_door,-65.3,928.8,91.6,-80.775,2.349,door
+牛重 寺冈,取景点,,,2,L_teraoka,Postmark_steak,46.9,7.9,96.0,-178.178,-25.21,steak
+牛重 寺冈,取景点,,,3,L_teraoka,Postmark_table,73.3,127.1,96.0,-36.6,-42.685,table
+牛重 寺冈,取景点,,,4,L_teraoka,Postmark_bar,57.2,-373.3,96.0,112.379,-8.824,bar
+增穗浦海岸,地图入口,11,1,0,L_masuho,Postmark_main,-1084.0,5006.0,96.0,-94.011,2.005,长椅与富来海街道
+增穗浦海岸,取景点,,,1,L_masuho,Postmark_terrace,-957.2,8967.5,96.0,-93.266,-8.995,terrace
+增穗浦海岸,取景点,,,2,L_masuho,Postmark_coast,-1091.3,9033.0,96.0,-117.559,-8.422,coast
+增穗浦海岸,取景点,,,3,L_masuho,Postmark_west,-1604.0,8048.9,34.0,-146.723,-6.016,west
+增穗浦海岸,取景点,,,4,L_masuho,Postmark_hands,-972.6,3262.0,96.0,0.0,-32.315,hands
+增穗浦海岸,取景点,,,5,L_masuho,Postmark_along,-1080.3,5853.4,96.0,-81.52,-7.907,along
+增穗浦海岸,取景点,,,6,L_masuho,Postmark_northern,-1195.0,-27300.0,96.0,86.081,-9.798,northern
+增穗浦海岸,取景点,,,7,L_masuho,Postmark_southern,-864.7,17000.0,96.0,-81.348,-8.48,southern
+增穗浦海岸,取景点,,,8,L_masuho,Postmark_bridge,-416.2,9200.0,195.1,-173.022,-9.912,bridge
+增穗浦海岸,取景点,,,9,L_masuho,Postmark_hill,-1267.6,-3150.0,96.0,-169.985,-16.215,hill
+增穗浦海岸,取景点,,,10,L_masuho,Postmark_surf,-5799.7,-3150.0,-1207.0,-139.962,-14.897,surf
+增穗浦海岸,取景点,,,11,L_masuho,Postmark_shore,-7010.0,-3150.0,-1300.825,-178.121,-13.98,shore
+增穗浦海岸,取景点,,,12,L_masuho,Postmark_steps,655.3,9200.0,96.0,0.0,-22.804,steps
+增穗浦海岸,取景点,,,13,L_masuho,Postmark_front,6867.855,8168.327,-634.0,-127.001,7.735,front
+增穗浦海岸,取景点,,,14,L_masuho,Postmark_station,6918.99,7641.895,-634.0,-143.846,8.48,station
+增穗浦海岸,取景点,,,15,L_masuho,Postmark_hall,5852.006,6663.792,-634.0,-158.915,-0.745,hall
+增穗浦海岸,取景点,,,16,L_masuho,Postmark_diner,5443.108,7399.057,-634.0,-158.915,1.948,diner
+增穗浦海岸,取景点,,,17,L_masuho,Postmark_order,4954.431,7190.528,-634.0,-162.582,-2.922,order
+增穗浦海岸,取景点,,,18,L_masuho,Postmark_taste,4746.902,7188.636,-634.0,-156.91,-35.18,taste
+增穗浦海岸,取景点,,,19,L_masuho,Postmark_cream,4739.846,7166.279,-634.0,-167.28,-41.539,cream
+增穗浦海岸,取景点,,,20,L_masuho,Postmark_shrimp,4726.803,7191.427,-634.0,-159.431,-47.384,shrimp
+增穗浦海岸,取景点,,,21,L_masuho,Postmark_lunch,5176.13,7407.713,-634.0,111.944,-31.742,lunch
+增穗浦海岸,取景点,,,22,L_masuho,Postmark_market,5670.64,6625.328,-634.0,-167.166,-4.526,market
+增穗浦海岸,取景点,,,23,L_masuho,Postmark_shells,5612.702,6848.873,-634.0,-155.42,-16.788,shells
+增穗浦海岸,取景点,,,24,L_masuho,Postmark_glass,5595.093,6843.611,-634.0,-155.134,-22.46,glass
+增穗浦海岸,取景点,,,25,L_masuho,Postmark_craft,4390.048,6310.667,-634.0,-159.545,-9.969,craft
+增穗浦海岸,取景点,,,26,L_masuho,Postmark_exhibit,4059.956,6548.76,-634.0,126.6,-9.454,exhibit
+增穗浦海岸,取景点,,,27,L_masuho,Postmark_gallery,3694.547,6711.28,-634.0,21.944,-4.526,gallery
+增穗浦海岸,取景点,,,28,L_masuho,Postmark_collection,3987.793,6832.231,-634.0,-157.425,-30.424,collection
+增穗浦海岸,取景点,,,29,L_masuho,Postmark_souvenirs,4887.357,6297.349,-634.0,-98.525,-8.594,souvenirs
+增穗浦海岸,取景点,,,30,L_masuho,Postmark_shellbeach,-7055.8,-3091.3,-1304.839,-111.601,-58.213,shellbeach
+增穗浦海岸,取景点,,,31,L_masuho,Postmark_ridge,-600.5,9123.8,195.1,-105.642,-8.422,ridge
+增穗浦海岸,取景点,,,32,L_masuho,Postmark_lookout,-261.9,-3225.0,195.1,-113.663,-9.454,lookout
+增穗浦海岸,取景点,,,33,L_masuho,Postmark_runway,-1561.1,-1991.7,34.0,-84.786,-8.48,runway
+增穗浦海岸,取景点,,,34,L_masuho,Postmark_perch,-1059.3,6931.9,96.0,-77.624,-7.391,perch
+能登岛水族馆,地图入口,11,2,0,L_aquarium,Postmark_main,3011.0,5261.9,96.0,-91.089,9.74,蓝色世界与水下隧道
+能登岛水族馆,取景点,,,1,L_aquarium,Postmark_whale,2722.3,5201.4,96.0,-70.577,8.824,whale
+能登岛水族馆,取景点,,,2,L_aquarium,Postmark_porthole,1936.5,3075.4,96.0,41.838,15.642,porthole
+能登岛水族馆,取景点,,,3,L_aquarium,Postmark_balcony,1775.0,3900,172.5,0.0,2.406,balcony
+能登岛水族馆,取景点,,,4,L_aquarium,Postmark_blue,3000,2691.9,96.0,90.0,9.397,blue
+能登岛水族馆,取景点,,,5,L_aquarium,Postmark_arcade,3000,2171.2,96.0,-99.74,2.349,arcade
+能登岛水族馆,取景点,,,6,L_aquarium,Postmark_gallery,1237.9,1370.6,96.0,-173.595,2.807,gallery
+能登岛水族馆,取景点,,,7,L_aquarium,Postmark_tai,-555.1,1041.7,96.0,144.522,1.776,tai
+能登岛水族馆,取景点,,,8,L_aquarium,Postmark_reef,485.8,1300,96.0,-180.0,8.422,reef
+能登岛水族馆,取景点,,,9,L_aquarium,Postmark_jelly,-1577.7,-163.2,96.0,-101.115,1.089,jelly
+能登岛水族馆,取景点,,,10,L_aquarium,Postmark_touch,736.0,-413.0,96.0,-84.442,-16.1,touch
+能登岛水族馆,取景点,,,11,L_aquarium,Postmark_tidal,713.7,-532.1,107.4,-99.74,-46.811,tidal
+能登岛水族馆,取景点,,,12,L_aquarium,Postmark_tunnel,-800,-3322.9,96.0,-90.0,4.354,tunnel
+能登岛水族馆,取景点,,,13,L_aquarium,Postmark_dolphins,-834.0,-4113.0,96.0,-73.613,33.117,dolphins
+能登岛水族馆,取景点,,,14,L_aquarium,Postmark_canopy,1600,-2016.3,96.0,-93.209,2.177,canopy
+能登岛水族馆,取景点,,,15,L_aquarium,Postmark_terrace,2473.1,-5527.0,96.0,-68.571,-4.756,terrace
+能登岛水族馆,取景点,,,16,L_aquarium,Postmark_scope,2806.3,-6183.3,96.0,-65.535,-5.615,scope
+能登岛水族馆,取景点,,,17,L_aquarium,Postmark_bay,2939.3,-6366.7,130.7,-105.355,-8.079,bay
+能登岛水族馆,取景点,,,18,L_aquarium,Postmark_tea,3357.7,-5661.0,96.0,-80.775,-7.563,tea
+能登岛水族馆,取景点,,,19,L_aquarium,Postmark_seal,1876.9,-2912.4,96.0,1.559,-4.927,seal
+能登岛水族馆,取景点,,,20,L_aquarium,Postmark_cars,3409.6,1483.0,96.0,-28.292,-13.006,cars
+能登岛水族馆,取景点,,,21,L_aquarium,Postmark_arena,8534.1,-4298.7,280.8,-45.653,-3.953,arena
+大野港,地图入口,11,3,0,L_ohno,Postmark_main,534.9,1203.6,1144.214,104.102,-5.085,酱油街与大野大桥
+大野港,取景点,,,1,L_ohno,Postmark_tower,-5927.6,1162.3,987.56,117.989,1.304,tower
+大野港,取景点,,,2,L_ohno,Postmark_bridge,188.4,1181.1,1126.14,176.532,-2.779,bridge
+大野港,取景点,,,3,L_ohno,Postmark_east,2564.8,1186.4,1077.231,81.043,-12.854,east
+大野港,取景点,,,4,L_ohno,Postmark_seaward,-542.6,83.4,1129.177,-98.248,-6.954,seaward
+大野港,取景点,,,5,L_ohno,Postmark_footpath,21069.3,1226.6,454.6,-120.215,-0.315,footpath
+大野港,取景点,,,6,L_ohno,Postmark_walkback,20554.7,-499.0,454.6,69.95,-0.23,walkback
+大野港,取景点,,,7,L_ohno,Postmark_port,20383.6,-3376.8,454.6,-17.74,-0.772,port
+大野港,取景点,,,8,L_ohno,Postmark_corner,19531.1,-2267.1,454.6,150.945,0.015,corner
+大野港,取景点,,,9,L_ohno,Postmark_slope,12437.2,4482.7,274.4,121.562,-0.752,slope
+大野港,取景点,,,10,L_ohno,Postmark_quay,3511.7,7123.9,96.0,102.982,-1.804,quay
+大野港,取景点,,,11,L_ohno,Postmark_boat,3509.8,12088.7,96.0,146.703,-17.792,boat
+大野港,取景点,,,12,L_ohno,Postmark_lane,7734.3,11349.3,96.0,81.857,0.837,lane
+大野港,取景点,,,13,L_ohno,Postmark_backstreet,8629.3,16343.9,96.0,-98.743,-0.311,backstreet
+大野港,取景点,,,14,L_ohno,Postmark_lighthouse,-9233.9,7687.8,620.9,120.448,13.268,lighthouse
+大野机关纪念馆,地图入口,11,4,0,L_karakuri,Postmark_main,-895.3,-486.3,96.0,15.667,10.799,齿轮与木构回廊
+大野机关纪念馆,取景点,,,1,L_karakuri,Postmark_crown,967.0,286.6,96.0,-165.409,15.29,crown
+大野机关纪念馆,取景点,,,2,L_karakuri,Postmark_windows,718.2,-524.1,96.0,-160.692,1.396,windows
+大野机关纪念馆,取景点,,,3,L_karakuri,Postmark_gear,0,665.2,96.0,-90.0,-1.044,gear
+大野机关纪念馆,取景点,,,4,L_karakuri,Postmark_puzzle,-157.7,-744.9,96.0,-91.344,-27.38,puzzle
+大野机关纪念馆,取景点,,,5,L_karakuri,Postmark_invention,81.2,13.3,96.0,179.704,-0.521,invention
+大野机关纪念馆,取景点,,,6,L_karakuri,Postmark_sail,736.6,-337.2,96.0,-174.2,-5.656,sail
+大野机关纪念馆,取景点,,,7,L_karakuri,Postmark_corridor,2065.3,1203.1,96.0,-98.978,-0.726,corridor
+大野机关纪念馆,取景点,,,8,L_karakuri,Postmark_gallery,-1255.2,1185.1,96.0,-130.566,0.518,gallery
+大野机关纪念馆,取景点,,,9,L_karakuri,Postmark_lobby,1869.0,4245.0,96.0,-119.066,-2.396,lobby
+大野机关纪念馆,取景点,,,10,L_karakuri,Postmark_workshop,1764.0,5749.6,96.0,133.134,-6.447,workshop
+大野机关纪念馆,取景点,,,11,L_karakuri,Postmark_front,2601.8,5696.1,96.0,-116.692,2.63,front
+大野机关纪念馆,取景点,,,12,L_karakuri,Postmark_roof,-1787.2,-2134.6,96.0,50.381,4.071,roof
+大野机关纪念馆,取景点,,,13,L_karakuri,Postmark_approach,3541.7,7843.2,96.0,-117.734,1.714,approach
+大野机关纪念馆,取景点,,,14,L_karakuri,Postmark_harbour,2913.1,1094.9,96.0,13.416,0.454,harbour
+酱油之乡 醪藏,地图入口,11,5,0,L_moromi,Postmark_main,-130.7,393.4,96.0,-68.972,-3.953,乌冬与奶油红豆汤
+酱油之乡 醪藏,取景点,,,1,L_moromi,Postmark_meal,134.8,89.8,96.0,-30.642,-32.429,meal
+酱油之乡 醪藏,取景点,,,2,L_moromi,Postmark_beam,117.3,242.7,96.0,-115.497,14.954,beam
+酱油之乡 醪藏,取景点,,,3,L_moromi,Postmark_lunch,-37.0,-346.7,96.0,-86.104,-7.334,lunch
+和仓温泉 滨鹤,地图入口,11,6,0,L_hamazuru,Postmark_main,157.6,341.6,96.0,-106.444,-6.532,宴会厅与海鲜船盛
+和仓温泉 滨鹤,取景点,,,1,L_hamazuru,Postmark_boat,-91.1,-192.1,96.0,-75.791,-37.414,boat
+和仓温泉 滨鹤,取景点,,,2,L_hamazuru,Postmark_sashimi,257.9,-140.1,96.0,-101.173,-34.893,sashimi
+和仓温泉 滨鹤,取景点,,,3,L_hamazuru,Postmark_room,-143.8,-464.6,96.0,107.566,-9.282,room
+和仓温泉 滨鹤,取景点,,,4,L_hamazuru,Postmark_stage,151.7,388.4,96.0,119.198,-6.875,stage
+山代温泉 天祥,地图入口,11,7,0,L_yunokuni,Postmark_main,-138.8,1367.1,96.0,-85.875,10.542,日式套房与露天浴池
+山代温泉 天祥,取景点,,,1,L_yunokuni,Postmark_lobby,-323.7,-819.6,96.0,114.385,11.574,lobby
+山代温泉 天祥,取景点,,,2,L_yunokuni,Postmark_upstairs,-693.6,580.8,467.5,-24.797,-18.392,upstairs
+山代温泉 天祥,取景点,,,3,L_yunokuni,Postmark_room,0,-2006.9,96.0,-105.069,-9.282,room
+山代温泉 天祥,取景点,,,4,L_yunokuni,Postmark_bath,-71.7,-3122.3,96.0,-33.506,-15.986,bath
+山代温泉 天祥,取景点,,,5,L_yunokuni,Postmark_door,56.3,-1665.6,96.0,-104.897,-5.959,door
+犀川,地图入口,11,8,0,L_saigawa,Postmark_main,504.6,4942.0,96.0,-95.635,4.318,犀川大桥与犀星之路
+犀川,取景点,,,1,L_saigawa,Postmark_bank,-3480.0,5165.0,96.0,-60.519,3.579,bank
+犀川,取景点,,,2,L_saigawa,Postmark_deck,2865.0,953.6,553.6,-172.94,1.951,deck
+犀川,取景点,,,3,L_saigawa,Postmark_gate,3871.6,628.9,553.6,-159.525,2.701,gate
+犀川,取景点,,,4,L_saigawa,Postmark_lamp,795.2,985.9,553.6,-126.985,29.533,lamp
+犀川,取景点,,,5,L_saigawa,Postmark_bay,1400,906.6,553.6,53.658,-31.066,bay
+犀川,取景点,,,6,L_saigawa,Postmark_east,1854.0,191.0,96.0,-170.219,-0.831,east
+犀川,取景点,,,7,L_saigawa,Postmark_shore,966.1,4082.4,96.0,-104.636,4.58,shore
+犀川,取景点,,,8,L_saigawa,Postmark_downstream,2831.1,-4635.0,96.0,120.508,4.231,downstream
+犀川,取景点,,,9,L_saigawa,Postmark_west,-3177.9,-1530.0,553.6,25.55,5.679,west
+犀川,取景点,,,10,L_saigawa,Postmark_span,-3785.4,2560.0,553.6,-31.57,-0.639,span
+犀川,取景点,,,11,L_saigawa,Postmark_stairs,1314.0,2270.0,96.0,-13.537,16.074,stairs
+犀川,取景点,,,12,L_saigawa,Postmark_crest,2533.0,2001.0,553.6,157.11,-6.213,crest
+犀川,取景点,,,13,L_saigawa,Postmark_sakura,-31.5,21151.0,553.6,-83.657,0.516,sakura
+犀川,取景点,,,14,L_saigawa,Postmark_promenade,463.2,14657.8,553.6,99.235,-1.32,promenade
+犀川,取景点,,,15,L_saigawa,Postmark_phone,519.7,15041.0,553.6,138.466,-5.997,phone
+犀川,取景点,,,16,L_saigawa,Postmark_willow,-3186.4,4584.0,96.0,-108.758,7.142,willow
+犀川,取景点,,,17,L_saigawa,Postmark_arcade,6001.9,654.1,553.6,-3.145,0.405,arcade
+犀川,取景点,,,18,L_saigawa,Postmark_nomachi,-5343.0,-752.0,553.6,-40.562,4.747,nomachi
+犀川,取景点,,,19,L_saigawa,Postmark_cycle,721.4,941.4,553.6,23.967,-16.781,cycle
+犀川,取景点,,,20,L_saigawa,Postmark_upstream,-1332.0,1062.0,553.6,100.154,-3.341,upstream
+犀川,取景点,,,21,L_saigawa,Postmark_meadow,-1225.0,17708.4,96.0,-73.279,4.66,meadow
+犀川,取景点,,,22,L_saigawa,Postmark_episode,-1926.3,26694.1,96.0,-79.515,-11.058,episode
+犀川,取景点,,,23,L_saigawa,Postmark_show,-2206.2,27741.4,96.0,-90.057,-5.214,show
+犀川,取景点,,,24,L_saigawa,Postmark_weir,-2194.2,27291.7,96.0,-159.22,-5.369,weir
+犀川,取景点,,,25,L_saigawa,Postmark_fork,-2217.1,27463.3,96.0,-55.481,-0.359,fork
+犀川,取景点,,,26,L_saigawa,Postmark_terrace,-1131.8,27188.2,233.4,-155.825,-6.012,terrace
+手取游乐园,地图入口,12,1,0,L_tedori,Postmark_main,-3200,-4300,96.0,-35.855,7.62,摩天轮与神秘小屋
+手取游乐园,取景点,,,1,L_tedori,Postmark_ticket,-2891.1,-4591.0,96.0,-19.068,9.225,ticket
+手取游乐园,取景点,,,2,L_tedori,Postmark_midway,-3522.4,-2362.1,96.0,-38.377,7.85,midway
+手取游乐园,取景点,,,3,L_tedori,Postmark_wheel,961.5,-6033.6,96.0,-37.861,22.575,wheel
+手取游乐园,取景点,,,4,L_tedori,Postmark_twin,-2400,-6400,96.0,-65.019,15.756,twin
+手取游乐园,取景点,,,5,L_tedori,Postmark_mini,-2782.9,-5113.9,96.0,-73.27,-5.329,mini
+手取游乐园,取景点,,,6,L_tedori,Postmark_dragon,-5288.1,-6380.9,239.85,-38.491,-4.24,dragon
+手取游乐园,取景点,,,7,L_tedori,Postmark_skyjet,-4611.2,-3394.8,508.7,-139.045,0.573,skyjet
+手取游乐园,取景点,,,8,L_tedori,Postmark_frog,-5573.1,-3300,96.0,-180.0,16.387,frog
+手取游乐园,取景点,,,9,L_tedori,Postmark_mystery,-5661.4,350.0,96.0,-180.0,7.563,mystery
+手取游乐园,取景点,,,10,L_tedori,Postmark_illusion,-5679.5,-1402.1,96.0,-175.027,8.766,illusion
+手取游乐园,取景点,,,11,L_tedori,Postmark_tilted,-6999.7,-955.2,96.0,-90.0,-2.636,tilted
+手取游乐园,取景点,,,12,L_tedori,Postmark_swing,-4912.7,-254.5,96.0,-53.445,9.11,swing
+手取游乐园,取景点,,,13,L_tedori,Postmark_heli,-5700,-3900,96.0,-57.227,5.558,heli
+手取游乐园,取景点,,,14,L_tedori,Postmark_horse,-699.4,-4219.8,96.0,-56.138,5.042,horse
+手取游乐园,取景点,,,15,L_tedori,Postmark_kart,2534.6,-6242.6,96.0,-95.271,4.756,kart
+手取游乐园,取景点,,,16,L_tedori,Postmark_camel,2018.7,-4126.7,96.0,-25.771,8.709,camel
+手取游乐园,取景点,,,17,L_tedori,Postmark_pond,-4362.7,-8236.1,96.0,-96.818,-6.532,pond
+手取游乐园,取景点,,,18,L_tedori,Postmark_hockey,-3146.8,535.3,96.0,90.0,-7.105,hockey
+手取游乐园,取景点,,,19,L_tedori,Postmark_games,-2744.1,1628.3,96.0,90.0,-5.214,games
+手取游乐园,取景点,,,20,L_tedori,Postmark_food,-1167.3,398.3,96.0,114.098,-6.016,food
+手取游乐园,取景点,,,21,L_tedori,Postmark_fish,74.9,-613.8,96.0,90.0,-4.412,fish
+手取游乐园,取景点,,,22,L_tedori,Postmark_gate,-5388.1,1231.9,96.0,90.0,10.485,gate
+竪町商店街,地图入口,12,2,0,L_tatemachi,Postmark_main,-196.4,-23658.1,96.0,80.799,6.073,钟表店与步行街
+竪町商店街,取景点,,,1,L_tatemachi,Postmark_wing,-209.6,-25123.7,96.0,25.336,11.23,wing
+竪町商店街,取景点,,,2,L_tatemachi,Postmark_watch,157.0,-25075.3,96.0,1.616,40.394,watch
+竪町商店街,取景点,,,3,L_tatemachi,Postmark_avenue,46.5,-25649.1,96.0,87.445,2.922,avenue
+竪町商店街,取景点,,,4,L_tatemachi,Postmark_belsel,-236.7,641.1,96.0,31.983,26.413,belsel
+竪町商店街,取景点,,,5,L_tatemachi,Postmark_south,57.8,15078.4,96.0,-91.432,2.12,south
+竪町商店街,取景点,,,6,L_tatemachi,Postmark_shopping,80.3,2972.2,96.0,-95.959,1.203,shopping
+金泽 GAMERS,地图入口,12,3,0,L_gamers,Postmark_main,393.7,777.1,96.0,-131.196,-3.38,徽章与扭蛋
+金泽 GAMERS,取景点,,,1,L_gamers,Postmark_shop,-392.7,697.1,96.0,-57.227,-4.412,shop
+金泽 GAMERS,取景点,,,2,L_gamers,Postmark_aisle,-42.1,-334.6,96.0,41.15,-5.959,aisle
+金泽 GAMERS,取景点,,,3,L_gamers,Postmark_badges,-359.1,-56.2,96.0,179.988,-17.934,badges
+金泽 GAMERS,取景点,,,4,L_gamers,Postmark_counter,-130.9,287.5,96.0,-101.287,-11.058,counter
+金泽 GAMERS,取景点,,,5,L_gamers,Postmark_capsules,574.0,102.5,96.0,-25.313,-10.714,capsules
+金泽 GAMERS,取景点,,,6,L_gamers,Postmark_hall,-612.7,-694.0,96.0,-141.967,-3.037,hall
+APINA 野野市,地图入口,12,4,0,L_apina,Postmark_main,2.5,251.4,96.0,-87.479,-5.157,棒球练习场 四号打席
+APINA 野野市,取景点,,,1,L_apina,Postmark_gate,-146.0,751.6,96.0,-67.655,-8.021,gate
+APINA 野野市,取景点,,,2,L_apina,Postmark_hall,1012.0,722.0,96.0,177.696,-6.016,hall
+APINA 野野市,取景点,,,3,L_apina,Postmark_counter,-1028.1,819.4,96.0,47.854,-5.214,counter
+健民运动广场,地图入口,12,5,0,L_ice,Postmark_main,927.0,722.0,96.0,-160.531,4.068,室内滑冰场
+健民运动广场,取景点,,,1,L_ice,Postmark_boards,2684.0,-652.0,100.7,124.698,-6.474,boards
+健民运动广场,取景点,,,2,L_ice,Postmark_rink,1590.0,32.0,96.0,-179.611,4.927,rink
+健民运动广场,取景点,,,3,L_ice,Postmark_shoes,2645.1,542.4,100.7,-24.568,-7.448,shoes
+健民运动广场,取景点,,,4,L_ice,Postmark_entry,3095.0,512.5,100.7,-167.349,-3.724,entry
+谜屋咖啡店,地图入口,12,6,0,L_nazoya,Postmark_main,-3.4,579.5,96.0,-92.521,-7.62,金泽杜之里店
+谜屋咖啡店,取景点,,,1,L_nazoya,Postmark_door,-213.6,1494.2,91.6,-72.869,5.901,door
+谜屋咖啡店,取景点,,,2,L_nazoya,Postmark_case,-289.4,384.5,96.0,-96.704,-46.009,case
+谜屋咖啡店,取景点,,,3,L_nazoya,Postmark_counter,-87.1,-348.4,96.0,-90.802,-6.474,counter
+谜屋咖啡店,取景点,,,4,L_nazoya,Postmark_jar,354.6,-474.3,96.0,-106.902,3.037,jar
+谜屋咖啡店,取景点,,,5,L_nazoya,Postmark_study,-245.7,559.1,96.0,179.645,-14.668,study
+妙立寺,地图入口,12,7,0,L_myoryuji,Postmark_main,-163.6,2553.1,96.0,-84.958,14.095,暗井与朱红阶梯
+妙立寺,取景点,,,1,L_myoryuji,Postmark_gate,24.8,3927.1,96.0,-92.177,7.105,gate
+妙立寺,取景点,,,2,L_myoryuji,Postmark_courtyard,-151.0,2262.8,96.0,-83.869,15.584,courtyard
+妙立寺,取景点,,,3,L_myoryuji,Postmark_ema,-469.2,1653.6,96.0,-107.017,-5.615,ema
+妙立寺,取景点,,,4,L_myoryuji,Postmark_door,-36.0,1746.0,96.0,-88.625,13.178,door
+妙立寺,取景点,,,5,L_myoryuji,Postmark_hatch,-234.3,542.7,247.2,-108.163,-43.201,hatch
+妙立寺,取景点,,,6,L_myoryuji,Postmark_stairs,342.7,448.3,247.2,-90.573,7.047,stairs
+妙立寺,取景点,,,7,L_myoryuji,Postmark_hall,-36.4,680.2,247.2,-103.522,-3.61,hall
+妙立寺,取景点,,,8,L_myoryuji,Postmark_upper,325.1,-287.1,497.8,-88.052,-9.053,upper
+妙立寺,取景点,,,9,L_myoryuji,Postmark_altar,-263.2,-56.5,247.2,-91.203,-2.636,altar
+妙立寺,取景点,,,10,L_myoryuji,Postmark_shoji,573.0,-383.8,497.8,-128.847,-5.386,shoji

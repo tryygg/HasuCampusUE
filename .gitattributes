@@ -1,0 +1,13 @@
+* -text
+*.uasset binary
+*.umap binary
+*.glb binary
+*.png binary
+*.webp binary
+*.wmesh binary
+*.bin binary
+*.mp3 binary
+*.wav binary
+*.ico binary
+*.jpg binary
+*.woff2 binary
