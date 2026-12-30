@@ -255,6 +255,8 @@ UTexture2D* Upload(TArray<FImage>& Images)
 
 #include "residentSkin.inl"
 #include "residentActor.inl"
+#include "Misc/ConfigCacheIni.h"
+#include "residentMotion.inl"
 #include "residentWorld.inl"
 #include "festivalRead.inl"
 #include "festivalFlow.inl"

@@ -6,3 +6,7 @@ Intermediate/
 *.sln
 StagedBuilds/
 /Builds/
+
+# Locally installed NVIDIA UE SDK
+/Plugins/DLSS/
+/Plugins/StreamlineNGXCommon/

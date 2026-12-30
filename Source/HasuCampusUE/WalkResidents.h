@@ -18,9 +18,14 @@ class FWalkResidents
     static bool IsCampus(const FString& Map);
     void Tick(ACharacter* Walker, const FString& Map, const FString& PlayerId, bool HideHead,
               const FLinearColor& Ink);
-    void Apply(const FJsonObject& Packet);
+    FString Nearest() const;
+    FString VisibleId() const;
+    FString NameOf(const FString& Id) const;
+    TArray<FString> Choices(const FString& Id,const FString& Group) const;
+    void Select(const FString& Id,const FString& Group,const FString& Value);
+    FString CurrentValue(const FString& Id,const FString& Group) const;
+    void ResetAll();
     bool DormView(const FVector& Focus, const FVector& Wanted, FVector& Position) const;
-    void Publish(FJsonObject& State) const;
     bool CanEnter(const FString& Id, FVector& Feet, double& Yaw) const;
     double Height(const FString& Id) const;
     double Lift(const FString& Id) const;

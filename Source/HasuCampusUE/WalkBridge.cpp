@@ -1,17 +1,59 @@
 #include "WalkBridge.h"
 #include "WalkResidents.h"
+#include "ProceduralMeshComponent.h"
+#include "Components/StaticMeshComponent.h"
+#include "Components/InstancedStaticMeshComponent.h"
+#include "Components/VolumetricCloudComponent.h"
+#include "Engine/StaticMesh.h"
+#include "Widgets/Layout/SDPIScaler.h"
+#include "Widgets/SLeafWidget.h"
+#include "Rendering/DrawElements.h"
+#include "Fonts/FontMeasure.h"
+#include "Async/Async.h"
 #include "CollisionShape.h"
-#include "SWebBrowserView.h"
-#include "IWebBrowserWindow.h"
-#include "WebBrowserModule.h"
+#include "Widgets/SOverlay.h"
+#include "Widgets/Layout/SScaleBox.h"
+#include "Widgets/Layout/SConstraintCanvas.h"
+#include "Widgets/Images/SImage.h"
+#include "Widgets/Layout/SBorder.h"
+#include "Widgets/Layout/SScrollBox.h"
+#include "Widgets/Layout/SBox.h"
+#include <atomic>
+#include "IMediaEventSink.h"
+#include "Widgets/Input/SSlider.h"
+#include "Widgets/Notifications/SProgressBar.h"
+#include "Engine/SkyLight.h"
+#include "Engine/PointLight.h"
+#include "Components/SkyLightComponent.h"
+#include "Components/PointLightComponent.h"
+#include "Materials/MaterialParameterCollectionInstance.h"
+#include "Widgets/Input/SButton.h"
+#include "Widgets/Text/STextBlock.h"
+#include "Widgets/Input/SSearchBox.h"
+#include "Widgets/Views/SListView.h"
+#include "Styling/CoreStyle.h"
+#include "Brushes/SlateRoundedBoxBrush.h"
+#include "MediaPlayer.h"
+#include "MediaSoundComponent.h"
+#include "Misc/ConfigCacheIni.h"
+#include "HAL/IConsoleManager.h"
+#if CAMPUS_DLSS
+#include "DLSSLibrary.h"
+#endif
 #include "Engine/LocalPlayer.h"
 #include "Components/AudioComponent.h"
+#include "Sound/SoundWaveProcedural.h"
 #include "Components/DirectionalLightComponent.h"
 #include "Components/ExponentialHeightFogComponent.h"
 #include "Engine/ExponentialHeightFog.h"
 #include "Materials/MaterialParameterCollection.h"
 #include "Kismet/KismetMaterialLibrary.h"
 #include "Engine/Texture2D.h"
+#include "ImageUtils.h"
+#include "ImageCore.h"
+#include "Engine/AssetManager.h"
+#include "Engine/StreamableManager.h"
+#include "Brushes/SlateNoResource.h"
 #include "Misc/CoreDelegates.h"
 #include "Misc/DateTime.h"
 #include "Containers/StringConv.h"
@@ -36,11 +78,8 @@
 #include "GameFramework/HUD.h"
 #include "GameFramework/PlayerController.h"
 #include "Kismet/GameplayStatics.h"
-#include "Misc/Base64.h"
 #include "Misc/FileHelper.h"
 #include "Misc/Paths.h"
-#include "Policies/CondensedJsonPrintPolicy.h"
-#include "Serialization/JsonWriter.h"
 #include "Serialization/JsonReader.h"
 #include "Serialization/JsonSerializer.h"
 #include "UObject/UnrealType.h"
@@ -102,85 +141,73 @@ static bool Event(UObject* Object, const TCHAR* Key)
     Object->ProcessEvent(Fn, nullptr);
     return true;
 }
-static FString JsonText(const Json& Object)
-{
-    FString Output;
-    auto Writer = TJsonWriterFactory<TCHAR, TCondensedJsonPrintPolicy<TCHAR>>::Create(&Output);
-    FJsonSerializer::Serialize(Object.ToSharedRef(), Writer);
-    return Output;
-}
 static FString Files()
 {
     return FPaths::ConvertRelativePathToFull(FPaths::ProjectContentDir() / TEXT("WalkUI"));
 }
-static FString Address()
-{
-    FString Filename = Files() / TEXT("index.html");
-    FPaths::NormalizeFilename(Filename);
-    // CEF canonicalizes file URLs before OnBeforeNavigation. Use escaped
-    // UTF-8 even if the portable folder contains spaces or Chinese text.
-    FString Url(TEXT("file:///"));
-    const FTCHARToUTF8 Encoded(*Filename);
-    const TCHAR Hex[] = TEXT("0123456789ABCDEF");
-    for (int32 i = 0; i < Encoded.Length(); ++i)
-    {
-        const uint8 C = uint8(Encoded.Get()[i]);
-        if ((C >= 'a' && C <= 'z') || (C >= 'A' && C <= 'Z') || (C >= '0' && C <= '9') || C == '/' || C == ':' ||
-            C == '_' || C == '.' || C == '-' || C == '~' || C == '(' || C == ')' || C == '!' || C == '&' ||
-            C == '+' || C == ',' || C == '@' || C == 36 || C == 39 || C == '=' || C == ';')
-            Url.AppendChar(TCHAR(C));
-        else
-        {
-            Url.AppendChar('%');
-            Url.AppendChar(Hex[C >> 4]);
-            Url.AppendChar(Hex[C & 15]);
-        }
-    }
-    return Url;
-}
 } // namespace Walk
 using namespace Walk;
 
-// A held movement key belongs to the game viewport only. Returning false
-// lets the original web controls see the same event (shortcuts, IME and audio).
-// No process-wide or OS keyboard hooks are installed.
 struct FWalkKeys final : IInputProcessor
 {
-    explicit FWalkKeys(const TSharedPtr<SWebBrowserView>& View) : Panel(View) {}
-    TWeakPtr<SWebBrowserView> Panel;
     TSet<FKey> Held;
-    bool Paused = true;
-    bool OwnsFocus() const
+    TArray<FKey> Pressed;
+    bool Paused = false;
+    int32 IgnoreMouseFrames = 3;
+    const bool Tripod = FParse::Param(FCommandLine::Get(), TEXT("CampusTripod"));
+    double Wheel = 0;
+    bool ResetZoom = false;
+    virtual bool HandleMouseButtonDoubleClickEvent(FSlateApplication& App, const FPointerEvent& E) override
     {
-        const auto View = Panel.Pin();
-        return View && View->HasAnyUserFocusOrFocusedDescendants();
+        if (App.IsActive() && !Paused && E.GetEffectingButton() == EKeys::LeftMouseButton)
+            ResetZoom = true;
+        return false;
     }
-    virtual void Tick(const float, FSlateApplication&, TSharedRef<ICursor>) override
+    virtual void Tick(const float, FSlateApplication& App, TSharedRef<ICursor>) override
     {
-        if (!Held.IsEmpty() && (Paused || !OwnsFocus()))
-            Held.Reset();
-    }
-    virtual bool HandleKeyDownEvent(FSlateApplication&, const FKeyEvent& Event) override
-    {
-        const FKey K = Event.GetKey();
-        if (Paused || Event.IsAltDown() || Event.IsCommandDown() || !OwnsFocus())
-            return false;
-        if (K == EKeys::LeftControl || K == EKeys::RightControl)
+        if (!App.IsActive())
         {
-            Held.Add(K);
-            return false;
+            IgnoreMouseFrames = 3;
+            Held.Reset();
+            Pressed.Reset();
+            Wheel = 0;
         }
-        if (Event.IsControlDown())
+    }
+    virtual bool HandleKeyDownEvent(FSlateApplication& App, const FKeyEvent& Event) override
+    {
+        if (!App.IsActive() || Event.IsCommandDown())
             return false;
-        if (K == EKeys::W || K == EKeys::A || K == EKeys::S || K == EKeys::D || K == EKeys::Left ||
-            K == EKeys::Right || K == EKeys::Up || K == EKeys::Down || K == EKeys::LeftShift ||
-            K == EKeys::RightShift || K == EKeys::SpaceBar)
+        const FKey K = Event.GetKey();
+        if (K == EKeys::LeftAlt || K == EKeys::RightAlt)
+        {
+            if (!Event.IsRepeat())
+                Pressed.Add(K);
+            return true;
+        }
+        if (Event.IsAltDown())
+            return false;
+        if (K == EKeys::Tab)
+        {
+            if (!Event.IsRepeat())
+                Pressed.Add(K);
+            return true;
+        }
+        if (!Event.IsRepeat())
+            Pressed.Add(K);
+        if (!Paused)
             Held.Add(K);
         return false;
     }
-    virtual bool HandleKeyUpEvent(FSlateApplication&, const FKeyEvent& Event) override
+    virtual bool HandleKeyUpEvent(FSlateApplication&, const FKeyEvent& E) override
     {
-        Held.Remove(Event.GetKey());
+        Held.Remove(E.GetKey());
+        return false;
+    }
+    virtual bool HandleMouseWheelOrGestureEvent(FSlateApplication&, const FPointerEvent& E,
+                                                const FPointerEvent*) override
+    {
+        if (!Paused)
+            Wheel += E.GetWheelDelta();
         return false;
     }
     double Axis(const FKey& Pos, const FKey& Neg) const
@@ -189,9 +216,14 @@ struct FWalkKeys final : IInputProcessor
     }
     virtual const TCHAR* GetDebugName() const override
     {
-        return TEXT("Campus movement");
+        return TEXT("Campus native input");
     }
 };
+#include "bridgeClimate.inl"
+#include "nativeAerial.inl"
+#include "nativeFloor.inl"
+#include "nativeGesture.inl"
+#include "nativePanel.inl"
 #include "bridgeStartup.inl"
 #include "bridgeScene.inl"
 #include "bridgeCamera.inl"

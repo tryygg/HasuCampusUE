@@ -146,6 +146,8 @@ struct FResidentWorld
     bool UseSight = false;
     int64 RetiredBytes = 0;
     FString Near;
+    WalkResidents::FDoc Tables;
+    TMap<FString,WalkResidents::FMovement> Motion;
 };
 FWalkResidents::FWalkResidents() : Data(MakeUnique<FResidentWorld>())
 {
@@ -180,6 +182,9 @@ FWalkResidents::FWalkResidents() : Data(MakeUnique<FResidentWorld>())
                 Spot.Fits.Add(Code);
         }
     }
+    Data->Tables=LoadMotionTable(Root()/TEXT("motion.json"));
+    if(!Data->Tables)return;
+    for(const auto& Pair:Data->Places)Data->Motion.Add(Pair.Key).Restore(Pair.Key,Pair.Value);
     Data->Surface.Reset(LoadObject<UMaterialInterface>(nullptr, TEXT("/Game/Hasu/Materials/M_Resident.M_Resident")));
     Data->Eyes.Reset(
         LoadObject<UMaterialInterface>(nullptr, TEXT("/Game/Hasu/Materials/M_ResidentShine.M_ResidentShine")));
@@ -244,6 +249,8 @@ void FWalkResidents::Tick(ACharacter* Walker, const FString& Map, const FString&
                 Owner->Home.Z = Ground.ImpactPoint.Z;
         }
         const FVector At = Active ? Feet : Owner->Home;
+        Data->Motion.FindChecked(Id).Animate(*Owner,Data->Tables,Data->Tables->GetObjectField(TEXT("cast"))->GetObjectField(Id),
+                                               Walker,Active,HideHead);
         const auto Previous = Owner->Wearing;
         Owner->Update(U, At, Active && HideHead, Data->Surface.Get(), Data->Eyes.Get(), Data->ImageReader);
         Owner->Illuminate(Ink);
@@ -265,58 +272,90 @@ bool FWalkResidents::DormView(const FVector& Focus, const FVector& Wanted, FVect
 {
     return Data->UseSight && Data->Sight.Shorten(Focus, Wanted, Position);
 }
-void FWalkResidents::Apply(const FJsonObject& Packet)
+FString FWalkResidents::Nearest() const {return Data->Near;}
+FString FWalkResidents::VisibleId() const
 {
-    using namespace WalkResidents;
-    FString Id, Fit, Mood;
-    if (!Packet.TryGetStringField(TEXT("id"), Id) || !Packet.TryGetStringField(TEXT("fit"), Fit) ||
-        !Packet.TryGetStringField(TEXT("mood"), Mood) || Mood.Len() > 64)
-        return;
-    const FSpot* Spot = Data->Places.Find(Id);
-    auto* Owner = Data->Visible.Find(Id);
-    if (!Spot || !Owner || !Spot->Fits.Contains(Fit))
-        return;
-    const TArray<TSharedPtr<FJsonValue>>* Values = nullptr;
-    const TArray<TSharedPtr<FJsonValue>>* Face = nullptr;
-    if (!Packet.TryGetArrayField(TEXT("frame"), Values) || Values->Num() != PoseSize ||
-        !Packet.TryGetArrayField(TEXT("face"), Face) || Face->Num() > 10 || Face->Num() % 2 != 0)
-        return;
-    FPose Pose;
-    for (int32 I = 0; I < PoseSize; ++I)
-    {
-        double V;
-        if (!(*Values)[I]->TryGetNumber(V) || !FMath::IsFinite(V) || FMath::Abs(V) > (I == 115 ? 100000. : 8.))
-            return;
-        Pose.Frame[I] = float(V);
-    }
-    for (int32 I = 0; I < Face->Num(); I += 2)
-    {
-        FString Key;
-        double Weight;
-        if (!(*Face)[I]->TryGetString(Key) || Key.Len() > 64 || !(*Face)[I + 1]->TryGetNumber(Weight) ||
-            Weight < 0. || Weight > 1.)
-            return;
-        Pose.Face.Emplace(Key, float(Weight));
-    }
-    Pose.Mood = Mood;
-    auto& Actor = **Owner;
-    Actor.Wanted = Fit;
-    Actor.Latest = MoveTemp(Pose);
-    Actor.Dirty = true;
+    for(const auto& Pair:Data->Visible)return Pair.Key;
+    return {};
 }
-void FWalkResidents::Publish(FJsonObject& State) const
+FString FWalkResidents::NameOf(const FString& Id) const
 {
-    TArray<TSharedPtr<FJsonValue>> Actors;
-    for (const auto& Entry : Data->Visible)
+    return Data->Tables?WalkResidents::Field(Data->Tables->GetObjectField(TEXT("cast"))->GetObjectField(Id),TEXT("label")):Id;
+}
+TArray<FString> FWalkResidents::Choices(const FString& Id,const FString& Group) const
+{
+    TArray<FString> Result;
+    if(!Data->Tables || !Data->Motion.Contains(Id))return Result;
+    if(Group==TEXT("服装"))
     {
-        TArray<TSharedPtr<FJsonValue>> Row;
-        Row.Add(MakeShared<FJsonValueString>(Entry.Key));
-        Row.Add(MakeShared<FJsonValueString>(Entry.Value->Current()));
-        Row.Add(MakeShared<FJsonValueString>(Entry.Value->Failed));
-        Actors.Add(MakeShared<FJsonValueArray>(MoveTemp(Row)));
+        Result=Data->Places.FindChecked(Id).Fits.Array();
+        Result.Sort();
+        return Result;
     }
-    State.SetArrayField(TEXT("nearby"), MoveTemp(Actors));
-    State.SetStringField(TEXT("near"), Data->Near);
+    if (Group==TEXT("姿势"))
+    {
+        Result.Add(TEXT("idle"));
+        for (const auto& Row:Data->Tables->GetArrayField(TEXT("gestures"))) Result.Add(Row->AsString());
+        return Result;
+    }
+    auto Faces=Data->Tables->GetObjectField(TEXT("cast"))->GetObjectField(Id)->GetObjectField(TEXT("faces"));
+    if (Group==TEXT("嘴型"))
+    {
+        Result.Add(TEXT("auto"));
+        for (const auto& Row:Faces->GetArrayField(TEXT("mouths"))) Result.Add(Row->AsString());
+    }
+    else if (Group==TEXT("表情"))
+    {
+        for (const auto& Row:Faces->GetArrayField(TEXT("controls"))) Result.Add(Row->AsString());
+        const FString Neutral=Result.Contains(TEXT("normal")) ? TEXT("normal") : TEXT("normal-01");
+        if (Result.Remove(Neutral)) Result.Insert(Neutral,0);
+        TSet<FString> Aliased;
+        for (const auto& Entry:Faces->GetObjectField(TEXT("aliases"))->Values) Aliased.Add(Entry.Value->AsString());
+        for (const auto& Entry:Faces->GetArrayField(TEXT("raw")))
+            if (!Aliased.Contains(Entry->AsString())) Result.AddUnique(Entry->AsString());
+    }
+    return Result;
+}
+FString FWalkResidents::CurrentValue(const FString& Id,const FString& Group) const
+{
+    const auto* Item=Data->Motion.Find(Id);
+    if (!Item) return {};
+    if (Group==TEXT("服装")) return Item->Fit;
+    if (Group==TEXT("表情")) return Item->Mood;
+    if (Group==TEXT("嘴型")) return Item->Mouth;
+    return Item->Gesture;
+}
+void FWalkResidents::ResetAll()
+{
+    for (auto& Entry:Data->Motion)
+    {
+        const FString Section=TEXT("Campus.")+Entry.Key;
+        for (const auto* Key:{TEXT("服装"),TEXT("表情"),TEXT("嘴型"),TEXT("姿势")})
+            GConfig->RemoveKey(*Section,Key,GGameUserSettingsIni);
+        Entry.Value.Restore(Entry.Key,Data->Places.FindChecked(Entry.Key));
+    }
+    GConfig->Flush(false,GGameUserSettingsIni);
+}
+void FWalkResidents::Select(const FString& Id,const FString& Group,const FString& Value)
+{
+    auto* Item=Data->Motion.Find(Id);
+    if(!Item)return;
+    const FString Section=TEXT("Campus.")+Id;
+    if(Group==TEXT("reset"))
+    {
+        for (const auto* Key:{TEXT("服装"),TEXT("表情"),TEXT("嘴型"),TEXT("姿势")})
+            GConfig->RemoveKey(*Section,Key,GGameUserSettingsIni);
+        Item->Restore(Id,Data->Places.FindChecked(Id));
+    }
+    else if(Choices(Id,Group).Contains(Value))
+    {
+        if(Group==TEXT("服装"))Item->Fit=Value;
+        else if(Group==TEXT("表情"))Item->Mood=Value;
+        else if(Group==TEXT("嘴型"))Item->Mouth=Value;
+        else {Item->Gesture=Value;Item->LoadClip();}
+        GConfig->SetString(*Section,*Group, *Value,GGameUserSettingsIni);
+    }
+    GConfig->Flush(false,GGameUserSettingsIni);
 }
 bool FWalkResidents::CanEnter(const FString& Id, FVector& Feet, double& Yaw) const
 {

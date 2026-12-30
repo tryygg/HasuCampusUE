@@ -95,16 +95,24 @@ void UWalkBridge::UpdateCamera(float Dt)
     float Fov = float(
         2. * FMath::RadiansToDegrees(FMath::Atan(FMath::Tan(FMath::DegreesToRadians(VerticalFOV * .5)) * Aspect)));
     Fov = FMath::Clamp(Fov, 10.f, 161.f);
-    if (FPlatformTime::Seconds() - LastDrive > .75 && (Ahead || Side || Vertical || Pan || Tilt))
-        ClearMotion();
-    if (!FSlateApplication::Get().IsActive() && !FApp::IsUnattended())
+    double Azimuth = 0., Elevation = 0.;
+    // A capture change recentres the OS cursor. Discard only those transition samples.
+    const bool IsLooking = Keyboard && !Keyboard->Paused && Menu && !Keyboard->Tripod &&
+                           FSlateApplication::Get().IsActive() && ViewHost->Viewport->HasFocus();
+    if (Keyboard && !IsLooking)
+        Keyboard->IgnoreMouseFrames = 3;
+    if (IsLooking && Keyboard->IgnoreMouseFrames > 0)
+        --Keyboard->IgnoreMouseFrames;
+    else if (IsLooking && (!Overview || PC->IsInputKeyDown(EKeys::LeftMouseButton)))
     {
-        if (Ahead || Side || Vertical || Pan || Tilt)
-            ClearMotion();
+        float MX = 0, MY = 0;
+        PC->GetInputMouseDelta(MX, MY);
+        const double Rate = Overview ? 2. * UE_DOUBLE_PI / FMath::Max(Sz.Y, 1) : .004 * Menu->Sensitivity;
+        Azimuth -= Rate * MX;
+        Elevation += Rate * MY * (Menu->Inverted ? -1. : 1.);
     }
-    // Movement cannot wait on a browser paint or an audio file being decoded.
-    double AheadNow = Ahead, SideNow = Side, PanNow = Pan, TiltNow = Tilt, VerticalNow = Vertical;
-    bool SprintNow = Sprint;
+    double AheadNow = 0., SideNow = 0., PanNow = 0., TiltNow = 0., VerticalNow = 0.;
+    bool SprintNow = false;
     if (Keyboard && !Keyboard->Paused && !Overview && !Keyboard->Held.IsEmpty())
     {
         const auto& Keys = *Keyboard;
@@ -116,10 +124,28 @@ void UWalkBridge::UpdateCamera(float Dt)
                        double(Keys.Held.Contains(EKeys::LeftControl) || Keys.Held.Contains(EKeys::RightControl));
         SprintNow |= Keys.Held.Contains(EKeys::LeftShift) || Keys.Held.Contains(EKeys::RightShift);
     }
+    if (Menu && ((Menu->Page==TEXT("俯瞰") && Overview) || (Menu->Page.IsEmpty() && Menu->TouchMode())))
+    {
+        auto& Pad=*Menu->Gesture;
+        const double Rate=Overview ? 2.*UE_DOUBLE_PI/Menu->ViewExtent.Y : .004*Menu->Sensitivity;
+        Azimuth-=Pad.Orbit.X*Rate;
+        Elevation-=Pad.Orbit.Y*Rate*(Menu->Inverted?-1.:1.);
+        Pad.Orbit=FVector2f::ZeroVector;
+        if (Pad.Wheel!=0.f)
+        {
+            ZoomCamera(-100.*Pad.Wheel);
+            Pad.Wheel=0.f;
+        }
+        if (!Overview)
+        {
+            SideNow+=Pad.Stick.X;
+            AheadNow-=Pad.Stick.Y;
+            SprintNow |= Pad.Stick.SizeSquared()>.84f;
+        }
+    }
     const double Step = FMath::Clamp(double(Dt), 0., .09);
     const double H = FMath::RadiansToDegrees(Azimuth + 1.85 * PanNow * Step);
     const double V = FMath::RadiansToDegrees(Elevation + 1.20 * TiltNow * Step);
-    Azimuth = Elevation = 0.;
     if (Lens.IsValid())
     {
         FlightRot.Yaw = FRotator::NormalizeAxis(FlightRot.Yaw - H);
@@ -154,8 +180,8 @@ void UWalkBridge::UpdateCamera(float Dt)
                                                                              : .58));
         if (Festival)
         {
-            const FVector Feet =
-                Pawn->GetActorLocation() - FVector(0., 0., Pawn->GetCapsuleComponent()->GetScaledCapsuleHalfHeight());
+            const FVector Feet = Pawn->GetActorLocation() -
+                                 FVector(0., 0., Pawn->GetCapsuleComponent()->GetScaledCapsuleHalfHeight());
             const double Reach = FMath::Max(5., Step * Pawn->GetCharacterMovement()->MaxWalkSpeed + 3.);
             const auto Clear = [&](FVector Axis)
             {
@@ -206,7 +232,7 @@ void UWalkBridge::SavePicture(int32 W, int32 H, const TArray<FColor>& Pixels)
     StopCapture();
     if (W <= 0 || H <= 0 || Pixels.Num() != int64(W) * H)
     {
-        Execute(TEXT("window.campusPicture('')"));
+        Notify(TEXT("照片未保存"));
         return;
     }
     auto& Images = FModuleManager::LoadModuleChecked<IImageWrapperModule>(TEXT("ImageWrapper"));
@@ -222,15 +248,13 @@ void UWalkBridge::SavePicture(int32 W, int32 H, const TArray<FColor>& Pixels)
         Saved = !Data.IsEmpty() && FFileHelper::SaveArrayToFile(Data, *Filename);
         if (Saved)
         {
-            const FString Enc = FBase64::Encode(Data.GetData(), uint32(Data.Num()));
-            // CEF uses bounded IPC messages. Stream the preview after the file has been saved.
-            Execute(TEXT("window._hasuSnap=''"));
-            for (int32 Begin = 0; Begin < Enc.Len(); Begin += 49152)
-                Execute(FString(TEXT("window._hasuSnap+='")) + Enc.Mid(Begin, 49152) + TEXT("'"));
-            Execute(TEXT("window.campusPicture(window._hasuSnap);delete window._hasuSnap"));
+            if (Menu && (Menu->Page.IsEmpty() || Menu->Page==TEXT("俯瞰")) && !Menu->Hidden)
+                Menu->ShowPrint(W, H, Pixels);
+            else
+                Notify(TEXT("照片已保存  ·  Screenshots"));
             UE_LOG(LogCampusUI, Log, TEXT("Snapshot %dx%d %s"), W, H, *Filename);
         }
     }
     if (!Saved)
-        Execute(TEXT("window.campusPicture('')"));
+        Notify(TEXT("照片未保存"));
 }

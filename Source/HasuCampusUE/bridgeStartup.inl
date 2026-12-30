@@ -30,10 +30,10 @@ void UWalkBridge::ReleasePanel()
     }
     if (Panel)
     {
-        Panel->UnbindUObject(TEXT("walk"), this, true);
         if (ViewHost.IsValid())
             ViewHost->RemoveViewportWidgetContent(Panel.ToSharedRef());
         Panel.Reset();
+        Menu.Reset();
     }
     ViewHost.Reset();
 }
@@ -94,80 +94,80 @@ bool UWalkBridge::TryAttach()
     if (Panel && ViewHost.Get() == Host)
         return true;
     ReleasePanel();
-    if (!IWebBrowserModule::Get().IsWebModuleAvailable())
-    {
-        UE_LOG(LogCampusUI, Error, TEXT("WebBrowser module unavailable"));
-        Live = false;
-        return false;
-    }
-    const FString AddressUI = Address();
-    TWeakObjectPtr<UWalkBridge> Weak(this);
-    SAssignNew(Panel, SWebBrowserView)
-        .InitialURL(TEXT("about:blank"))
-        .SupportsTransparency(true)
-        .BrowserFrameRate(60)
-        .BackgroundColor(FColor::Transparent)
-        .ShowErrorMessage(false)
-        .SupportsThumbMouseButtonNavigation(false)
-        .JSBindingsInMainFrameOnly(true)
-        .OnBeforePopup_Lambda([](FString, FString) { return true; })
-        .OnSuppressContextMenu_Lambda([]() { return true; })
-        .OnBeforeNavigation_Lambda(
-            [AddressUI](const FString& Url, const FWebNavigationRequest&)
-            {
-                if (Url == TEXT("about:blank"))
-                    return false;
-                // Do not allow navigation away from the packaged local interface.
-                return !Url.Equals(AddressUI, ESearchCase::IgnoreCase);
-            })
-        .OnLoadCompleted_Lambda(
-            [Weak]()
-            {
-                if (Weak.IsValid())
-                    UE_LOG(LogCampusUI, Log, TEXT("UI document loaded"));
-            })
-        .OnLoadError_Lambda([]() { UE_LOG(LogCampusUI, Warning, TEXT("UI document not loaded")); })
-        .OnConsoleMessage_Lambda(
-            [](const FString& Msg, const FString&, int32 Line, EWebBrowserConsoleLogSeverity)
-            {
-#if !UE_BUILD_SHIPPING
-                UE_LOG(LogCampusUI, Log, TEXT("UI line %d %s"), Line, *Msg.Left(220));
-#endif
-            });
+    Panel = SNew(SOverlay);
+    Menu = MakeShared<FWalkPanel>(*this);
     ViewHost = Host;
     Host->AddViewportWidgetContent(Panel.ToSharedRef(), 50);
-    Keyboard = MakeShared<FWalkKeys>(Panel);
+    Keyboard = MakeShared<FWalkKeys>();
     FSlateApplication::Get().RegisterInputPreProcessor(Keyboard);
-    Panel->BindUObject(TEXT("walk"), this, true);
-    Panel->LoadURL(AddressUI);
-    Attached = FPlatformTime::Seconds();
-    UE_LOG(LogCampusUI, Log, TEXT("Attached local UI"));
+    Menu->StartVideo();
     return true;
-}
-void UWalkBridge::Execute(const FString& Script)
-{
-    if (Panel)
-        Panel->ExecuteJavascript(Script);
-}
-void UWalkBridge::Dispatch(const FString& Body)
-{
-    if (!Live || Body.Len() > 3072 || Inbox.Num() > 128)
-        return;
-    Json Message;
-    if (FJsonSerializer::Deserialize(TJsonReaderFactory<>::Create(Body), Message) && Message.IsValid())
-        Inbox.Add(MoveTemp(Message));
 }
 void UWalkBridge::FocusPanel()
 {
-    APlayerController* PC = Player.Get();
-    if (!PC || !Panel)
+    auto* PC = Player.Get();
+    if (!PC || !Keyboard || !Menu)
         return;
-    FInputModeGameAndUI Mode;
-    Mode.SetLockMouseToViewportBehavior(EMouseLockMode::DoNotLock)
-        .SetHideCursorDuringCapture(false)
-        .SetWidgetToFocus(Panel);
-    PC->SetInputMode(Mode);
-    PC->SetShowMouseCursor(true);
-    FSlateApplication::Get().SetKeyboardFocus(Panel, EFocusCause::SetDirectly);
-    Panel->SetBrowserKeyboardFocus();
+    const bool Open = Menu->Page.Len() || Menu->Cursor || Menu->TouchMode();
+    Keyboard->Paused = Open;
+    Keyboard->IgnoreMouseFrames = 3;
+    Keyboard->Held.Reset();
+    Keyboard->Wheel = 0;
+    PC->SetShowMouseCursor(Open);
+    if (Open)
+    {
+        // Keyboard shortcuts use the Slate input processor even while the game has released its mouse.
+        auto& App = FSlateApplication::Get();
+        App.ReleaseAllPointerCapture();
+        FInputModeUIOnly Mode;
+        Mode.SetLockMouseToViewportBehavior(EMouseLockMode::DoNotLock);
+        PC->SetInputMode(Mode);
+    }
+    else
+    {
+        PC->SetInputMode(FInputModeGameOnly());
+        FSlateApplication::Get().SetAllUserFocusToGameViewport();
+    }
+}
+void UWalkBridge::RefreshMenu()
+{
+    if (Menu)
+        Menu->Dirty = true;
+}
+void UWalkBridge::Notify(const FString& Message)
+{
+    if (Menu)
+        Menu->Note(Message);
+}
+void UWalkBridge::SetUpscaling(int32& Mode)
+{
+    float Scale = 80;
+    bool Active = false;
+#if CAMPUS_DLSS
+    if (Menu->CanDLSS)
+    {
+        bool Supported = false, Fixed = false;
+        float Best = 0, MinScale = 0, MaxScale = 0, Sharpness = 0;
+        if (Mode >= 0 && Mode < 3)
+        {
+            static constexpr UDLSSMode Modes[] = {UDLSSMode::Quality, UDLSSMode::Balanced, UDLSSMode::Performance};
+            UDLSSLibrary::GetDLSSModeInformation(Modes[Mode], FVector2D(ViewHost->Viewport->GetSizeXY()), Supported,
+                                                 Best, Fixed, MinScale, MaxScale, Sharpness);
+        }
+        UDLSSLibrary::EnableDLSS(Supported && Best > 0);
+        Active = Supported && Best > 0 && UDLSSLibrary::IsDLSSEnabled();
+        if (Active)
+            Scale = Best;
+    }
+#endif
+    if (!Active)
+    {
+        if (Mode < 3 || Mode > 5)
+            Mode = 4;
+        Scale = Mode == 3 ? 100.f : Mode == 4 ? 80.f : 67.f;
+    }
+    if (auto* C = IConsoleManager::Get().FindConsoleVariable(TEXT("r.ScreenPercentage")))
+        C->Set(Scale, ECVF_SetByCode);
+    Menu->ScalePercent = Scale;
+    UE_LOG(LogCampusUI, Display, TEXT("Native view: scaler=%d, render %.2f%%"), Mode, Scale);
 }

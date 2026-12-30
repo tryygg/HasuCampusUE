@@ -174,7 +174,7 @@ L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_court_Branch_47_118,Bark,可见�
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_lawn_edge_grass_119,CampusGreen,可见模型,932,否,0,932,932,ArtSource/raw/campus/campus_S_012.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_lawn_edge_soil_120,CampusBase,可见模型,789,否,0,789,789,ArtSource/raw/campus/campus_S_012.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_stage_stone_121,Stage,可见模型,27888,否,0,27888,27888,ArtSource/raw/campus/campus_S_012.glb
-L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_stage_props_122,Paint,可见模型,33984,是,33984,3170,35584,ArtSource/raw/campus/campus_N_009.glb
+L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_stage_props_122,Paint,可见模型,33984,否,0,33984,35584,ArtSource/raw/campus/campus_N_009.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_stage_bark_123,Bark,可见模型,36040,是,36040,10069,36040,ArtSource/raw/campus/campus_N_009.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_land_132_0,CampusHills,可见模型,201601,是,201601,2470,201601,ArtSource/raw/campus/campus_N_010.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_land_132_1,CampusHills,可见模型,201601,是,201601,1600,201601,ArtSource/raw/campus/campus_N_011.glb
@@ -334,9 +334,9 @@ L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_dorm_slope_320,Ground,可见模�
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_dorm_apron_321,Paint,可见模型,3930,否,0,3930,3930,ArtSource/raw/campus/campus_S_015.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_dorm_corner_322,Ground,可见模型,448,否,0,448,448,ArtSource/raw/campus/campus_S_015.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_dorm_side_fence_323,Paint,可见模型,2400,否,0,2400,2400,ArtSource/raw/campus/campus_S_015.glb
-L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_dorm_rail_324,Paint,可见模型,59240,是,59240,3009,60080,ArtSource/raw/campus/campus_N_013.glb
+L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_dorm_rail_324,Paint,可见模型,59240,否,0,59240,60080,ArtSource/raw/campus/campus_N_013.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_dorm_marks_325,Paint,可见模型,342,否,0,342,342,ArtSource/raw/campus/campus_S_015.glb
-L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_dorm_tufts_326,Paint,可见模型,43560,是,43560,252,43560,ArtSource/raw/campus/campus_N_013.glb
+L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_dorm_tufts_326,Paint,可见模型,43560,否,0,43560,43560,ArtSource/raw/campus/campus_N_013.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_hill_vines_327,Canopy,可见模型,6792,否,0,6792,6792,ArtSource/raw/campus/campus_S_015.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_hill_asphalt_328,Surface,可见模型,3216,否,0,3216,3216,ArtSource/raw/campus/campus_S_015.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_hill_walk_329,Surface,可见模型,1608,否,0,1608,1608,ArtSource/raw/campus/campus_S_015.glb
@@ -354,8 +354,8 @@ L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_hill_wall_left_cap_340,Surface,�
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_hill_bank_341,Ground,可见模型,4304,否,0,4304,4304,ArtSource/raw/campus/campus_S_015.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_hill_slope_342,Ground,可见模型,3752,否,0,3752,3752,ArtSource/raw/campus/campus_S_015.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_hill_ground_343,Ground,可见模型,12228,否,0,12228,12228,ArtSource/raw/campus/campus_S_015.glb
-L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_hill_fence_344,Paint,可见模型,20830,是,20830,11541,20830,ArtSource/raw/campus/campus_N_013.glb
-L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_hill_weeds_345,Paint,可见模型,29568,是,29568,252,29568,ArtSource/raw/campus/campus_N_013.glb
+L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_hill_fence_344,Paint,可见模型,20830,否,0,20830,20830,ArtSource/raw/campus/campus_N_013.glb
+L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_hill_weeds_345,Paint,可见模型,29568,否,0,29568,29568,ArtSource/raw/campus/campus_N_013.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_hill_vines_346,Canopy,可见模型,19950,否,0,19950,19950,ArtSource/raw/campus/campus_S_015.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_bus_body_347,Surface,可见模型,2114,否,0,2114,2114,ArtSource/raw/campus/campus_S_015.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_bus_fittings_348,Paint,可见模型,3712,否,0,3712,4096,ArtSource/raw/campus/campus_S_015.glb
@@ -365,8 +365,8 @@ L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_road_walls_353,Paint,可见模�
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_hall2_yard_354,Paint,可见模型,9578,否,0,9578,9966,ArtSource/raw/campus/campus_S_015.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_school_east_wall_356,Paint,可见模型,1798,否,0,1798,1816,ArtSource/raw/campus/campus_S_015.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_school_rear_wall_357,Paint,可见模型,6320,否,0,6320,6360,ArtSource/raw/campus/campus_S_015.glb
-L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_live_set_358_0,Paint,可见模型,110007,是,110007,5839,110007,ArtSource/raw/campus/campus_N_014.glb
-L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_live_set_358_1,Paint,可见模型,110008,是,110008,5329,110008,ArtSource/raw/campus/campus_N_014.glb
+L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_live_set_358_0,Paint,可见模型,110007,否,0,110007,110007,ArtSource/raw/campus/campus_N_014.glb
+L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_live_set_358_1,Paint,可见模型,110008,否,0,110008,110008,ArtSource/raw/campus/campus_N_014.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_live_sceneB_359,Paint,可见模型,4492,否,0,4492,4492,ArtSource/raw/campus/campus_S_015.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_live_sceneC_360,Paint,可见模型,12382,否,0,12382,12382,ArtSource/raw/campus/campus_S_015.glb
 L_campus,/Game/Hasu/Art/Scenes/campus/SM_campus_live_theme_361,Plate,可见模型,2,否,0,2,2,ArtSource/raw/campus/campus_S_015.glb

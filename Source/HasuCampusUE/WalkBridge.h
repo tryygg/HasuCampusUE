@@ -8,9 +8,9 @@ class ACameraActor;
 class ACharacter;
 class AHUD;
 class APlayerController;
-class SWebBrowserView;
+class SOverlay;
+struct FWalkPanel;
 class UGameViewportClient;
-class FJsonObject;
 struct FWalkKeys;
 class FWalkResidents;
 class FWalkFestival;
@@ -26,8 +26,7 @@ struct FWalkStop
     bool UsePose = false;
 };
 
-/** A local copy of the campus interface controls the UE pawn and its existing Blueprint events.
- *  The browser is only a transparent Slate control. It never draws or captures the game world. */
+// Native viewport controller shared across map changes.
 UCLASS()
 class HASUCAMPUSUE_API UWalkBridge : public UGameInstanceSubsystem, public FTickableGameObject
 {
@@ -40,12 +39,12 @@ class HASUCAMPUSUE_API UWalkBridge : public UGameInstanceSubsystem, public FTick
     virtual TStatId GetStatId() const override;
     virtual void Tick(float DeltaTime) override;
 
-    // The only browser endpoint. Incoming values are parsed as data, never commands.
-    UFUNCTION(BlueprintCallable, Category = "Campus")
-    void Dispatch(const FString& Body);
-
   private:
-    TSharedPtr<SWebBrowserView> Panel;
+    friend struct FWalkClimate;
+    TSharedPtr<struct FWalkClimate> Climate;
+    friend struct FWalkPanel;
+    TSharedPtr<FWalkPanel> Menu;
+    TSharedPtr<SOverlay> Panel;
     TSharedPtr<FWalkKeys> Keyboard;
     TWeakObjectPtr<UGameViewportClient> ViewHost;
     TWeakObjectPtr<AHUD> Album;
@@ -53,7 +52,6 @@ class HASUCAMPUSUE_API UWalkBridge : public UGameInstanceSubsystem, public FTick
     TWeakObjectPtr<ACharacter> Walker;
     TWeakObjectPtr<ACameraActor> Lens;
     TMap<FString, FWalkStop> Stops;
-    TArray<TSharedPtr<FJsonObject>> Inbox;
     FString Landing = TEXT("gate"), MapId, ViewId, DoorHint;
     FString ExitMark = TEXT("gate");
     struct FReturnLocation
@@ -76,18 +74,17 @@ class HASUCAMPUSUE_API UWalkBridge : public UGameInstanceSubsystem, public FTick
     void UpdateResidents();
     void FollowResident(FRotator Rotation, float HorizontalFov);
     FName DoorLevel, DoorMark;
-    double Attached = 0., SentAt = 0., LastDrive = 0.;
-    int32 InitialFrames = 0;
-    bool Live = false, Ready = false, ShowArrival = false, Departing = false;
+    bool Live = false, ShowArrival = false, Departing = false;
     bool Started = false, RequestPhoto = false;
-    bool Sprint = false, Free = false, HasPreset = false, Cloudy = false;
+    FReturnLocation PendingPose;
+    float ArrivalGuard = 0.f;
+    bool Free = false, HasPreset = false, Cloudy = false;
     bool OverrideTime = false;
     double RainScale = .8;
-    FString RecentFrame, PresetIntent;
+    FString PresetIntent;
     FRotator FlightRot = FRotator::ZeroRotator;
     FVector FlightPos = FVector::ZeroVector;
-    double Side = 0., Ahead = 0., Vertical = 0., Pan = 0., Tilt = 0.;
-    double Azimuth = 0., Elevation = 0., Eye = 1.62, Pace = 2.85, RunPace = 3.5, Brightness = 1.;
+    double Eye = 1.62, Pace = 2.85, RunPace = 3.5, Brightness = 1.;
     double SizeHint = 43., Zoom = 43., CamRange = 1.;
     FVector Pivot = FVector::ZeroVector;
     int32 Season = 0, Sky = 0, TimeOfDay = 0;
@@ -97,7 +94,10 @@ class HASUCAMPUSUE_API UWalkBridge : public UGameInstanceSubsystem, public FTick
     void OnLevel(APlayerController* PC, ACharacter* Pawn, AHUD* HUD);
     void FocusPanel();
     void StartHere();
-    void Handle(const TSharedPtr<FJsonObject>& Data);
+    void Interact();
+    void ReturnFromVisit();
+    void ZoomCamera(double Delta, bool Reset = false);
+    void ToggleFullscreen();
     void Travel(const FString& Stop);
     void SetLight();
     void ChangeMap(const FString& Stop);
@@ -105,13 +105,14 @@ class HASUCAMPUSUE_API UWalkBridge : public UGameInstanceSubsystem, public FTick
     void RefreshHint();
     void Camera(const FString& Id);
     void UpdateCamera(float Dt);
-    void PostState(bool Arrived);
+    void RefreshMenu();
+    void SetUpscaling(int32& Mode);
     FDelegateHandle CaptureHandle;
     double CaptureAt = 0.;
     void Photograph();
     void SavePicture(int32 W, int32 H, const TArray<FColor>& Pixels);
     void StopCapture();
     void ClearMotion();
-    void Execute(const FString& Script);
+    void Notify(const FString& Message);
     void ReleasePanel();
 };

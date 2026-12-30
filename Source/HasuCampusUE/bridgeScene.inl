@@ -1,7 +1,5 @@
 void UWalkBridge::ClearMotion()
 {
-    Side = Ahead = Vertical = Pan = Tilt = Azimuth = Elevation = 0.;
-    Sprint = false;
     if (Keyboard)
         Keyboard->Held.Reset();
     if (Walker.IsValid())
@@ -31,7 +29,6 @@ void UWalkBridge::OnLevel(APlayerController* PC, ACharacter* Pawn, AHUD* HUD)
         Avatar.Reset();
         AvatarBack = FReturnLocation{};
     }
-    InitialFrames = 0;
     Started = false;
     Departing = false;
     ClearMotion();
@@ -66,8 +63,8 @@ void UWalkBridge::OnLevel(APlayerController* PC, ACharacter* Pawn, AHUD* HUD)
         if (!Stops.Contains(Landing))
             Landing = FString(TEXT("~")) + Key + TEXT("/main");
     }
-    if (Ready)
-        FocusPanel();
+    RefreshMenu();
+    FocusPanel();
     UE_LOG(LogCampusUI, Log, TEXT("Map %s destination %s"), *MapId, *Landing);
 }
 void UWalkBridge::ApplyPawnSettings()
@@ -89,11 +86,20 @@ void UWalkBridge::StartHere()
     auto* PC = Player.Get();
     if (!Stop || !PC || !PC->PlayerCameraManager || !Walker.IsValid())
         return;
-    // Move through the scene's own postmarks. The web entry is just past the arch.
+    // Move through the scene's own postmarks. The entry is just past the arch.
     const bool Restore = PendingReturn.Place == Landing;
+    // On a world change the pawn can finish its own delayed Arrive after
+    // this native pose. Preserve the destination, including a trip's return
+    // position, for that initial hand-off only.
+    ArrivalGuard = 0.f;
     if (Landing == TEXT("gate") || Stop->UsePose || Restore)
     {
         auto* Pawn = Walker.Get();
+        if (!Started)
+        {
+            PendingPose = Restore ? PendingReturn : FReturnLocation{Landing, Stop->Center, Stop->Looking};
+            ArrivalGuard = 1.5f;
+        }
         Pawn->GetCharacterMovement()->StopMovementImmediately();
         Pawn->SetActorLocation(Restore ? PendingReturn.Where : Stop->Center, false, nullptr,
                                ETeleportType::TeleportPhysics);
@@ -111,14 +117,15 @@ void UWalkBridge::StartHere()
     // when changing between native window and full screen.
     SizeHint = Stop->VerticalFov > 0. ? FMath::Clamp(Stop->VerticalFov, 13., 85.) : 63.;
     Zoom = SizeHint;
-    SetLight();
+    if (!Started)
+        SetLight();
     ClearMotion();
     PC->PlayerCameraManager->SetGameCameraCutThisFrame();
     Started = true;
     ShowArrival = true;
     Departing = false;
-    if (Ready)
-        FocusPanel();
+    RefreshMenu();
+    FocusPanel();
     if (!PresetIntent.IsEmpty())
     {
         const FString P = PresetIntent;
@@ -198,32 +205,7 @@ void UWalkBridge::SetLight()
     Set<FIntProperty>(HUD, TEXT("TimeMode"), TimeOfDay);
     Set<FIntProperty>(HUD, TEXT("LeafMode"), Season);
     Set<FIntProperty>(HUD, TEXT("CloudMode"), Sky);
-    Event(HUD, TEXT("Relight"));
-    // Relight sets absolute intensities, so repeated time or sky selection
-    // never compounds the user brightness multiplier.
-    PortraitKey = FVector(-.24, .45, .84);
-    for (TActorIterator<ADirectionalLight> It(World); It; ++It)
-    {
-        if (!It->ActorHasTag(TEXT("Sun")))
-            continue;
-        if (auto* Light = Cast<UDirectionalLightComponent>(It->GetLightComponent()))
-        {
-            Light->SetIntensity(Light->Intensity * Brightness * (Cloudy ? .50 : 1.));
-            PortraitKey = -Light->GetForwardVector();
-        }
-    }
-    if (Cloudy || Sky == 3)
-    {
-        for (TActorIterator<AExponentialHeightFog> It(World); It; ++It)
-            if (auto* Fog = It->GetComponent())
-                Fog->SetFogDensity(Fog->FogDensity * (Cloudy ? 1.38f : float(.58 + .525 * RainScale)));
-    }
-    if (Sky == 1 && !MapId.StartsWith(TEXT("L_room_")))
-    {
-        if (auto* Params = LoadObject<UMaterialParameterCollection>(
-                nullptr, TEXT("/Game/Hasu/Materials/MPC_Skylight.MPC_Skylight")))
-            UKismetMaterialLibrary::SetScalarParameterValue(World, Params, TEXT("Rain"), float(RainScale));
-    }
+    Climate->Relight(*this);
     UE_LOG(LogCampusUI, Log, TEXT("Scene lighting %d season %d sky %d clouds %d"), TimeOfDay, Season, Sky,
            int(Cloudy));
 }

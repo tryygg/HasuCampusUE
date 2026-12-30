@@ -1,0 +1,10858 @@
+{
+ "campus": [
+  {
+   "id": "gate",
+   "title": "正门",
+   "x": -2.6,
+   "y": 47,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "gate",
+       "title": "正门",
+       "image": "ui-t-gate"
+      },
+      {
+       "id": "bus",
+       "title": "正门公交站",
+       "image": "ui-t-bus"
+      },
+      {
+       "id": "slope",
+       "title": "上山路 · 坡道",
+       "image": "ui-t-slope"
+      },
+      {
+       "id": "hill",
+       "title": "上山路 · 山下",
+       "image": "ui-t-hill"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "avenue",
+   "title": "樱花道",
+   "x": 0,
+   "y": 12,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "avenue",
+       "title": "樱花道",
+       "image": "ui-t-avenue"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "title": "校舍",
+   "x": 2,
+   "y": -24,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "square",
+       "title": "校舍前广场",
+       "image": "ui-t-square"
+      },
+      {
+       "id": "porch",
+       "title": "校舍正入口",
+       "image": "ui-t-porch"
+      },
+      {
+       "id": "gallery",
+       "title": "校舍连廊",
+       "image": "ui-t-gallery"
+      },
+      {
+       "id": "lawn",
+       "title": "校舍后草坪",
+       "image": "ui-t-lawn"
+      },
+      {
+       "id": "shed",
+       "title": "校舍后方 · 物置",
+       "image": "ui-t-shed"
+      }
+     ]
+    },
+    {
+     "id": "f1",
+     "title": "一楼",
+     "cards": [
+      {
+       "id": "foyer",
+       "title": "鞋柜门厅",
+       "image": "ui-t-foyer"
+      },
+      {
+       "id": "schoolHall",
+       "title": "一楼走廊",
+       "image": "ui-t-schoolHall"
+      },
+      {
+       "id": "exhibit",
+       "title": "学园偶像部展示室",
+       "image": "ui-t-exhibit"
+      },
+      {
+       "id": "infirmary",
+       "title": "保健室",
+       "image": "ui-t-infirmary"
+      },
+      {
+       "id": "library",
+       "title": "图书馆",
+       "image": "ui-t-library"
+      }
+     ]
+    },
+    {
+     "id": "f2",
+     "title": "二楼",
+     "cards": [
+      {
+       "id": "classroom1",
+       "title": "一年级教室",
+       "image": "ui-t-classroom1"
+      }
+     ]
+    },
+    {
+     "id": "f3",
+     "title": "三楼",
+     "cards": [
+      {
+       "id": "classroom",
+       "title": "二年级教室",
+       "image": "ui-t-classroom"
+      }
+     ]
+    },
+    {
+     "id": "f4",
+     "title": "四楼",
+     "cards": [
+      {
+       "id": "classroom3",
+       "title": "三年级教室",
+       "image": "ui-t-classroom3"
+      },
+      {
+       "id": "councilHall",
+       "title": "学生会室门前",
+       "image": "ui-t-councilHall"
+      },
+      {
+       "id": "council",
+       "title": "学生会室",
+       "image": "ui-t-council"
+      },
+      {
+       "id": "control",
+       "title": "主控间",
+       "image": "ui-t-control"
+      },
+      {
+       "id": "broadcast",
+       "title": "配信录音间",
+       "image": "ui-t-broadcast"
+      }
+     ]
+    },
+    {
+     "id": "roof",
+     "title": "屋顶",
+     "cards": [
+      {
+       "id": "garden",
+       "title": "屋顶花园",
+       "image": "ui-t-garden"
+      },
+      {
+       "id": "pergola",
+       "title": "藤架与花坛",
+       "image": "ui-t-pergola"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "court",
+   "title": "中庭",
+   "x": -42,
+   "y": 36,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "court",
+       "title": "中庭",
+       "image": "ui-t-court"
+      },
+      {
+       "id": "market",
+       "title": "摊位主街",
+       "image": "ui-t-market"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "title": "食堂",
+   "x": -68,
+   "y": -8,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "food",
+       "title": "食堂",
+       "image": "ui-t-food"
+      },
+      {
+       "id": "terrace",
+       "title": "食堂露台",
+       "image": "ui-t-terrace"
+      }
+     ]
+    },
+    {
+     "id": "in",
+     "title": "室内",
+     "cards": [
+      {
+       "id": "dining",
+       "title": "用餐区与露台",
+       "image": "ui-t-dining"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gym",
+   "title": "体育馆",
+   "x": -117,
+   "y": 6,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "gym",
+       "title": "体育馆",
+       "image": "ui-t-gym"
+      },
+      {
+       "id": "arcade",
+       "title": "体育馆架空层",
+       "image": "ui-t-arcade"
+      }
+     ]
+    },
+    {
+     "id": "in",
+     "title": "室内",
+     "cards": [
+      {
+       "id": "sports",
+       "title": "篮球场",
+       "image": "ui-t-sports"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "field",
+   "title": "操场",
+   "x": -172,
+   "y": 26,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "live",
+       "title": "操场主舞台",
+       "image": "ui-t-live"
+      },
+      {
+       "id": "track",
+       "title": "操场直道",
+       "image": "ui-t-track"
+      },
+      {
+       "id": "backstage",
+       "title": "舞台后台",
+       "image": "ui-t-backstage"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "title": "音乐堂",
+   "x": -97,
+   "y": 66,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "recital",
+       "title": "音乐堂门廊",
+       "image": "ui-t-recital"
+      },
+      {
+       "id": "hall",
+       "title": "音乐堂",
+       "image": "ui-t-hall"
+      }
+     ]
+    },
+    {
+     "id": "in",
+     "title": "室内",
+     "cards": [
+      {
+       "id": "music",
+       "title": "大厅",
+       "image": "ui-t-music"
+      },
+      {
+       "id": "musicStage",
+       "title": "舞台",
+       "image": "ui-t-musicStage"
+      },
+      {
+       "id": "wing",
+       "title": "舞台侧台",
+       "image": "ui-t-wing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stage",
+   "title": "野外舞台",
+   "x": -80,
+   "y": 117,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "stage",
+       "title": "野外舞台",
+       "image": "ui-t-stage"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "club",
+   "title": "部室棟",
+   "x": -170,
+   "y": 112,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "club",
+       "title": "部室棟",
+       "image": "ui-t-club"
+      },
+      {
+       "id": "clubEntry",
+       "title": "楼门",
+       "image": "ui-t-clubEntry"
+      }
+     ]
+    },
+    {
+     "id": "f2",
+     "title": "二楼",
+     "cards": [
+      {
+       "id": "hallway",
+       "title": "二楼走廊",
+       "image": "ui-t-hallway"
+      },
+      {
+       "id": "clubEarly",
+       "title": "部室（103、104 期）",
+       "image": "ui-t-clubEarly"
+      },
+      {
+       "id": "clubroom",
+       "title": "部室（105 期）",
+       "image": "ui-t-clubroom"
+      }
+     ]
+    },
+    {
+     "id": "f1",
+     "title": "一楼",
+     "cards": [
+      {
+       "id": "storehouse",
+       "title": "大仓库与圣堂区",
+       "image": "ui-t-storehouse"
+      }
+     ]
+    },
+    {
+     "id": "lone",
+     "title": "位置不明",
+     "cards": [
+      {
+       "id": "practice",
+       "title": "练习室",
+       "image": "ui-t-practice"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hall2",
+   "title": "第二音乐堂",
+   "x": 192,
+   "y": 30,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "hall2",
+       "title": "第二音乐堂",
+       "image": "ui-t-hall2"
+      },
+      {
+       "id": "parking",
+       "title": "停车场",
+       "image": "ui-t-parking"
+      }
+     ]
+    },
+    {
+     "id": "in",
+     "title": "室内",
+     "cards": [
+      {
+       "id": "yae",
+       "title": "八重咲观众席",
+       "image": "ui-t-yae"
+      },
+      {
+       "id": "yaeStage",
+       "title": "八重咲舞台",
+       "image": "ui-t-yaeStage"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lake",
+   "title": "蓮ノ湖",
+   "x": -205,
+   "y": -140,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "shore",
+       "title": "南岸",
+       "image": "ui-t-shore"
+      },
+      {
+       "id": "pier",
+       "title": "栈桥",
+       "image": "ui-t-pier"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "garden",
+   "title": "日本庭园",
+   "x": -218,
+   "y": -38,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "teahouse",
+       "title": "日本庭园",
+       "image": "ui-t-teahouse"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dorm",
+   "title": "寮",
+   "x": -345,
+   "y": 238,
+   "sections": [
+    {
+     "id": "out",
+     "title": "室外",
+     "cards": [
+      {
+       "id": "fountain",
+       "title": "寮前庭 · 喷泉",
+       "image": "ui-t-fountain"
+      },
+      {
+       "id": "dormEntry",
+       "title": "正入口",
+       "image": "ui-t-dormEntry"
+      },
+      {
+       "id": "dormGate",
+       "title": "正门前",
+       "image": "ui-t-dormGate"
+      },
+      {
+       "id": "trail",
+       "title": "门前坡道",
+       "image": "ui-t-trail"
+      }
+     ]
+    },
+    {
+     "id": "f1",
+     "title": "一楼",
+     "cards": [
+      {
+       "id": "dormEntrance",
+       "title": "玄关",
+       "image": "ui-t-dormEntrance"
+      },
+      {
+       "id": "lounge",
+       "title": "谈话室",
+       "image": "ui-t-lounge"
+      },
+      {
+       "id": "kitchen",
+       "title": "调理室",
+       "image": "ui-t-kitchen"
+      },
+      {
+       "id": "bath",
+       "title": "大浴场",
+       "image": "ui-t-bath"
+      }
+     ]
+    },
+    {
+     "id": "f2",
+     "title": "二楼",
+     "cards": [
+      {
+       "id": "dormHall",
+       "title": "楼梯与二楼走廊",
+       "image": "ui-t-dormHall"
+      }
+     ]
+    },
+    {
+     "id": "room",
+     "title": "成员房间",
+     "cards": [
+      {
+       "id": "dorm:kaho",
+       "title": "日野下花帆",
+       "image": "ui-t-dorm_kaho"
+      },
+      {
+       "id": "dorm:sayaka",
+       "title": "村野さやか",
+       "image": "ui-t-dorm_sayaka"
+      },
+      {
+       "id": "dorm:rurino",
+       "title": "大沢瑠璃乃",
+       "image": "ui-t-dorm_rurino"
+      },
+      {
+       "id": "dorm:kozue",
+       "title": "乙宗梢",
+       "image": "ui-t-dorm_kozue"
+      },
+      {
+       "id": "dorm:tsuzuri",
+       "title": "夕霧綴理",
+       "image": "ui-t-dorm_tsuzuri"
+      },
+      {
+       "id": "dorm:megumi",
+       "title": "藤島慈",
+       "image": "ui-t-dorm_megumi"
+      },
+      {
+       "id": "dorm:ginko",
+       "title": "百生吟子",
+       "image": "ui-t-dorm_ginko"
+      },
+      {
+       "id": "dorm:kosuzu",
+       "title": "徒町小鈴",
+       "image": "ui-t-dorm_kosuzu"
+      },
+      {
+       "id": "dorm:hime",
+       "title": "安養寺姫芽",
+       "image": "ui-t-dorm_hime"
+      },
+      {
+       "id": "dorm:ceras",
+       "title": "セラス 柳田 リリエンフェルト",
+       "image": "ui-t-dorm_ceras"
+      },
+      {
+       "id": "dorm:izumi",
+       "title": "桂城泉",
+       "image": "ui-t-dorm_izumi"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "city": [
+  {
+   "id": "station",
+   "title": "金泽站",
+   "info": "鼓门与迎宾穹顶",
+   "terms": "金泽站|鼓门与迎宾穹顶|金澤站|鼓門與迎賓穹頂|金沢駅|鼓門ともてなしドーム|Kanazawa Station|Tsuzumi Gate",
+   "route": "@station/main",
+   "image": "kanazawa_station",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "26",
+     "order": 0
+    }
+   ],
+   "shots": [
+    {
+     "id": "@station/gate",
+     "title": "鼓门",
+     "terms": "鼓门|鼓門|鼓門|Gate",
+     "image": "kanazawa_album_station-gate"
+    },
+    {
+     "id": "@station/dome",
+     "title": "穹顶",
+     "terms": "穹顶|穹頂|ドーム|Dome",
+     "image": "kanazawa_album_station-dome"
+    },
+    {
+     "id": "@station/foyer",
+     "title": "夜间站前",
+     "terms": "夜间站前|夜間站前|駅前広場|Station plaza",
+     "image": "kanazawa_album_station-foyer"
+    }
+   ],
+   "north": 303
+  },
+  {
+   "id": "kenrokuen",
+   "title": "兼六园",
+   "info": "霞之池与徽轸灯笼",
+   "terms": "兼六园|霞之池与徽轸灯笼|兼六園|霞之池與徽軫燈籠|兼六園|霞ヶ池と徽軫灯籠|Kenrokuen|Kasumigaike Pond",
+   "route": "@kenrokuen/main",
+   "image": "kanazawa_kenrokuen",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "27",
+     "order": 3
+    },
+    {
+     "id": "104",
+     "ep": "35",
+     "order": 4
+    }
+   ],
+   "shots": [
+    {
+     "id": "@kenrokuen/lantern",
+     "title": "徽轸灯笼",
+     "terms": "徽轸灯笼|徽軫燈籠|徽軫灯籠|Kotoji lantern",
+     "image": "kanazawa_album_kenrokuen-lantern"
+    },
+    {
+     "id": "@kenrokuen/garden",
+     "title": "石桥",
+     "terms": "石桥|石橋|石橋|Stone bridge",
+     "image": "kanazawa_album_kenrokuen-garden"
+    },
+    {
+     "id": "@kenrokuen/oldpine",
+     "title": "唐崎松",
+     "terms": "唐崎松|唐崎松|唐崎松|Karasaki pine",
+     "image": "kanazawa_album_kenrokuen-oldpine"
+    },
+    {
+     "id": "@kenrokuen/stream",
+     "title": "曲水",
+     "terms": "曲水|曲水|曲水|Stream",
+     "image": "kanazawa_album_kenrokuen-stream"
+    }
+   ],
+   "north": 150.46
+  },
+  {
+   "id": "omicho",
+   "title": "近江町市场",
+   "info": "一服横丁与鲜鱼摊",
+   "terms": "近江町市场|一服横丁与鲜鱼摊|近江町市場|一服橫丁與鮮魚攤|近江町市場|いっぷく横丁と鮮魚店|Omicho Market|Oden and seafood",
+   "route": "@omicho/main",
+   "image": "kanazawa_omicho",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "27",
+     "order": 5
+    },
+    {
+     "id": "story",
+     "order": 2,
+     "ep": ""
+    }
+   ],
+   "shots": [
+    {
+     "id": "@omicho/market",
+     "title": "市场拱廊",
+     "terms": "市场拱廊|市場拱廊|市場通り|Arcade",
+     "image": "kanazawa_omicho"
+    },
+    {
+     "id": "@omicho/oden",
+     "title": "关东煮 一福屋",
+     "terms": "关东煮 一福屋|關東煮 一福屋|おでん いっぷくや|Ippukuya",
+     "image": "kanazawa_album_omicho-oden"
+    },
+    {
+     "id": "@omicho/pot",
+     "title": "热锅",
+     "terms": "热锅|熱鍋|おでん鍋|Oden pot",
+     "image": "kanazawa_album_omicho-pot"
+    },
+    {
+     "id": "@omicho/seafood",
+     "title": "鲜鱼摊",
+     "terms": "鲜鱼摊|鮮魚攤|鮮魚店|Fish counter",
+     "image": "kanazawa_album_omicho-seafood"
+    },
+    {
+     "id": "@omicho/neko",
+     "title": "招财猫",
+     "terms": "招财猫|招財貓|招き猫|Lucky cat",
+     "image": "kanazawa_album_omicho-neko"
+    },
+    {
+     "id": "@omicho/emza",
+     "title": "市场入口",
+     "terms": "市场入口|市場入口|エムザ口|M'za entrance",
+     "image": "kanazawa_album_omicho-emza"
+    },
+    {
+     "id": "@omicho/naka",
+     "title": "中通街",
+     "terms": "中通街|中通街|中通り|Naka-dori",
+     "image": "kanazawa_album_omicho-naka"
+    },
+    {
+     "id": "@omicho/yamaka",
+     "title": "Yamaka 水产",
+     "terms": "Yamaka 水产|Yamaka 水產|ヤマカ水産|Yamaka seafood",
+     "image": "kanazawa_album_omicho-yamaka"
+    },
+    {
+     "id": "@omicho/steps",
+     "title": "通往二楼",
+     "terms": "通往二楼|通往二樓|二階への階段|Stairs to the second floor",
+     "image": "kanazawa_album_omicho-steps"
+    },
+    {
+     "id": "@omicho/gallery",
+     "title": "二楼食街",
+     "terms": "二楼食街|二樓食街|二階の飲食店街|Restaurant floor",
+     "image": "kanazawa_album_omicho-gallery"
+    },
+    {
+     "id": "@omicho/denbei",
+     "title": "近江屋传兵卫",
+     "terms": "近江屋传兵卫|近江屋傳兵衛|近江屋伝兵衛|Omiya Denbei",
+     "image": "kanazawa_album_omicho-denbei"
+    }
+   ],
+   "north": 276.69
+  },
+  {
+   "id": "kazuemachi",
+   "title": "主计町茶屋街",
+   "info": "浅野川与暗坂",
+   "terms": "主计町茶屋街|浅野川与暗坂|主計町茶屋街|淺野川與暗坂|主計町茶屋街|浅野川と暗がり坂|Kazuemachi|Asano River and old lanes",
+   "route": "@kazuemachi/main",
+   "image": "kanazawa_kazuemachi",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "28",
+     "order": 9
+    }
+   ],
+   "shots": [
+    {
+     "id": "@kazuemachi/river",
+     "title": "浅野川畔",
+     "terms": "浅野川畔|淺野川畔|浅野川沿い|Riverside",
+     "image": "kanazawa_kazuemachi"
+    },
+    {
+     "id": "@kazuemachi/steps",
+     "title": "暗坂",
+     "terms": "暗坂|暗坂|暗がり坂|Kuragari-zaka",
+     "image": "kanazawa_album_kazuemachi-steps"
+    },
+    {
+     "id": "@kazuemachi/bridge",
+     "title": "桥上",
+     "terms": "桥上|橋上|橋の上|Bridge",
+     "image": "kanazawa_album_kazuemachi-bridge"
+    },
+    {
+     "id": "@kazuemachi/eaves",
+     "title": "屋檐下",
+     "terms": "屋檐下|屋簷下|軒下|Under the eaves",
+     "image": "kanazawa_album_kazuemachi-eaves"
+    }
+   ],
+   "north": 218
+  },
+  {
+   "id": "higashi",
+   "title": "东茶屋街",
+   "info": "二番丁与宗友茶室",
+   "terms": "东茶屋街|二番丁与宗友茶室|東茶屋街|二番丁與宗友茶室|ひがし茶屋街|二番丁と宗友|Higashi Chaya|Soyu tea room",
+   "route": "@higashi/main",
+   "image": "kanazawa_higashi",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "33",
+     "order": 15
+    },
+    {
+     "id": "story",
+     "order": 4,
+     "ep": ""
+    }
+   ],
+   "shots": [
+    {
+     "id": "@higashi/avenue",
+     "title": "二番丁",
+     "terms": "二番丁|二番丁|二番丁|Nibancho",
+     "image": "kanazawa_album_higashi-avenue"
+    },
+    {
+     "id": "@higashi/sweet",
+     "title": "菓铺 Kazu",
+     "terms": "菓铺 Kazu|菓舖 Kazu|菓舗 Kazu|Kazu Nakashima",
+     "image": "kanazawa_album_higashi-sweet"
+    },
+    {
+     "id": "@higashi/fruit",
+     "title": "水果大福",
+     "terms": "水果大福|水果大福|フルーツ大福|Fruit daifuku",
+     "image": "kanazawa_album_higashi-fruit"
+    },
+    {
+     "id": "@higashi/soyu",
+     "title": "宗友",
+     "terms": "宗友|宗友|宗友|Soyu",
+     "image": "kanazawa_album_higashi-soyu"
+    },
+    {
+     "id": "@higashi/tea",
+     "title": "茶具",
+     "terms": "茶具|茶具|お茶道具|Tea utensils",
+     "image": "kanazawa_album_higashi-tea"
+    },
+    {
+     "id": "@higashi/tokonoma",
+     "title": "茶室",
+     "terms": "茶室|茶室|茶室|Tea room",
+     "image": "kanazawa_album_higashi-tokonoma"
+    }
+   ],
+   "north": 103.31
+  },
+  {
+   "id": "utatsu",
+   "title": "卯辰山",
+   "info": "见晴台俯瞰金泽",
+   "terms": "卯辰山|见晴台俯瞰金泽|卯辰山|見晴臺俯瞰金澤|卯辰山|見晴らし台からの眺め|Mt. Utatsu|Kanazawa lookout",
+   "route": "@utatsu/main",
+   "image": "kanazawa_card",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "29",
+     "order": 11
+    },
+    {
+     "id": "story",
+     "order": 0,
+     "ep": ""
+    }
+   ],
+   "shots": [
+    {
+     "id": "@utatsu/rail",
+     "title": "市区远景",
+     "terms": "市区远景|市區遠景|街並み|City panorama",
+     "image": "kanazawa_album_utatsu-rail"
+    },
+    {
+     "id": "@utatsu/bench",
+     "title": "长椅",
+     "terms": "长椅|長椅|ベンチ|Benches",
+     "image": "kanazawa_album_utatsu-bench"
+    },
+    {
+     "id": "@utatsu/path",
+     "title": "林间小径",
+     "terms": "林间小径|林間小徑|木立の小径|Woodland path",
+     "image": "kanazawa_album_utatsu-path"
+    },
+    {
+     "id": "@utatsu/lights",
+     "title": "栏杆边",
+     "terms": "栏杆边|欄杆邊|柵のそば|At the rail",
+     "image": "kanazawa_album_utatsu-lights"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "library",
+   "title": "石川县立图书馆",
+   "info": "圆形书架与空中回廊",
+   "terms": "石川县立图书馆|圆形书架与空中回廊|石川縣立圖書館|圓形書架與空中迴廊|石川県立図書館|ブックコロシアム|Ishikawa Library|Book Coliseum",
+   "route": "@library/main",
+   "image": "kanazawa_album_library",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "37",
+     "order": 11
+    }
+   ],
+   "shots": [
+    {
+     "id": "@library/compass",
+     "title": "圆形大厅",
+     "terms": "圆形大厅|圓形大廳|円形の広場|Central hall",
+     "image": "kanazawa_album_library-compass"
+    },
+    {
+     "id": "@library/stacks",
+     "title": "书架间",
+     "terms": "书架间|書架間|書架|Stacks",
+     "image": "kanazawa_album_library-stacks"
+    },
+    {
+     "id": "@library/deck",
+     "title": "空中连桥",
+     "terms": "空中连桥|空中連橋|空中ブリッジ|Footbridge",
+     "image": "kanazawa_album_library-deck"
+    },
+    {
+     "id": "@library/ring",
+     "title": "四楼回廊",
+     "terms": "四楼回廊|四樓迴廊|4階回廊|Level four",
+     "image": "kanazawa_album_library-ring"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "aquarium",
+   "title": "能登岛水族馆",
+   "info": "蓝色世界与水下隧道",
+   "terms": "能登岛水族馆|蓝色世界与水下隧道|能登島水族館|藍色世界與水下隧道|のとじま水族館|青の世界と海底トンネル|Notojima Aquarium|Blue World and tunnel",
+   "route": "@aquarium/main",
+   "image": "kanazawa_album_aquarium",
+   "meta": [
+    {
+     "id": "105",
+     "ep": "36–38",
+     "order": 0
+    }
+   ],
+   "shots": [
+    {
+     "id": "@aquarium/whale",
+     "title": "鲸鲨水槽",
+     "terms": "鲸鲨水槽|鯨鯊水槽|ジンベエザメ|Whale shark",
+     "image": "kanazawa_album_aquarium"
+    },
+    {
+     "id": "@aquarium/porthole",
+     "title": "圆形观察窗",
+     "terms": "圆形观察窗|圓形觀察窗|丸窓|Porthole",
+     "image": "kanazawa_album_aquarium-porthole"
+    },
+    {
+     "id": "@aquarium/gallery",
+     "title": "回廊",
+     "terms": "回廊|迴廊|回廊|Gallery",
+     "image": "kanazawa_album_aquarium-gallery"
+    },
+    {
+     "id": "@aquarium/jelly",
+     "title": "水母馆",
+     "terms": "水母馆|水母館|クラゲ|Jellyfish",
+     "image": "kanazawa_album_aquarium-jelly"
+    },
+    {
+     "id": "@aquarium/touch",
+     "title": "触摸池",
+     "terms": "触摸池|觸摸池|ふれあい水槽|Touch tank",
+     "image": "kanazawa_album_aquarium-touch"
+    },
+    {
+     "id": "@aquarium/tidal",
+     "title": "潮池",
+     "terms": "潮池|潮池|磯の生き物|Tide pool",
+     "image": "kanazawa_album_aquarium-tidal"
+    },
+    {
+     "id": "@aquarium/tunnel",
+     "title": "海底隧道",
+     "terms": "海底隧道|海底隧道|海底トンネル|Tunnel",
+     "image": "kanazawa_album_aquarium-tunnel"
+    },
+    {
+     "id": "@aquarium/scope",
+     "title": "望远镜",
+     "terms": "望远镜|望遠鏡|望遠鏡|Binoculars",
+     "image": "kanazawa_album_aquarium-scope"
+    },
+    {
+     "id": "@aquarium/arena",
+     "title": "海豚池",
+     "terms": "海豚池|海豚池|イルカプール|Dolphin pool",
+     "image": "kanazawa_album_aquarium-arena"
+    },
+    {
+     "id": "@aquarium/seal",
+     "title": "海豹池",
+     "terms": "海豹池|海豹池|アザラシ|Seals",
+     "image": "kanazawa_album_aquarium-seal"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "ice",
+   "title": "健民运动广场",
+   "info": "室内滑冰场",
+   "terms": "健民运动广场|室内滑冰场|健民運動廣場|室內滑冰場|健民スポレクプラザ|アイスリンク|Kenmin Sports Plaza|Indoor ice rink",
+   "route": "@ice/main",
+   "image": "kanazawa_album_ice",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "37",
+     "order": 10
+    },
+    {
+     "id": "story",
+     "order": 1,
+     "ep": ""
+    }
+   ],
+   "shots": [
+    {
+     "id": "@ice/rink",
+     "title": "冰面中央",
+     "terms": "冰面中央|冰面中央|リンク中央|Centre ice",
+     "image": "kanazawa_album_ice-rink"
+    },
+    {
+     "id": "@ice/shoes",
+     "title": "租鞋处",
+     "terms": "租鞋处|租鞋處|貸靴|Skate hire",
+     "image": "kanazawa_album_ice-shoes"
+    },
+    {
+     "id": "@ice/boards",
+     "title": "场边长椅",
+     "terms": "场边长椅|場邊長椅|リンクサイド|Rinkside",
+     "image": "kanazawa_album_ice-boards"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "yuzen",
+   "title": "加贺友禅会馆",
+   "info": "和服与手绘染色",
+   "terms": "加贺友禅会馆|和服与手绘染色|加賀友禪會館|和服與手繪染色|加賀友禅会館|着物と手描き友禅|Kaga Yuzen Hall|Kimono painting",
+   "route": "@yuzen/main",
+   "image": "kanazawa_album_yuzen",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "26",
+     "order": 1
+    },
+    {
+     "id": "104",
+     "ep": "44",
+     "order": 25
+    }
+   ],
+   "shots": [
+    {
+     "id": "@yuzen/loom",
+     "title": "和服展廊",
+     "terms": "和服展廊|和服展廊|着物の展示|Kimono",
+     "image": "kanazawa_album_yuzen-loom"
+    },
+    {
+     "id": "@yuzen/lotus",
+     "title": "手绘花样",
+     "terms": "手绘花样|手繪花樣|手描きの花|Flower motif",
+     "image": "kanazawa_album_yuzen-lotus"
+    },
+    {
+     "id": "@yuzen/wash",
+     "title": "染色体验",
+     "terms": "染色体验|染色體驗|染め体験|Dyeing tables",
+     "image": "kanazawa_album_yuzen-wash"
+    },
+    {
+     "id": "@yuzen/shop",
+     "title": "工艺展厅",
+     "terms": "工艺展厅|工藝展廳|展示室|Gallery",
+     "image": "kanazawa_album_yuzen-shop"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "gamers",
+   "title": "金泽 GAMERS",
+   "info": "徽章与扭蛋",
+   "terms": "金泽 GAMERS|徽章与扭蛋|金澤 GAMERS|徽章與扭蛋|金沢ゲーマーズ|缶バッジとカプセルトイ|Gamers Kanazawa|Badges and capsules",
+   "route": "@gamers/main",
+   "image": "kanazawa_album_gamers",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "26",
+     "order": 2
+    },
+    {
+     "id": "104",
+     "ep": "34",
+     "order": 1
+    },
+    {
+     "id": "105",
+     "ep": "36",
+     "order": 1
+    }
+   ],
+   "shots": [
+    {
+     "id": "@gamers/shop",
+     "title": "店内",
+     "terms": "店内|店內|店内|Store",
+     "image": "kanazawa_album_gamers-shop"
+    },
+    {
+     "id": "@gamers/badges",
+     "title": "徽章墙",
+     "terms": "徽章墙|徽章牆|缶バッジ|Badge wall",
+     "image": "kanazawa_album_gamers-badges"
+    },
+    {
+     "id": "@gamers/capsules",
+     "title": "扭蛋机",
+     "terms": "扭蛋机|扭蛋機|カプセルトイ|Capsule machines",
+     "image": "kanazawa_album_gamers-capsules"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "ootsuka",
+   "title": "西餐厅 Otsuka",
+   "info": "金泽蛋包饭",
+   "terms": "西餐厅 Otsuka|金泽蛋包饭|西餐廳 Otsuka|金澤蛋包飯|グリルオーツカ|ハントンライス|Grill Otsuka|Hanton rice",
+   "route": "@ootsuka/main",
+   "image": "kanazawa_album_ootsuka",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "27",
+     "order": 4
+    }
+   ],
+   "shots": [
+    {
+     "id": "@ootsuka/rice",
+     "title": "蛋包饭",
+     "terms": "蛋包饭|蛋包飯|ハントンライス|Hanton rice",
+     "image": "kanazawa_album_ootsuka-rice"
+    },
+    {
+     "id": "@ootsuka/street",
+     "title": "门口",
+     "terms": "门口|門口|店先|Storefront",
+     "image": "kanazawa_album_ootsuka-street"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "hirai",
+   "title": "海鲜丼家 平井",
+   "info": "近江町市场馆店",
+   "terms": "海鲜丼家 平井|近江町市场馆店|海鮮丼家 平井|近江町市場館店|海鮮丼家ひら井|近江町いちば館店|Kaisendon Hirai|Omicho Ichibakan",
+   "route": "@hirai/main",
+   "image": "kanazawa_album_hirai",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "28",
+     "order": 6
+    }
+   ],
+   "shots": [
+    {
+     "id": "@hirai/door",
+     "title": "店门",
+     "terms": "店门|店門|入口|Entrance",
+     "image": "kanazawa_album_hirai-door"
+    },
+    {
+     "id": "@hirai/bowl",
+     "title": "金枪鱼丼",
+     "terms": "金枪鱼丼|鮪魚丼|まぐろ丼|Tuna bowl",
+     "image": "kanazawa_album_hirai-bowl"
+    },
+    {
+     "id": "@hirai/display",
+     "title": "样品柜",
+     "terms": "样品柜|樣品櫃|食品見本|Display",
+     "image": "kanazawa_album_hirai-display"
+    },
+    {
+     "id": "@hirai/hall",
+     "title": "从店里看出去",
+     "terms": "从店里看出去|從店裡看出去|店内から入口へ|Inside the restaurant",
+     "image": "kanazawa_album_hirai-hall"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "maki",
+   "title": "牧果实店",
+   "info": "近江町的时令水果",
+   "terms": "牧果实店|近江町的时令水果|牧果實店|近江町的時令水果|牧果実店|近江町の旬の果物|Maki Fruit Shop|Seasonal fruit",
+   "route": "@maki/main",
+   "image": "kanazawa_album_maki",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "28",
+     "order": 7
+    }
+   ],
+   "shots": [
+    {
+     "id": "@maki/grapes",
+     "title": "水果杯",
+     "terms": "水果杯|水果杯|カットフルーツ|Fruit cups",
+     "image": "kanazawa_album_maki-grapes"
+    },
+    {
+     "id": "@maki/counter",
+     "title": "水果柜台",
+     "terms": "水果柜台|水果櫃檯|果実の売り場|Fruit counter",
+     "image": "kanazawa_album_maki-counter"
+    },
+    {
+     "id": "@maki/fruit",
+     "title": "时令果篮",
+     "terms": "时令果篮|時令果籃|季節の果物|Seasonal fruit",
+     "image": "kanazawa_album_maki-fruit"
+    },
+    {
+     "id": "@maki/market",
+     "title": "市场走廊",
+     "terms": "市场走廊|市場走廊|市場の通路|Market lane",
+     "image": "kanazawa_album_maki-market"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "nishi",
+   "title": "西茶屋街",
+   "info": "忍者武器馆与甘纳豆",
+   "terms": "西茶屋街|忍者武器馆与甘纳豆|西茶屋街|忍者武器館與甘納豆|にし茶屋街|忍者武器と甘納豆|Nishi Chaya|Ninja museum and sweets",
+   "route": "@nishi/main",
+   "image": "kanazawa_album_nishi",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "28",
+     "order": 8
+    }
+   ],
+   "shots": [
+    {
+     "id": "@nishi/museum",
+     "title": "忍者武器博物馆",
+     "terms": "忍者武器博物馆|忍者武器博物館|忍者武器ミュージアム|Ninja museum",
+     "image": "kanazawa_album_nishi-museum"
+    },
+    {
+     "id": "@nishi/hall",
+     "title": "展示厅",
+     "terms": "展示厅|展示廳|展示室|Exhibits",
+     "image": "kanazawa_album_nishi-hall"
+    },
+    {
+     "id": "@nishi/target",
+     "title": "手里剑靶场",
+     "terms": "手里剑靶场|手裏劍靶場|手裏剣体験|Throwing range",
+     "image": "kanazawa_album_nishi-target"
+    },
+    {
+     "id": "@nishi/shop",
+     "title": "甘纳豆川村",
+     "terms": "甘纳豆川村|甘納豆川村|甘納豆かわむら|Kawamura",
+     "image": "kanazawa_album_nishi-shop"
+    },
+    {
+     "id": "@nishi/matcha",
+     "title": "抹茶冰淇淋",
+     "terms": "抹茶冰淇淋|抹茶冰淇淋|抹茶アイス|Matcha ice cream",
+     "image": "kanazawa_album_nishi-matcha"
+    },
+    {
+     "id": "@nishi/street",
+     "title": "茶屋街",
+     "terms": "茶屋街|茶屋街|茶屋街|Street",
+     "image": "kanazawa_album_nishi-street"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "ritsuka",
+   "title": "冰菓子 Ritsuka",
+   "info": "茶屋里的刨冰",
+   "terms": "冰菓子 Ritsuka|茶屋里的刨冰|冰菓子 Ritsuka|茶屋裡的刨冰|氷菓子りつか|茶屋でかき氷|Ritsuka|Shaved ice",
+   "route": "@ritsuka/main",
+   "image": "kanazawa_album_ritsuka",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "28",
+     "order": 10
+    }
+   ],
+   "shots": [
+    {
+     "id": "@ritsuka/door",
+     "title": "门帘",
+     "terms": "门帘|門簾|のれん|Entrance",
+     "image": "kanazawa_album_ritsuka-door"
+    },
+    {
+     "id": "@ritsuka/ice",
+     "title": "刨冰",
+     "terms": "刨冰|刨冰|かき氷|Shaved ice",
+     "image": "kanazawa_album_ritsuka"
+    },
+    {
+     "id": "@ritsuka/sweets",
+     "title": "茶座",
+     "terms": "茶座|茶座|テーブル席|Table",
+     "image": "kanazawa_album_ritsuka-sweets"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "chaya",
+   "title": "金泽茶屋",
+   "info": "料理旅馆的宴席",
+   "terms": "金泽茶屋|料理旅馆的宴席|金澤茶屋|料理旅館的宴席|金沢茶屋|料理旅館の宴席|Kanazawa Chaya|Ryokan banquet",
+   "route": "@chaya/main",
+   "image": "kanazawa_album_chaya",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "29",
+     "order": 12
+    }
+   ],
+   "shots": [
+    {
+     "id": "@chaya/table",
+     "title": "会席料理",
+     "terms": "会席料理|會席料理|会席料理|Kaiseki",
+     "image": "kanazawa_album_chaya-table"
+    },
+    {
+     "id": "@chaya/iris",
+     "title": "花鸟屏风",
+     "terms": "花鸟屏风|花鳥屏風|花の絵|Flower panel",
+     "image": "kanazawa_album_chaya-iris"
+    },
+    {
+     "id": "@chaya/banquet",
+     "title": "大宴会厅",
+     "terms": "大宴会厅|大宴會廳|大広間|Banquet",
+     "image": "kanazawa_album_chaya-banquet"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "koya",
+   "title": "香屋",
+   "info": "香道与香袋",
+   "terms": "香屋|香道与香袋|香屋|香道與香袋|香屋|香道と匂い袋|Koya|Incense sachets",
+   "route": "@koya/main",
+   "image": "kanazawa_album_koya",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "31",
+     "order": 13
+    }
+   ],
+   "shots": [
+    {
+     "id": "@koya/door",
+     "title": "町屋入口",
+     "terms": "町屋入口|町屋入口|町家の入口|Entrance",
+     "image": "kanazawa_album_koya-door"
+    },
+    {
+     "id": "@koya/bags",
+     "title": "香袋",
+     "terms": "香袋|香袋|匂い袋|Sachets",
+     "image": "kanazawa_album_koya"
+    },
+    {
+     "id": "@koya/incense",
+     "title": "闻香席",
+     "terms": "闻香席|聞香席|聞香|Incense",
+     "image": "kanazawa_album_koya-incense"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "katani",
+   "title": "金箔工房 Katani",
+   "info": "贴箔与手镜",
+   "terms": "金箔工房 Katani|贴箔与手镜|金箔工房 Katani|貼箔與手鏡|かなざわカタニ|金箔貼りと手鏡|Katani|Gold leaf",
+   "route": "@katani/main",
+   "image": "kanazawa_album_katani",
+   "meta": [
+    {
+     "id": "103",
+     "ep": "32",
+     "order": 14
+    }
+   ],
+   "shots": [
+    {
+     "id": "@katani/gate",
+     "title": "工房入口",
+     "terms": "工房入口|工房入口|入口|Entrance",
+     "image": "kanazawa_album_katani-gate"
+    },
+    {
+     "id": "@katani/mirror",
+     "title": "手镜",
+     "terms": "手镜|手鏡|手鏡|Hand mirror",
+     "image": "kanazawa_album_katani"
+    },
+    {
+     "id": "@katani/gold",
+     "title": "金箔工台",
+     "terms": "金箔工台|金箔工檯|箔貼りの机|Gilding table",
+     "image": "kanazawa_album_katani-gold"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "gyokusen",
+   "title": "玉泉院丸庭园",
+   "info": "金泽城的池泉与石垣",
+   "terms": "玉泉院丸庭园|金泽城的池泉与石垣|玉泉院丸庭園|金澤城的池泉與石垣|玉泉院丸庭園|金沢城の池と石垣|Gyokusen-inmaru|Castle garden",
+   "route": "@gyokusen/main",
+   "image": "kanazawa_album_gyokusen",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "34",
+     "order": 0
+    }
+   ],
+   "shots": [
+    {
+     "id": "@gyokusen/pond",
+     "title": "池畔",
+     "terms": "池畔|池畔|池のほとり|Pond",
+     "image": "kanazawa_album_gyokusen-pond"
+    },
+    {
+     "id": "@gyokusen/cascade",
+     "title": "瀑布",
+     "terms": "瀑布|瀑布|滝|Waterfall",
+     "image": "kanazawa_album_gyokusen-cascade"
+    },
+    {
+     "id": "@gyokusen/teahouse",
+     "title": "玉泉庵",
+     "terms": "玉泉庵|玉泉庵|玉泉庵|Tea house",
+     "image": "kanazawa_album_gyokusen-teahouse"
+    },
+    {
+     "id": "@gyokusen/terrace",
+     "title": "眺望台",
+     "terms": "眺望台|眺望臺|眺望台|Overlook",
+     "image": "kanazawa_album_gyokusen-terrace"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "ishikawa",
+   "title": "金泽城 石川门",
+   "info": "石川桥与白壁橹",
+   "terms": "金泽城 石川门|石川桥与白壁橹|金澤城 石川門|石川橋與白壁櫓|金沢城 石川門|石川橋と白壁の櫓|Ishikawa Gate|Castle bridge and towers",
+   "route": "@ishikawa/main",
+   "image": "kanazawa_album_ishikawa",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "35",
+     "order": 2
+    }
+   ],
+   "shots": [
+    {
+     "id": "@ishikawa/tower",
+     "title": "隅橹",
+     "terms": "隅橹|隅櫓|隅櫓|Tower",
+     "image": "kanazawa_album_ishikawa-tower"
+    },
+    {
+     "id": "@ishikawa/court",
+     "title": "枡形",
+     "terms": "枡形|枡形|枡形|Gate court",
+     "image": "kanazawa_album_ishikawa-court"
+    },
+    {
+     "id": "@ishikawa/photo",
+     "title": "石川桥",
+     "terms": "石川桥|石川橋|石川橋|Bridge",
+     "image": "kanazawa_album_ishikawa-photo"
+    },
+    {
+     "id": "@ishikawa/exit",
+     "title": "二之门",
+     "terms": "二之门|二之門|二の門|Inner gate",
+     "image": "kanazawa_album_ishikawa-exit"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "oyama",
+   "title": "尾山神社",
+   "info": "神门的彩色玻璃",
+   "terms": "尾山神社|神门的彩色玻璃|尾山神社|神門的彩色玻璃|尾山神社|神門のギヤマン|Oyama Shrine|Stained glass gate",
+   "route": "@oyama/main",
+   "image": "kanazawa_album_oyama",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "35",
+     "order": 3
+    },
+    {
+     "id": "105",
+     "ep": "43",
+     "order": 11
+    }
+   ],
+   "shots": [
+    {
+     "id": "@oyama/torii",
+     "title": "鸟居",
+     "terms": "鸟居|鳥居|鳥居|Torii",
+     "image": "kanazawa_album_oyama-torii"
+    },
+    {
+     "id": "@oyama/glass",
+     "title": "彩色玻璃",
+     "terms": "彩色玻璃|彩色玻璃|ギヤマン|Stained glass",
+     "image": "kanazawa_album_oyama-glass"
+    },
+    {
+     "id": "@oyama/hall",
+     "title": "拜殿",
+     "terms": "拜殿|拜殿|拝殿|Main hall",
+     "image": "kanazawa_album_oyama-hall"
+    },
+    {
+     "id": "@oyama/fortune",
+     "title": "签柜",
+     "terms": "签柜|籤櫃|おみくじ|Fortunes",
+     "image": "kanazawa_album_oyama-fortune"
+    },
+    {
+     "id": "@oyama/garden",
+     "title": "神苑",
+     "terms": "神苑|神苑|神苑|Garden",
+     "image": "kanazawa_album_oyama-garden"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "meiji",
+   "title": "明治纪念之标",
+   "info": "兼六园的铜像与草坪",
+   "terms": "明治纪念之标|兼六园的铜像与草坪|明治紀念之標|兼六園的銅像與草坪|明治紀念之標|兼六園の銅像と芝生|Meiji Monument|Kenrokuen lawn",
+   "route": "@meiji/main",
+   "image": "kanazawa_album_meiji",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "36",
+     "order": 6
+    }
+   ],
+   "shots": [
+    {
+     "id": "@meiji/monument",
+     "title": "纪念碑",
+     "terms": "纪念碑|紀念碑|記念碑|Monument",
+     "image": "kanazawa_album_meiji-monument"
+    },
+    {
+     "id": "@meiji/lawn",
+     "title": "草坪",
+     "terms": "草坪|草坪|芝生|Lawn",
+     "image": "kanazawa_album_meiji-lawn"
+    },
+    {
+     "id": "@meiji/lateral",
+     "title": "石阶侧面",
+     "terms": "石阶侧面|石階側面|石段脇|Stone steps",
+     "image": "kanazawa_album_meiji-lateral"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "yaoyorozu",
+   "title": "八百萬本铺",
+   "info": "金扇屏风与九谷烧",
+   "terms": "八百萬本铺|金扇屏风与九谷烧|八百萬本舖|金扇屏風與九谷燒|八百萬本舗|金の屏風と九谷焼|Yaoyorozu Honpo|Local crafts",
+   "route": "@yaoyorozu/main",
+   "image": "kanazawa_album_yaoyorozu",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "36",
+     "order": 5
+    }
+   ],
+   "shots": [
+    {
+     "id": "@yaoyorozu/front",
+     "title": "店门",
+     "terms": "店门|店門|店先|Storefront",
+     "image": "kanazawa_album_yaoyorozu-front"
+    },
+    {
+     "id": "@yaoyorozu/wares",
+     "title": "九谷烧",
+     "terms": "九谷烧|九谷燒|九谷焼|Kutani ware",
+     "image": "kanazawa_album_yaoyorozu-wares"
+    },
+    {
+     "id": "@yaoyorozu/room",
+     "title": "金扇屏风",
+     "terms": "金扇屏风|金扇屏風|金の屏風|Gold screen",
+     "image": "kanazawa_album_yaoyorozu-room"
+    },
+    {
+     "id": "@yaoyorozu/daruma",
+     "title": "达摩",
+     "terms": "达摩|達摩|だるま|Daruma",
+     "image": "kanazawa_album_yaoyorozu-daruma"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "fushin",
+   "title": "寺町屋 风心庵",
+   "info": "风铃堂",
+   "terms": "寺町屋 风心庵|风铃堂|寺町屋 風心庵|風鈴堂|てらまちや 風心庵|風鈴堂|Fushin-an|Wind chimes",
+   "route": "@fushin/main",
+   "image": "kanazawa_album_fushin",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "36",
+     "order": 7
+    }
+   ],
+   "shots": [
+    {
+     "id": "@fushin/chimes",
+     "title": "梁下风铃",
+     "terms": "梁下风铃|樑下風鈴|梁の風鈴|Chimes",
+     "image": "kanazawa_album_fushin-chimes"
+    },
+    {
+     "id": "@fushin/entry",
+     "title": "门口",
+     "terms": "门口|門口|入口|Doorway",
+     "image": "kanazawa_album_fushin-entry"
+    },
+    {
+     "id": "@fushin/wall",
+     "title": "风铃墙",
+     "terms": "风铃墙|風鈴牆|風鈴の壁|Chime wall",
+     "image": "kanazawa_album_fushin"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "nagamachi",
+   "title": "长町武家屋敷迹",
+   "info": "土墙与大野庄用水",
+   "terms": "长町武家屋敷迹|土墙与大野庄用水|長町武家屋敷跡|土牆與大野庄用水|長町武家屋敷跡|土塀と大野庄用水|Nagamachi|Samurai district",
+   "route": "@nagamachi/main",
+   "image": "kanazawa_album_nagamachi",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "36",
+     "order": 8
+    }
+   ],
+   "shots": [
+    {
+     "id": "@nagamachi/bridge",
+     "title": "水渠边",
+     "terms": "水渠边|水渠邊|用水沿い|Canal",
+     "image": "kanazawa_album_nagamachi-bridge"
+    },
+    {
+     "id": "@nagamachi/winter",
+     "title": "土墙小路",
+     "terms": "土墙小路|土牆小路|土塀の道|Clay walls",
+     "image": "kanazawa_album_nagamachi-winter"
+    },
+    {
+     "id": "@nagamachi/gate",
+     "title": "屋敷门",
+     "terms": "屋敷门|屋敷門|屋敷門|Gate",
+     "image": "kanazawa_album_nagamachi-gate"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "tatemachi",
+   "title": "竪町商店街",
+   "info": "钟表店与步行街",
+   "terms": "竪町商店街|钟表店与步行街|豎町商店街|鐘錶店與步行街|竪町ストリート|時計店と商店街|Tatemachi|Clock shop and avenue",
+   "route": "@tatemachi/main",
+   "image": "kanazawa_album_tatemachi",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "36",
+     "order": 9
+    },
+    {
+     "id": "story",
+     "order": 5,
+     "ep": ""
+    }
+   ],
+   "shots": [
+    {
+     "id": "@tatemachi/wing",
+     "title": "WING 表店",
+     "terms": "WING 表店|WING 錶店|WING|WING",
+     "image": "kanazawa_album_tatemachi-wing"
+    },
+    {
+     "id": "@tatemachi/watch",
+     "title": "大钟",
+     "terms": "大钟|大鐘|大時計|Clock",
+     "image": "kanazawa_album_tatemachi-watch"
+    },
+    {
+     "id": "@tatemachi/belsel",
+     "title": "贝尔塞尔",
+     "terms": "贝尔塞尔|貝爾塞爾|ベルセル|Belsel",
+     "image": "kanazawa_album_tatemachi-belsel"
+    },
+    {
+     "id": "@tatemachi/shopping",
+     "title": "商店街",
+     "terms": "商店街|商店街|商店街|Shopping street",
+     "image": "kanazawa_album_tatemachi-shopping"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "apina",
+   "title": "APINA 野野市",
+   "info": "棒球练习场 四号打席",
+   "terms": "APINA 野野市|棒球练习场 四号打席|APINA 野野市|棒球練習場 四號打席|アピナ野々市|バッティングスタジアム|Apina Nonoichi|Batting cage 4",
+   "route": "@apina/main",
+   "image": "kanazawa_album_apina",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "37",
+     "order": 12
+    }
+   ],
+   "shots": [
+    {
+     "id": "@apina/gate",
+     "title": "打席入口",
+     "terms": "打席入口|打席入口|打席の入口|Cage entrance",
+     "image": "kanazawa_album_apina-gate"
+    },
+    {
+     "id": "@apina/hall",
+     "title": "走廊",
+     "terms": "走廊|走廊|通路|Corridor",
+     "image": "kanazawa_album_apina-hall"
+    },
+    {
+     "id": "@apina/counter",
+     "title": "柜台",
+     "terms": "柜台|櫃檯|カウンター|Counter",
+     "image": "kanazawa_album_apina-counter"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "yunokuni",
+   "title": "山代温泉 天祥",
+   "info": "日式套房与露天浴池",
+   "terms": "山代温泉 天祥|日式套房与露天浴池|山代溫泉 天祥|日式套房與露天浴池|ゆのくに天祥|山代温泉の露天風呂|Yunokuni Tensyo|Yamashiro Onsen",
+   "route": "@yunokuni/main",
+   "image": "kanazawa_album_yunokuni",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "37–39",
+     "order": 13
+    },
+    {
+     "id": "story",
+     "order": 3,
+     "ep": ""
+    }
+   ],
+   "shots": [
+    {
+     "id": "@yunokuni/lobby",
+     "title": "大堂",
+     "terms": "大堂|大堂|ロビー|Lobby",
+     "image": "kanazawa_album_yunokuni-lobby"
+    },
+    {
+     "id": "@yunokuni/upstairs",
+     "title": "二楼",
+     "terms": "二楼|二樓|二階|Upper floor",
+     "image": "kanazawa_album_yunokuni-upstairs"
+    },
+    {
+     "id": "@yunokuni/room",
+     "title": "和室",
+     "terms": "和室|和室|和室|Tatami suite",
+     "image": "kanazawa_album_yunokuni-room"
+    },
+    {
+     "id": "@yunokuni/bath",
+     "title": "露天浴池",
+     "terms": "露天浴池|露天浴池|露天風呂|Open-air bath",
+     "image": "kanazawa_album_yunokuni-bath"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "teraoka",
+   "title": "牛重 寺冈",
+   "info": "能登牛排饭",
+   "terms": "牛重 寺冈|能登牛排饭|牛重 寺岡|能登牛排飯|うし重てらおか|能登牛のステーキ重|Teraoka|Noto beef steak",
+   "route": "@teraoka/main",
+   "image": "kanazawa_album_teraoka",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "40",
+     "order": 14
+    }
+   ],
+   "shots": [
+    {
+     "id": "@teraoka/door",
+     "title": "门帘",
+     "terms": "门帘|門簾|のれん|Entrance",
+     "image": "kanazawa_album_teraoka-door"
+    },
+    {
+     "id": "@teraoka/steak",
+     "title": "能登牛排",
+     "terms": "能登牛排|能登牛排|能登牛|Steak",
+     "image": "kanazawa_album_teraoka-steak"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "hakuro",
+   "title": "和栗白露",
+   "info": "栗丝甜点与障子窗",
+   "terms": "和栗白露|栗丝甜点与障子窗|和栗白露|栗絲甜點與障子窗|和栗白露|和栗のモンブラン|Waguri Hakuro|Chestnut Mont Blanc",
+   "route": "@hakuro/main",
+   "image": "kanazawa_album_hakuro",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "40",
+     "order": 15
+    }
+   ],
+   "shots": [
+    {
+     "id": "@hakuro/silk",
+     "title": "栗丝甜点",
+     "terms": "栗丝甜点|栗絲甜點|モンブラン|Mont Blanc",
+     "image": "kanazawa_album_hakuro"
+    },
+    {
+     "id": "@hakuro/shoji",
+     "title": "和室",
+     "terms": "和室|和室|和室|Tea room",
+     "image": "kanazawa_album_hakuro-shoji"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "kurumi",
+   "title": "金泽 Kurumi",
+   "info": "水引饰品工房",
+   "terms": "金泽 Kurumi|水引饰品工房|金澤 Kurumi|水引飾品工房|金澤くるみ|水引アクセサリー工房|Kanazawa Kurumi|Mizuhiki knots",
+   "route": "@kurumi/main",
+   "image": "kanazawa_album_kurumi",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "41",
+     "order": 16
+    }
+   ],
+   "shots": [
+    {
+     "id": "@kurumi/knot",
+     "title": "梅结",
+     "terms": "梅结|梅結|梅結び|Plum knots",
+     "image": "kanazawa_album_kurumi-knot"
+    },
+    {
+     "id": "@kurumi/ornaments",
+     "title": "成品架",
+     "terms": "成品架|成品架|飾り棚|Ornaments",
+     "image": "kanazawa_album_kurumi-ornaments"
+    },
+    {
+     "id": "@kurumi/gate",
+     "title": "町屋入口",
+     "terms": "町屋入口|町屋入口|町家の入口|Entrance",
+     "image": "kanazawa_album_kurumi-gate"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "toan",
+   "title": "to-an",
+   "info": "九谷烧陶艺体验",
+   "terms": "to-an|九谷烧陶艺体验|to-an|九谷燒陶藝體驗|to-an|九谷焼ろくろ体験|to-an|Kutani pottery",
+   "route": "@toan/main",
+   "image": "kanazawa_album_toan",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "41",
+     "order": 17
+    }
+   ],
+   "shots": [
+    {
+     "id": "@toan/gallery",
+     "title": "九谷烧展柜",
+     "terms": "九谷烧展柜|九谷燒展櫃|九谷焼の棚|Pottery shelf",
+     "image": "kanazawa_album_toan"
+    },
+    {
+     "id": "@toan/wheel",
+     "title": "拉坯机",
+     "terms": "拉坯机|拉坯機|ろくろ|Potter's wheel",
+     "image": "kanazawa_album_toan-wheel"
+    },
+    {
+     "id": "@toan/flowers",
+     "title": "花顶",
+     "terms": "花顶|花頂|花の天井|Flowers",
+     "image": "kanazawa_album_toan-flowers"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "ohno",
+   "title": "大野港",
+   "info": "酱油街与大野大桥",
+   "terms": "大野港|酱油街与大野大桥|大野港|醬油街與大野大橋|大野港|醤油の町と大野大橋|Ono Port|Bridge and soy sauce town",
+   "route": "@ohno/main",
+   "image": "kanazawa_album_ohno",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "42",
+     "order": 18
+    }
+   ],
+   "shots": [
+    {
+     "id": "@ohno/lane",
+     "title": "酱油街",
+     "terms": "酱油街|醬油街|醤油の町|Old town",
+     "image": "kanazawa_album_ohno-lane"
+    },
+    {
+     "id": "@ohno/east",
+     "title": "桥上",
+     "terms": "桥上|橋上|橋の上|Bridge",
+     "image": "kanazawa_album_ohno-east"
+    },
+    {
+     "id": "@ohno/boat",
+     "title": "系泊渔船",
+     "terms": "系泊渔船|繫泊漁船|漁船|Fishing boats",
+     "image": "kanazawa_album_ohno-boat"
+    },
+    {
+     "id": "@ohno/tower",
+     "title": "灯塔",
+     "terms": "灯塔|燈塔|灯台|Lighthouse",
+     "image": "kanazawa_album_ohno-tower"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "karakuri",
+   "title": "大野机关纪念馆",
+   "info": "齿轮与木构回廊",
+   "terms": "大野机关纪念馆|齿轮与木构回廊|大野機關紀念館|齒輪與木構迴廊|大野からくり記念館|歯車と木の回廊|Karakuri Museum|Mechanical wonders",
+   "route": "@karakuri/main",
+   "image": "kanazawa_album_karakuri",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "42",
+     "order": 19
+    }
+   ],
+   "shots": [
+    {
+     "id": "@karakuri/front",
+     "title": "入口",
+     "terms": "入口|入口|入口|Entrance",
+     "image": "kanazawa_album_karakuri-front"
+    },
+    {
+     "id": "@karakuri/roof",
+     "title": "木构外墙",
+     "terms": "木构外墙|木構外牆|木の外壁|Timber facade",
+     "image": "kanazawa_album_karakuri-roof"
+    },
+    {
+     "id": "@karakuri/gear",
+     "title": "齿轮与钟摆",
+     "terms": "齿轮与钟摆|齒輪與鐘擺|歯車と振り子|Gears and pendulum",
+     "image": "kanazawa_album_karakuri-gear"
+    },
+    {
+     "id": "@karakuri/invention",
+     "title": "发明展台",
+     "terms": "发明展台|發明展臺|発明品|Inventions",
+     "image": "kanazawa_album_karakuri-invention"
+    },
+    {
+     "id": "@karakuri/windows",
+     "title": "回廊",
+     "terms": "回廊|迴廊|回廊|Gallery",
+     "image": "kanazawa_album_karakuri-windows"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "moromi",
+   "title": "酱油之乡 醪藏",
+   "info": "乌冬与奶油红豆汤",
+   "terms": "酱油之乡 醪藏|乌冬与奶油红豆汤|醬油之鄉 醪藏|烏龍麵與奶油紅豆湯|もろみ蔵|うどんとクリームぜんざい|Moromigura|Udon and zenzai",
+   "route": "@moromi/main",
+   "image": "kanazawa_album_moromi",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "42",
+     "order": 20
+    }
+   ],
+   "shots": [
+    {
+     "id": "@moromi/beam",
+     "title": "酱油仓",
+     "terms": "酱油仓|醬油倉|醤油蔵|Storehouse",
+     "image": "kanazawa_album_moromi-beam"
+    },
+    {
+     "id": "@moromi/meal",
+     "title": "乌冬与红豆汤",
+     "terms": "乌冬与红豆汤|烏龍麵與紅豆湯|うどんとぜんざい|Udon and zenzai",
+     "image": "kanazawa_album_moromi-meal"
+    },
+    {
+     "id": "@moromi/lunch",
+     "title": "酱油柜",
+     "terms": "酱油柜|醬油櫃|醤油の棚|Soy sauce shelf",
+     "image": "kanazawa_album_moromi-lunch"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "oshizushi",
+   "title": "金泽寿司",
+   "info": "押寿司体验厨房",
+   "terms": "金泽寿司|押寿司体验厨房|金澤壽司|押壽司體驗廚房|金澤寿し|押寿し体験厨房|Kanazawa Sushi|Pressed sushi kitchen",
+   "route": "@oshizushi/main",
+   "image": "kanazawa_album_oshizushi",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "43",
+     "order": 21
+    }
+   ],
+   "shots": [
+    {
+     "id": "@oshizushi/counter",
+     "title": "体验教室",
+     "terms": "体验教室|體驗教室|体験教室|Kitchen",
+     "image": "kanazawa_album_oshizushi-counter"
+    },
+    {
+     "id": "@oshizushi/press",
+     "title": "木制寿司模",
+     "terms": "木制寿司模|木製壽司模|木の押し型|Sushi mould",
+     "image": "kanazawa_album_oshizushi-press"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "yanagi",
+   "title": "茶房 柳庵",
+   "info": "窗边的金箔蜜豆",
+   "terms": "茶房 柳庵|窗边的金箔蜜豆|茶房 柳庵|窗邊的金箔蜜豆|茶房やなぎ庵|金箔あんみつ|Yanagi-an|Gold leaf anmitsu",
+   "route": "@yanagi/main",
+   "image": "kanazawa_album_yanagi",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "43",
+     "order": 22
+    }
+   ],
+   "shots": [
+    {
+     "id": "@yanagi/sweets",
+     "title": "金箔蜜豆",
+     "terms": "金箔蜜豆|金箔蜜豆|金箔あんみつ|Anmitsu",
+     "image": "kanazawa_album_yanagi-sweets"
+    },
+    {
+     "id": "@yanagi/windows",
+     "title": "窗边座",
+     "terms": "窗边座|窗邊座|窓際の席|By the window",
+     "image": "kanazawa_album_yanagi-windows"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "akaneya",
+   "title": "茜屋",
+   "info": "加贺友禅工房",
+   "terms": "茜屋|加贺友禅工房|茜屋|加賀友禪工房|茜や|加賀友禅工房|Akaneya|Yuzen dyeing studio",
+   "route": "@akaneya/main",
+   "image": "kanazawa_album_akaneya",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "44",
+     "order": 23
+    },
+    {
+     "id": "story",
+     "order": 6,
+     "ep": ""
+    }
+   ],
+   "shots": [
+    {
+     "id": "@akaneya/door",
+     "title": "茜色门帘",
+     "terms": "茜色门帘|茜色門簾|茜色ののれん|Curtain",
+     "image": "kanazawa_album_akaneya-door"
+    },
+    {
+     "id": "@akaneya/dye",
+     "title": "染样",
+     "terms": "染样|染樣|染め見本|Dye samples",
+     "image": "kanazawa_album_akaneya-dye"
+    },
+    {
+     "id": "@akaneya/tote",
+     "title": "手提袋",
+     "terms": "手提袋|手提袋|トートバッグ|Totes",
+     "image": "kanazawa_album_akaneya"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "murakami",
+   "title": "和菓子村上",
+   "info": "长町店的团子与茶",
+   "terms": "和菓子村上|长町店的团子与茶|和菓子村上|長町店的糰子與茶|和菓子村上|長町店の団子とお茶|Murakami|Dango in Nagamachi",
+   "route": "@murakami/main",
+   "image": "kanazawa_album_murakami",
+   "meta": [
+    {
+     "id": "104",
+     "ep": "44",
+     "order": 24
+    }
+   ],
+   "shots": [
+    {
+     "id": "@murakami/case",
+     "title": "和菓子柜台",
+     "terms": "和菓子柜台|和菓子櫃檯|和菓子の棚|Sweets case",
+     "image": "kanazawa_album_murakami-case"
+    },
+    {
+     "id": "@murakami/tea",
+     "title": "抹茶与团子",
+     "terms": "抹茶与团子|抹茶與糰子|抹茶と団子|Tea and dango",
+     "image": "kanazawa_album_murakami"
+    },
+    {
+     "id": "@murakami/door",
+     "title": "店门",
+     "terms": "店门|店門|店先|Entrance",
+     "image": "kanazawa_album_murakami-door"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "hamazuru",
+   "title": "和仓温泉 滨鹤",
+   "info": "宴会厅与海鲜船盛",
+   "terms": "和仓温泉 滨鹤|宴会厅与海鲜船盛|和倉溫泉 濱鶴|宴會廳與海鮮船盛|和倉温泉 はまづる|宴会場と舟盛り|Hamazuru|Wakura Onsen",
+   "route": "@hamazuru/main",
+   "image": "kanazawa_album_hamazuru",
+   "meta": [
+    {
+     "id": "105",
+     "ep": "39",
+     "order": 2
+    }
+   ],
+   "shots": [
+    {
+     "id": "@hamazuru/boat",
+     "title": "海鲜船盛",
+     "terms": "海鲜船盛|海鮮船盛|舟盛り|Boat platter",
+     "image": "kanazawa_album_hamazuru"
+    },
+    {
+     "id": "@hamazuru/sashimi",
+     "title": "刺身",
+     "terms": "刺身|刺身|お刺身|Sashimi",
+     "image": "kanazawa_album_hamazuru-sashimi"
+    },
+    {
+     "id": "@hamazuru/room",
+     "title": "和室宴席",
+     "terms": "和室宴席|和室宴席|宴席|Banquet",
+     "image": "kanazawa_album_hamazuru-room"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "masuho",
+   "title": "增穗浦海岸",
+   "info": "长椅与富来海街道",
+   "terms": "增穗浦海岸|长椅与富来海街道|增穗浦海岸|長椅與富來海街道|増穂浦海岸|長いベンチととぎ海街道|Masuhogaura|Long bench and Togi",
+   "route": "@masuho/main",
+   "image": "kanazawa_album_masuho",
+   "meta": [
+    {
+     "id": "105",
+     "ep": "40",
+     "order": 3
+    }
+   ],
+   "shots": [
+    {
+     "id": "@masuho/ridge",
+     "title": "眺望长椅",
+     "terms": "眺望长椅|眺望長椅|ベンチ全景|Long bench",
+     "image": "kanazawa_album_masuho"
+    },
+    {
+     "id": "@masuho/perch",
+     "title": "纪念石碑",
+     "terms": "纪念石碑|紀念石碑|記念の石碑|Stone marker",
+     "image": "kanazawa_album_masuho-perch"
+    },
+    {
+     "id": "@masuho/hands",
+     "title": "手印砖",
+     "terms": "手印砖|手印磚|手形プレート|Handprint tiles",
+     "image": "kanazawa_album_masuho-hands"
+    },
+    {
+     "id": "@masuho/west",
+     "title": "海上落日",
+     "terms": "海上落日|海上落日|日本海の夕日|Sunset view",
+     "image": "kanazawa_album_masuho-west"
+    },
+    {
+     "id": "@masuho/shore",
+     "title": "浪花",
+     "terms": "浪花|浪花|波打ち際|Breaking waves",
+     "image": "kanazawa_album_masuho-shore"
+    },
+    {
+     "id": "@masuho/shellbeach",
+     "title": "樱贝",
+     "terms": "樱贝|櫻貝|さくら貝|Pink shells",
+     "image": "kanazawa_album_masuho-shellbeach"
+    },
+    {
+     "id": "@masuho/front",
+     "title": "道之驿",
+     "terms": "道之驿|道之驛|道の駅|Roadside station",
+     "image": "kanazawa_album_masuho-front"
+    },
+    {
+     "id": "@masuho/market",
+     "title": "特产卖场",
+     "terms": "特产卖场|特產賣場|特産品売場|Local produce",
+     "image": "kanazawa_album_masuho-market"
+    },
+    {
+     "id": "@masuho/diner",
+     "title": "食堂",
+     "terms": "食堂|食堂|お食事処|Dining room",
+     "image": "kanazawa_album_masuho-diner"
+    },
+    {
+     "id": "@masuho/taste",
+     "title": "炸虾堡与冰淇淋",
+     "terms": "炸虾堡与冰淇淋|炸蝦堡與冰淇淋|えびバーガーとソフト|Shrimp burger and soft serve",
+     "image": "kanazawa_album_masuho-taste"
+    },
+    {
+     "id": "@masuho/shells",
+     "title": "樱贝瓶",
+     "terms": "樱贝瓶|櫻貝瓶|さくら貝の小瓶|Shell bottles",
+     "image": "kanazawa_album_masuho-shells"
+    },
+    {
+     "id": "@masuho/gallery",
+     "title": "贝壳资料馆",
+     "terms": "贝壳资料馆|貝殼資料館|貝の展示室|Shell collection",
+     "image": "kanazawa_album_masuho-gallery"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "nazoya",
+   "title": "谜屋咖啡店",
+   "info": "金泽杜之里店",
+   "terms": "谜屋咖啡店|金泽杜之里店|謎屋咖啡店|金澤杜之里店|謎屋珈琲店|金沢杜の里店|Nazoya Coffee|Morinosato puzzle café",
+   "route": "@nazoya/main",
+   "image": "kanazawa_album_nazoya",
+   "meta": [
+    {
+     "id": "105",
+     "ep": "41",
+     "order": 4
+    }
+   ],
+   "shots": [
+    {
+     "id": "@nazoya/door",
+     "title": "店门",
+     "terms": "店门|店門|店先|Entrance",
+     "image": "kanazawa_album_nazoya-door"
+    },
+    {
+     "id": "@nazoya/jar",
+     "title": "咖啡豆柜",
+     "terms": "咖啡豆柜|咖啡豆櫃|コーヒー豆|Coffee jars",
+     "image": "kanazawa_album_nazoya-jar"
+    },
+    {
+     "id": "@nazoya/study",
+     "title": "推理小说架",
+     "terms": "推理小说架|推理小說架|ミステリー文庫|Mystery books",
+     "image": "kanazawa_album_nazoya-study"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "hachiban",
+   "title": "八番拉面",
+   "info": "站西本町店",
+   "terms": "八番拉面|站西本町店|八番拉麵|站西本町店|８番らーめん|駅西本町店|Hachiban Ramen|Ekinishihonmachi",
+   "route": "@hachiban/main",
+   "image": "kanazawa_album_hachiban",
+   "meta": [
+    {
+     "id": "105",
+     "ep": "41",
+     "order": 5
+    }
+   ],
+   "shots": [
+    {
+     "id": "@hachiban/corn",
+     "title": "拉面和煎饺",
+     "terms": "拉面和煎饺|拉麵和煎餃|らーめんと餃子|Ramen and gyoza",
+     "image": "kanazawa_album_hachiban"
+    },
+    {
+     "id": "@hachiban/menu",
+     "title": "吧台",
+     "terms": "吧台|吧檯|カウンター|Counter",
+     "image": "kanazawa_album_hachiban-menu"
+    },
+    {
+     "id": "@hachiban/front",
+     "title": "临窗座",
+     "terms": "临窗座|臨窗座|窓の席|Window seats",
+     "image": "kanazawa_album_hachiban-front"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "saigawa",
+   "title": "犀川",
+   "info": "犀川大桥与犀星之路",
+   "terms": "犀川|犀川大桥与犀星之路|犀川|犀川大橋與犀星之路|犀川|犀川大橋と犀星のみち|Sai River|Saigawa Bridge",
+   "route": "@saigawa/main",
+   "image": "kanazawa_album_saigawa",
+   "meta": [
+    {
+     "id": "105",
+     "ep": "42",
+     "order": 6
+    }
+   ],
+   "shots": [
+    {
+     "id": "@saigawa/show",
+     "title": "河岸岔路",
+     "terms": "河岸岔路|河岸岔路|河川敷の分かれ道|Fork by the river",
+     "image": "kanazawa_album_saigawa"
+    },
+    {
+     "id": "@saigawa/episode",
+     "title": "沿河步道",
+     "terms": "沿河步道|沿河步道|川沿いの道|Riverside walk",
+     "image": "kanazawa_album_saigawa-episode"
+    },
+    {
+     "id": "@saigawa/gate",
+     "title": "大桥入口",
+     "terms": "大桥入口|大橋入口|大橋の入口|Bridge entrance",
+     "image": "kanazawa_album_saigawa-gate"
+    },
+    {
+     "id": "@saigawa/west",
+     "title": "西岸",
+     "terms": "西岸|西岸|西岸|West bank",
+     "image": "kanazawa_album_saigawa-west"
+    },
+    {
+     "id": "@saigawa/sakura",
+     "title": "樱花并木",
+     "terms": "樱花并木|櫻花並木|桜並木|Cherry walk",
+     "image": "kanazawa_album_saigawa-sakura"
+    },
+    {
+     "id": "@saigawa/promenade",
+     "title": "犀星之路",
+     "terms": "犀星之路|犀星之路|犀星のみち|Saisei path",
+     "image": "kanazawa_album_saigawa-promenade"
+    },
+    {
+     "id": "@saigawa/phone",
+     "title": "电话亭",
+     "terms": "电话亭|電話亭|電話ボックス|Phone booth",
+     "image": "kanazawa_album_saigawa-phone"
+    },
+    {
+     "id": "@saigawa/weir",
+     "title": "浅堰",
+     "terms": "浅堰|淺堰|堰|Weir",
+     "image": "kanazawa_album_saigawa-weir"
+    },
+    {
+     "id": "@saigawa/deck",
+     "title": "桥上路灯",
+     "terms": "桥上路灯|橋上路燈|橋の街灯|Bridge lights",
+     "image": "kanazawa_album_saigawa-deck"
+    },
+    {
+     "id": "@saigawa/willow",
+     "title": "垂柳",
+     "terms": "垂柳|垂柳|しだれ柳|Willow",
+     "image": "kanazawa_album_saigawa-willow"
+    },
+    {
+     "id": "@saigawa/bank",
+     "title": "桥畔黄昏",
+     "terms": "桥畔黄昏|橋畔黃昏|夕暮れの橋|Dusk by the bridge",
+     "image": "kanazawa_album_saigawa-bank"
+    },
+    {
+     "id": "@saigawa/cycle",
+     "title": "自行车",
+     "terms": "自行车|腳踏車|自転車|Bicycle",
+     "image": "kanazawa_album_saigawa-cycle"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "myoryuji",
+   "title": "妙立寺",
+   "info": "暗井与朱红阶梯",
+   "terms": "妙立寺|暗井与朱红阶梯|妙立寺|暗井與朱紅階梯|妙立寺|忍者寺の井戸と階段|Myoryuji|Ninja temple",
+   "route": "@myoryuji/main",
+   "image": "kanazawa_album_myoryuji",
+   "meta": [
+    {
+     "id": "105",
+     "ep": "42",
+     "order": 7
+    }
+   ],
+   "shots": [
+    {
+     "id": "@myoryuji/gate",
+     "title": "山门",
+     "terms": "山门|山門|山門|Gate",
+     "image": "kanazawa_album_myoryuji-gate"
+    },
+    {
+     "id": "@myoryuji/ema",
+     "title": "绘马架",
+     "terms": "绘马架|繪馬架|絵馬|Wish plaques",
+     "image": "kanazawa_album_myoryuji-ema"
+    },
+    {
+     "id": "@myoryuji/hall",
+     "title": "本堂",
+     "terms": "本堂|本堂|本堂|Main hall",
+     "image": "kanazawa_album_myoryuji-hall"
+    },
+    {
+     "id": "@myoryuji/hatch",
+     "title": "暗井",
+     "terms": "暗井|暗井|隠し井戸|Hidden well",
+     "image": "kanazawa_album_myoryuji-hatch"
+    },
+    {
+     "id": "@myoryuji/stairs",
+     "title": "朱红阶梯",
+     "terms": "朱红阶梯|朱紅階梯|赤い階段|Red stairs",
+     "image": "kanazawa_album_myoryuji-stairs"
+    },
+    {
+     "id": "@myoryuji/upper",
+     "title": "楼上和室",
+     "terms": "楼上和室|樓上和室|二階の和室|Upper room",
+     "image": "kanazawa_album_myoryuji-upper"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "tedori",
+   "title": "手取游乐园",
+   "info": "摩天轮与神秘小屋",
+   "terms": "手取游乐园|摩天轮与神秘小屋|手取遊樂園|摩天輪與神祕小屋|手取フィッシュランド|観覧車と不思議な家|Tedori Fish Land|Ferris wheel and Mystery Zone",
+   "route": "@tedori/main",
+   "image": "kanazawa_album_tedori",
+   "meta": [
+    {
+     "id": "105",
+     "ep": "42–43",
+     "order": 8
+    }
+   ],
+   "shots": [
+    {
+     "id": "@tedori/twin",
+     "title": "双龙船",
+     "terms": "双龙船|雙龍船|ツインドラゴン|Twin Dragon",
+     "image": "kanazawa_album_tedori-twin"
+    },
+    {
+     "id": "@tedori/mystery",
+     "title": "神秘小屋",
+     "terms": "神秘小屋|神祕小屋|不思議な家|Mystery Zone",
+     "image": "kanazawa_album_tedori-mystery"
+    },
+    {
+     "id": "@tedori/tilted",
+     "title": "倾斜房间",
+     "terms": "倾斜房间|傾斜房間|傾いた部屋|Tilted room",
+     "image": "kanazawa_album_tedori-tilted"
+    },
+    {
+     "id": "@tedori/dragon",
+     "title": "飞龙过山车",
+     "terms": "飞龙过山车|飛龍雲霄飛車|ドラゴンコースター|Dragon coaster",
+     "image": "kanazawa_album_tedori-dragon"
+    },
+    {
+     "id": "@tedori/frog",
+     "title": "跳跳蛙",
+     "terms": "跳跳蛙|跳跳蛙|フロッグジャンピング|Frog jump",
+     "image": "kanazawa_album_tedori-frog"
+    },
+    {
+     "id": "@tedori/wheel",
+     "title": "摩天轮",
+     "terms": "摩天轮|摩天輪|観覧車|Ferris wheel",
+     "image": "kanazawa_album_tedori-wheel"
+    },
+    {
+     "id": "@tedori/horse",
+     "title": "旋转木马",
+     "terms": "旋转木马|旋轉木馬|メリーゴーランド|Carousel",
+     "image": "kanazawa_album_tedori-horse"
+    },
+    {
+     "id": "@tedori/hockey",
+     "title": "气垫球",
+     "terms": "气垫球|氣墊球|ホッケー|Air hockey",
+     "image": "kanazawa_album_tedori-hockey"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "kanazawaya",
+   "title": "金泽屋咖啡店",
+   "info": "本店的手冲咖啡",
+   "terms": "金泽屋咖啡店|本店的手冲咖啡|金澤屋咖啡店|本店的手沖咖啡|金澤屋珈琲店|本店のハンドドリップ|Kanazawaya|Hand-drip coffee",
+   "route": "@kanazawaya/main",
+   "image": "kanazawa_album_kanazawaya",
+   "meta": [
+    {
+     "id": "105",
+     "ep": "43",
+     "order": 9
+    }
+   ],
+   "shots": [
+    {
+     "id": "@kanazawaya/latte",
+     "title": "拿铁与点心",
+     "terms": "拿铁与点心|拿鐵與點心|ラテとお菓子|Latte and cake",
+     "image": "kanazawa_album_kanazawaya-latte"
+    },
+    {
+     "id": "@kanazawaya/handbrew",
+     "title": "手冲台",
+     "terms": "手冲台|手沖檯|ドリップ台|Coffee bar",
+     "image": "kanazawa_album_kanazawaya-handbrew"
+    },
+    {
+     "id": "@kanazawaya/window",
+     "title": "窗边",
+     "terms": "窗边|窗邊|窓際|Window",
+     "image": "kanazawa_album_kanazawaya-window"
+    }
+   ],
+   "north": 242
+  },
+  {
+   "id": "ukeian",
+   "title": "金泽乌鸡庵",
+   "info": "东山店的金箔冰淇淋",
+   "terms": "金泽乌鸡庵|东山店的金箔冰淇淋|金澤烏雞庵|東山店的金箔冰淇淋|金澤烏鶏庵|東山店の金箔ソフト|Ukeian|Gold leaf soft serve",
+   "route": "@ukeian/main",
+   "image": "kanazawa_album_ukeian",
+   "meta": [
+    {
+     "id": "105",
+     "ep": "43",
+     "order": 10
+    }
+   ],
+   "shots": [
+    {
+     "id": "@ukeian/soft",
+     "title": "金箔冰淇淋",
+     "terms": "金箔冰淇淋|金箔冰淇淋|金箔ソフト|Gold leaf soft serve",
+     "image": "kanazawa_album_ukeian-soft"
+    },
+    {
+     "id": "@ukeian/cakes",
+     "title": "蜂蜜蛋糕",
+     "terms": "蜂蜜蛋糕|蜂蜜蛋糕|かすていら|Castella",
+     "image": "kanazawa_album_ukeian-cakes"
+    },
+    {
+     "id": "@ukeian/case",
+     "title": "样品柜",
+     "terms": "样品柜|樣品櫃|見本|Display",
+     "image": "kanazawa_album_ukeian-case"
+    }
+   ],
+   "north": 242
+  }
+ ],
+ "views": [
+  {
+   "id": "all",
+   "title": "全校",
+   "image": "ui-f-aerial"
+  },
+  {
+   "id": "halls",
+   "title": "音乐堂与花市",
+   "image": "ui-t-halls"
+  },
+  {
+   "id": "dome",
+   "title": "体育馆穹顶",
+   "image": "ui-t-dome"
+  },
+  {
+   "id": "lake",
+   "title": "湖与栈桥",
+   "image": "ui-t-lake"
+  },
+  {
+   "id": "pavilion",
+   "title": "日本庭园俯瞰",
+   "image": "ui-t-pavilion"
+  },
+  {
+   "id": "dorm",
+   "title": "寮与前庭",
+   "image": "ui-t-dorm"
+  }
+ ],
+ "rooms": {
+  "L_room_dorm1f": {
+   "zones": [
+    {
+     "key": "lounge",
+     "title": "谈话室",
+     "level": 0,
+     "poly": [
+      6.3,
+      -13.1,
+      6.3,
+      17.5,
+      -1,
+      17.5,
+      -3.8,
+      12.2,
+      -7.4,
+      7,
+      -7.4,
+      -3.5,
+      -5.1,
+      -7.2,
+      -4,
+      -13.1
+     ],
+     "tri": [
+      7,
+      0,
+      1,
+      7,
+      1,
+      2,
+      7,
+      2,
+      3,
+      7,
+      3,
+      4,
+      4,
+      5,
+      6,
+      7,
+      4,
+      6
+     ]
+    },
+    {
+     "key": "dormEntrance",
+     "title": "玄关",
+     "level": 0,
+     "poly": [
+      -0.7317,
+      17.8073,
+      10.259,
+      18.2594,
+      9.9281,
+      26.3026,
+      -1.0626,
+      25.8505
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "kitchen",
+     "title": "调理室",
+     "level": 0,
+     "poly": [
+      -10.8837,
+      15.9671,
+      -12.9274,
+      9.9021,
+      -7.9996,
+      8.2417,
+      -5.956,
+      14.3067
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "bath",
+     "title": "大浴场",
+     "level": 0,
+     "poly": [
+      -24.6134,
+      -6.3211,
+      -19.9416,
+      -20.0479,
+      -4.7948,
+      -14.8929,
+      -9.4666,
+      -1.1661
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "dormStair",
+     "title": "楼梯",
+     "level": 0,
+     "poly": [
+      4.8282,
+      -19.1754,
+      4.4327,
+      -12.978,
+      1.2392,
+      -13.1818,
+      1.6347,
+      -19.3792
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    }
+   ],
+   "doors": [
+    [
+     1.3849999999999998,
+     17.444,
+     0
+    ],
+    [
+     -3.4929999999999994,
+     12.221,
+     0
+    ],
+    [
+     -4.764000000000001,
+     -7.224,
+     0
+    ],
+    [
+     3.6980000000000004,
+     -13.085,
+     0
+    ]
+   ]
+  },
+  "L_room_club": {
+   "zones": [
+    {
+     "key": "hallway",
+     "title": "二楼走廊",
+     "level": 0,
+     "poly": [
+      -27.4,
+      -5.9,
+      5.6,
+      -5.9,
+      5.6,
+      1.8,
+      -27.4,
+      1.8
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "部室",
+     "level": 0,
+     "poly": [
+      -1.451,
+      7.99,
+      -1.451,
+      1.81,
+      6.219,
+      1.81,
+      6.219,
+      7.99
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "club1f",
+     "title": "一楼门厅",
+     "level": -3.2,
+     "poly": [
+      -3.5,
+      -5.7,
+      2.237,
+      -5.7,
+      2.237,
+      4.5,
+      -3.5,
+      4.5
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "storehouse",
+     "title": "大仓库",
+     "level": -3.2,
+     "poly": [
+      6,
+      28.41,
+      -7.2,
+      28.41,
+      -7.2,
+      4.51,
+      6,
+      4.51
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    }
+   ],
+   "doors": [
+    [
+     4.4595,
+     1.81,
+     0
+    ],
+    [
+     4.4595,
+     1.81,
+     0
+    ],
+    [
+     -0.6,
+     4.5,
+     -3.2
+    ]
+   ]
+  },
+  "L_room_school": {
+   "zones": [
+    {
+     "key": "lobby1f",
+     "title": "校舍 · 一楼大厅",
+     "level": 0,
+     "poly": [
+      5.13,
+      -27.1,
+      7.34,
+      -35.4,
+      -7.39,
+      -35.4,
+      -5.18,
+      -27.1
+     ],
+     "tri": [
+      0,
+      3,
+      2,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "key": "schoolHall",
+     "title": "走廊",
+     "level": 0,
+     "poly": [
+      6.3476,
+      -31.6821,
+      31.1771,
+      -25.0496,
+      29.9899,
+      -20.6054,
+      5.1605,
+      -27.2379
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "stair1f",
+     "title": "校舍 · 楼梯",
+     "level": 0,
+     "poly": [
+      28.8213,
+      -29.4051,
+      32.0192,
+      -28.5509,
+      31.1288,
+      -25.2177,
+      27.9309,
+      -26.0719
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "lobby2f",
+     "title": "校舍 · 二楼大厅",
+     "level": 3.4725,
+     "poly": [
+      5.13,
+      -27.1,
+      7.34,
+      -35.4,
+      -7.39,
+      -35.4,
+      -5.18,
+      -27.1
+     ],
+     "tri": [
+      0,
+      3,
+      2,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "key": "hall2f",
+     "title": "校舍 · 二楼走廊",
+     "level": 3.4725,
+     "poly": [
+      6.3476,
+      -31.6821,
+      31.1771,
+      -25.0496,
+      29.9899,
+      -20.6054,
+      5.1605,
+      -27.2379
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "stair2f",
+     "title": "校舍 · 楼梯",
+     "level": 3.4725,
+     "poly": [
+      28.8213,
+      -29.4051,
+      32.0192,
+      -28.5509,
+      31.1288,
+      -25.2177,
+      27.9309,
+      -26.0719
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "lobby3f",
+     "title": "校舍 · 三楼大厅",
+     "level": 6.945,
+     "poly": [
+      5.13,
+      -27.1,
+      7.34,
+      -35.4,
+      -7.39,
+      -35.4,
+      -5.18,
+      -27.1
+     ],
+     "tri": [
+      0,
+      3,
+      2,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "key": "hall3f",
+     "title": "校舍 · 三楼走廊",
+     "level": 6.945,
+     "poly": [
+      6.3476,
+      -31.6821,
+      31.1771,
+      -25.0496,
+      29.9899,
+      -20.6054,
+      5.1605,
+      -27.2379
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "stair3f",
+     "title": "校舍 · 楼梯",
+     "level": 6.945,
+     "poly": [
+      28.8213,
+      -29.4051,
+      32.0192,
+      -28.5509,
+      31.1288,
+      -25.2177,
+      27.9309,
+      -26.0719
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "lobby4f",
+     "title": "校舍 · 四楼大厅",
+     "level": 10.4175,
+     "poly": [
+      5.13,
+      -27.1,
+      7.34,
+      -35.4,
+      -7.39,
+      -35.4,
+      -5.22,
+      -27.29,
+      0.06,
+      -28.71,
+      0.45,
+      -27.1
+     ],
+     "tri": [
+      0,
+      5,
+      4,
+      4,
+      3,
+      2,
+      0,
+      4,
+      2,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "key": "hall4f",
+     "title": "校舍 · 四楼走廊",
+     "level": 10.4175,
+     "poly": [
+      6.3476,
+      -31.6821,
+      31.1771,
+      -25.0496,
+      29.9899,
+      -20.6054,
+      5.1605,
+      -27.2379
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "stair4f",
+     "title": "校舍 · 天台温室",
+     "level": 10.4175,
+     "poly": [
+      28.8213,
+      -29.4051,
+      32.0192,
+      -28.5509,
+      31.1288,
+      -25.2177,
+      27.9309,
+      -26.0719
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "foyer",
+     "title": "鞋柜门厅",
+     "level": 0,
+     "poly": [
+      -6.5,
+      -27.1,
+      6.5,
+      -27.1,
+      6.5,
+      -17.1,
+      -6.5,
+      -17.1
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "classroom",
+     "title": "教室",
+     "level": 6.945,
+     "poly": [
+      15.2243,
+      -24.4979,
+      26.4796,
+      -21.4913,
+      23.9763,
+      -12.1199,
+      12.721,
+      -15.1265
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "classroom1",
+     "title": "校舍 · 一年级教室",
+     "level": 3.4725,
+     "poly": [
+      15.2243,
+      -24.4979,
+      26.4796,
+      -21.4913,
+      23.9763,
+      -12.1199,
+      12.721,
+      -15.1265
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "classroom3",
+     "title": "校舍 · 三年级教室",
+     "level": 10.4175,
+     "poly": [
+      15.2243,
+      -24.4979,
+      26.4796,
+      -21.4913,
+      23.9763,
+      -12.1199,
+      12.721,
+      -15.1265
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "exhibit",
+     "title": "展示室",
+     "level": 0,
+     "poly": [
+      15.9972,
+      -24.2914,
+      26.4796,
+      -21.4913,
+      23.9763,
+      -12.1199,
+      13.4939,
+      -14.92
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "infirmary",
+     "title": "保健室",
+     "level": 0,
+     "poly": [
+      9.0556,
+      -26.1457,
+      15.8184,
+      -24.3392,
+      13.728,
+      -16.5136,
+      6.9652,
+      -18.3201
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "libraryHall",
+     "title": "校舍 · 图书馆门前",
+     "level": 0,
+     "poly": [
+      -5.5249,
+      -28.3309,
+      -20.6448,
+      -24.292,
+      -21.4706,
+      -27.3836,
+      -6.3508,
+      -31.4225
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "councilHall",
+     "title": "学生会室门前",
+     "level": 10.4175,
+     "poly": [
+      -5.5249,
+      -28.3309,
+      -20.6448,
+      -24.292,
+      -21.4706,
+      -27.3836,
+      -6.3508,
+      -31.4225
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "council",
+     "title": "学生会室",
+     "level": 10.4175,
+     "poly": [
+      -18.2657,
+      -16.1606,
+      -20.3819,
+      -24.0828,
+      -13.2325,
+      -25.9925,
+      -11.1163,
+      -18.0703
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "library",
+     "title": "图书馆",
+     "level": 0,
+     "poly": [
+      -29.5957,
+      -10.1013,
+      -33.7249,
+      -25.5593,
+      -22.1314,
+      -28.6562,
+      -18.0022,
+      -13.1982
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "control",
+     "title": "主控间",
+     "level": 10.4175,
+     "poly": [
+      -6.8956,
+      -26.6813,
+      -5.2439,
+      -20.4981,
+      -0.2201,
+      -21.8401,
+      -0.8653,
+      -24.2554,
+      0.9221,
+      -24.7328,
+      -0.0844,
+      -28.5007
+     ],
+     "tri": [
+      0,
+      5,
+      4,
+      0,
+      4,
+      3,
+      0,
+      3,
+      2,
+      0,
+      2,
+      1
+     ]
+    },
+    {
+     "key": "broadcast",
+     "title": "录音间",
+     "level": 10.4175,
+     "poly": [
+      -5.5855,
+      -20.7691,
+      -7.1804,
+      -26.7398,
+      -11.4313,
+      -25.6042,
+      -10.9719,
+      -23.8845,
+      -11.1652,
+      -23.8329,
+      -10.0296,
+      -19.582
+     ],
+     "tri": [
+      0,
+      5,
+      4,
+      0,
+      4,
+      3,
+      0,
+      3,
+      2,
+      0,
+      2,
+      1
+     ]
+    }
+   ],
+   "doors": [
+    [
+     0,
+     -27.1,
+     0
+    ],
+    [
+     5.636644682786404,
+     -29.02041718119321,
+     0
+    ],
+    [
+     25.25040533158412,
+     -21.830031710881197,
+     0
+    ],
+    [
+     17.888532670008374,
+     -23.79655933965828,
+     0
+    ],
+    [
+     5.636644682786404,
+     -29.02041718119321,
+     3.4725
+    ],
+    [
+     25.25040533158412,
+     -21.830031710881197,
+     3.4725
+    ],
+    [
+     17.888532670008374,
+     -23.79655933965828,
+     3.4725
+    ],
+    [
+     5.636644682786404,
+     -29.02041718119321,
+     6.945
+    ],
+    [
+     25.25040533158412,
+     -21.830031710881197,
+     6.945
+    ],
+    [
+     17.888532670008374,
+     -23.79655933965828,
+     6.945
+    ],
+    [
+     5.636644682786404,
+     -29.02041718119321,
+     10.4175
+    ],
+    [
+     25.25040533158412,
+     -21.830031710881197,
+     10.4175
+    ],
+    [
+     17.888532670008374,
+     -23.79655933965828,
+     10.4175
+    ],
+    [
+     14.975665731077815,
+     -24.574653932934254,
+     0
+    ],
+    [
+     -5.801084455231084,
+     -29.442269716136806,
+     0
+    ],
+    [
+     -5.801084455231084,
+     -29.442269716136806,
+     10.4175
+    ],
+    [
+     -21.154299933465087,
+     -25.81202186248882,
+     0
+    ],
+    [
+     -14.333986667336935,
+     -25.85357847298993,
+     10.4175
+    ],
+    [
+     -5.939816037899202,
+     -26.977989182599604,
+     10.4175
+    ],
+    [
+     -5.985806235826386,
+     -23.04281639075239,
+     10.4175
+    ]
+   ]
+  },
+  "L_room_recital": {
+   "zones": [
+    {
+     "key": "music",
+     "title": "大厅",
+     "level": 0,
+     "poly": [
+      -8.4,
+      -7.2,
+      8.4,
+      -7.2,
+      8.4,
+      2.5,
+      11.8,
+      2.5,
+      11.8,
+      42.8,
+      -11.8,
+      42.8,
+      -11.8,
+      2.5,
+      -8.4,
+      2.5
+     ],
+     "tri": [
+      7,
+      0,
+      1,
+      7,
+      1,
+      2,
+      2,
+      3,
+      4,
+      7,
+      2,
+      4,
+      7,
+      4,
+      5,
+      7,
+      5,
+      6
+     ]
+    },
+    {
+     "key": "wing",
+     "title": "侧台",
+     "level": 0,
+     "poly": [
+      -16.5,
+      0.9,
+      -16.5,
+      -9.1,
+      -8.5,
+      -9.1,
+      -8.5,
+      0.9
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    }
+   ],
+   "doors": [
+    [
+     -8.4,
+     -1.1,
+     0
+    ]
+   ]
+  },
+  "L_room_hall2": {
+   "zones": [
+    {
+     "key": "yae",
+     "title": "观众席",
+     "level": 0,
+     "poly": [
+      -14,
+      -6,
+      14,
+      -6,
+      11,
+      2,
+      15,
+      10,
+      18,
+      20,
+      14,
+      40,
+      -14,
+      40,
+      -18,
+      20,
+      -15,
+      10,
+      -11,
+      2
+     ],
+     "tri": [
+      9,
+      0,
+      1,
+      9,
+      1,
+      2,
+      9,
+      2,
+      3,
+      9,
+      3,
+      4,
+      9,
+      4,
+      5,
+      9,
+      5,
+      6,
+      9,
+      6,
+      7,
+      9,
+      7,
+      8
+     ]
+    },
+    {
+     "key": "yaeFoyer",
+     "title": "第二音乐堂 · 门厅",
+     "level": 0.05,
+     "poly": [
+      -22.6,
+      49,
+      22.6,
+      49,
+      22.6,
+      17.2,
+      18.9,
+      17.2,
+      18.9,
+      42.2,
+      -18.9,
+      42.2,
+      -18.9,
+      17.2,
+      -22.6,
+      17.2
+     ],
+     "tri": [
+      0,
+      7,
+      6,
+      0,
+      6,
+      5,
+      0,
+      5,
+      4,
+      4,
+      3,
+      2,
+      4,
+      2,
+      1,
+      0,
+      4,
+      1
+     ]
+    }
+   ],
+   "doors": [
+    [
+     -15.73,
+     20.92,
+     0.05
+    ],
+    [
+     15.73,
+     20.92,
+     0.05
+    ]
+   ]
+  },
+  "L_room_dining": {
+   "zones": [
+    {
+     "key": "dining",
+     "title": "食堂",
+     "level": 0,
+     "poly": [
+      -10.7,
+      -7,
+      10.7,
+      -7,
+      10.7,
+      5.2,
+      -10.7,
+      5.2
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    }
+   ],
+   "doors": []
+  },
+  "L_room_gym": {
+   "zones": [
+    {
+     "key": "sports",
+     "title": "球场",
+     "level": 0,
+     "poly": [
+      -11,
+      -17,
+      11,
+      -17,
+      11,
+      17,
+      -11,
+      17
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    }
+   ],
+   "doors": []
+  },
+  "L_room_dorm2f": {
+   "zones": [
+    {
+     "key": "",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.2,
+      -30.5,
+      1.2,
+      -30.5,
+      1.2,
+      29,
+      -1.2,
+      29
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -7.3,
+      -1.2,
+      7.3,
+      -1.2,
+      7.3,
+      1.2,
+      -7.3,
+      1.2
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.2,
+      29,
+      1.2,
+      29,
+      -1.9,
+      39,
+      -4.4,
+      38.2
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "dormStair",
+     "title": "楼梯",
+     "level": 0,
+     "poly": [
+      -7.3,
+      24.5,
+      -1.2,
+      24.5,
+      -1.2,
+      27.5,
+      -7.3,
+      27.5
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "dorm:kaho",
+     "title": "日野下花帆",
+     "level": 0,
+     "poly": [
+      -7.25,
+      4.6411,
+      -1.4,
+      4.6411,
+      -1.4,
+      7.8011,
+      -7.25,
+      7.8011
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ],
+     "number": "23"
+    },
+    {
+     "key": "dorm:sayaka",
+     "title": "村野さやか",
+     "level": 0,
+     "poly": [
+      1.4,
+      -7.8003,
+      7.25,
+      -7.8003,
+      7.25,
+      -4.6403,
+      1.4,
+      -4.6403
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ],
+     "number": "08"
+    },
+    {
+     "key": "dorm:rurino",
+     "title": "大沢瑠璃乃",
+     "level": 0,
+     "poly": [
+      1.4,
+      4.649,
+      7.25,
+      4.649,
+      7.25,
+      7.809,
+      1.4,
+      7.809
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ],
+     "number": "11"
+    },
+    {
+     "key": "dorm:kozue",
+     "title": "乙宗梢",
+     "level": 0,
+     "poly": [
+      1.4,
+      1.3387,
+      7.25,
+      1.3387,
+      7.25,
+      4.4987,
+      1.4,
+      4.4987
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ],
+     "number": "10"
+    },
+    {
+     "key": "dorm:tsuzuri",
+     "title": "夕霧綴理",
+     "level": 0,
+     "poly": [
+      1.4,
+      -11.1094,
+      7.25,
+      -11.1094,
+      7.25,
+      -7.9494,
+      1.4,
+      -7.9494
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ],
+     "number": "07"
+    },
+    {
+     "key": "dorm:megumi",
+     "title": "藤島慈",
+     "level": 0,
+     "poly": [
+      1.4,
+      -4.4902,
+      7.25,
+      -4.4902,
+      7.25,
+      -1.3302,
+      1.4,
+      -1.3302
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ],
+     "number": "09"
+    },
+    {
+     "key": "dorm:ginko",
+     "title": "百生吟子",
+     "level": 0,
+     "poly": [
+      -7.25,
+      -4.4996,
+      -1.4,
+      -4.4996,
+      -1.4,
+      -1.3396,
+      -7.25,
+      -1.3396
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ],
+     "number": "25"
+    },
+    {
+     "key": "dorm:kosuzu",
+     "title": "徒町小鈴",
+     "level": 0,
+     "poly": [
+      -7.25,
+      -7.8092,
+      -1.4,
+      -7.8092,
+      -1.4,
+      -4.6492,
+      -7.25,
+      -4.6492
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ],
+     "number": "26"
+    },
+    {
+     "key": "dorm:hime",
+     "title": "安養寺姫芽",
+     "level": 0,
+     "poly": [
+      -7.25,
+      -11.1182,
+      -1.4,
+      -11.1182,
+      -1.4,
+      -7.9582,
+      -7.25,
+      -7.9582
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ],
+     "number": "27"
+    },
+    {
+     "key": "dorm:ceras",
+     "title": "セラス 柳田 リリエンフェルト",
+     "level": 0,
+     "poly": [
+      -7.25,
+      11.2608,
+      -1.4,
+      11.2608,
+      -1.4,
+      14.4208,
+      -7.25,
+      14.4208
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ],
+     "number": "21"
+    },
+    {
+     "key": "dorm:izumi",
+     "title": "桂城泉",
+     "level": 0,
+     "poly": [
+      -7.25,
+      7.9513,
+      -1.4,
+      7.9513,
+      -1.4,
+      11.1113,
+      -7.25,
+      11.1113
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ],
+     "number": "22"
+    }
+   ],
+   "doors": [
+    [
+     -1.325,
+     5.9561,
+     0
+    ],
+    [
+     1.325,
+     -5.9553,
+     0
+    ],
+    [
+     1.325,
+     6.494,
+     0
+    ],
+    [
+     1.325,
+     3.1837,
+     0
+    ],
+    [
+     1.325,
+     -9.2644,
+     0
+    ],
+    [
+     1.325,
+     -2.6452,
+     0
+    ],
+    [
+     -1.325,
+     -3.1846,
+     0
+    ],
+    [
+     -1.325,
+     -6.4942,
+     0
+    ],
+    [
+     -1.325,
+     -9.8032,
+     0
+    ],
+    [
+     -1.325,
+     12.5758,
+     0
+    ],
+    [
+     -1.325,
+     9.2663,
+     0
+    ]
+   ]
+  },
+  "L_room_practice": {
+   "zones": [
+    {
+     "key": "practice",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -3,
+      -3,
+      3.49,
+      -3,
+      3.49,
+      2.69,
+      -3,
+      2.69
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "#",
+     "title": "",
+     "level": 0,
+     "poly": [
+      3.2,
+      -2.72,
+      3.7,
+      -2.72,
+      3.7,
+      -0.98,
+      3.2,
+      -0.98
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "#",
+     "title": "",
+     "level": 0,
+     "poly": [
+      3.29,
+      -0.9,
+      3.67,
+      -0.9,
+      3.67,
+      -0.34,
+      3.29,
+      -0.34
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "#",
+     "title": "",
+     "level": 0,
+     "poly": [
+      3.06,
+      0.12,
+      3.54,
+      0.12,
+      3.54,
+      1.58,
+      3.06,
+      1.58
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "#",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.04,
+      -1.6,
+      1.82,
+      -1.6,
+      1.82,
+      -0.95,
+      1.04,
+      -0.95
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "#",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.4,
+      -1.32,
+      2.1,
+      -1.32,
+      2.1,
+      -0.72,
+      1.4,
+      -0.72
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "#",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.7,
+      -1.06,
+      2.46,
+      -1.06,
+      2.46,
+      -0.44,
+      1.7,
+      -0.44
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    }
+   ],
+   "doors": []
+  },
+  "L_room_clubearly": {
+   "zones": [
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      -1,
+      -1.65,
+      -1,
+      -1.65,
+      -0.95,
+      -2.3,
+      -0.95
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.95,
+      -1,
+      2,
+      -1,
+      2,
+      -0.8,
+      -0.95,
+      -0.8
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      -0.95,
+      -1.75,
+      -0.95,
+      -1.75,
+      -0.9,
+      -2.3,
+      -0.9
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      -0.9,
+      -1.85,
+      -0.9,
+      -1.85,
+      -0.85,
+      -2.3,
+      -0.85
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      -0.85,
+      -1.9,
+      -0.85,
+      -1.9,
+      -0.8,
+      -2.3,
+      -0.8
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      -0.8,
+      -2,
+      -0.8,
+      -2,
+      -0.75,
+      -2.3,
+      -0.75
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1,
+      -0.8,
+      2,
+      -0.8,
+      2,
+      -0.75,
+      -1,
+      -0.75
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      -0.75,
+      -2.1,
+      -0.75,
+      -2.1,
+      -0.7,
+      -2.3,
+      -0.7
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.05,
+      -0.75,
+      2,
+      -0.75,
+      2,
+      -0.7,
+      -1.05,
+      -0.7
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      -0.7,
+      -2.15,
+      -0.7,
+      -2.15,
+      -0.65,
+      -2.3,
+      -0.65
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.15,
+      -0.7,
+      -0.95,
+      -0.7,
+      -0.95,
+      -0.65,
+      -1.15,
+      -0.65
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.35,
+      -0.7,
+      2,
+      -0.7,
+      2,
+      -0.65,
+      1.35,
+      -0.65
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      -0.65,
+      -2.25,
+      -0.65,
+      -2.25,
+      -0.6,
+      -2.3,
+      -0.6
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.15,
+      -0.65,
+      -1,
+      -0.65,
+      -1,
+      -0.5,
+      -1.15,
+      -0.5
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.4,
+      -0.65,
+      2,
+      -0.65,
+      2,
+      -0.5,
+      1.4,
+      -0.5
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.2,
+      -0.5,
+      -1,
+      -0.5,
+      -1,
+      -0.45,
+      -1.2,
+      -0.45
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.4,
+      -0.5,
+      2.05,
+      -0.5,
+      2.05,
+      -0.45,
+      1.4,
+      -0.45
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.3,
+      -0.45,
+      -1,
+      -0.45,
+      -1,
+      -0.4,
+      -1.3,
+      -0.4
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.4,
+      -0.45,
+      2.25,
+      -0.45,
+      2.25,
+      -0.4,
+      1.4,
+      -0.4
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.35,
+      -0.4,
+      -1,
+      -0.4,
+      -1,
+      -0.35,
+      -1.35,
+      -0.35
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.4,
+      -0.4,
+      2.2,
+      -0.4,
+      2.2,
+      -0.35,
+      1.4,
+      -0.35
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.45,
+      -0.35,
+      -0.95,
+      -0.35,
+      -0.95,
+      -0.3,
+      -1.45,
+      -0.3
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.35,
+      -0.35,
+      2.2,
+      -0.35,
+      2.2,
+      -0.3,
+      1.35,
+      -0.3
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.55,
+      -0.3,
+      -0.9,
+      -0.3,
+      -0.9,
+      -0.25,
+      -1.55,
+      -0.25
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.3,
+      -0.3,
+      2.15,
+      -0.3,
+      2.15,
+      -0.25,
+      1.3,
+      -0.25
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.65,
+      -0.25,
+      -0.8,
+      -0.25,
+      -0.8,
+      -0.2,
+      -1.65,
+      -0.2
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      0.8,
+      -0.25,
+      2.15,
+      -0.25,
+      2.15,
+      0.3,
+      0.8,
+      0.3
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.7,
+      -0.2,
+      -0.8,
+      -0.2,
+      -0.8,
+      -0.15,
+      -1.7,
+      -0.15
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.8,
+      -0.15,
+      -0.8,
+      -0.15,
+      -0.8,
+      -0.1,
+      -1.8,
+      -0.1
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.15,
+      -0.1,
+      -0.8,
+      -0.1,
+      -0.8,
+      -0.05,
+      -2.15,
+      -0.05
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      -0.05,
+      -0.8,
+      -0.05,
+      -0.8,
+      0.3,
+      -2.3,
+      0.3
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      0.3,
+      -0.75,
+      0.3,
+      -0.75,
+      0.35,
+      -2.3,
+      0.35
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.05,
+      0.3,
+      0.05,
+      0.3,
+      0.05,
+      0.4,
+      -0.05,
+      0.4
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      0.75,
+      0.3,
+      2.15,
+      0.3,
+      2.15,
+      0.35,
+      0.75,
+      0.35
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      0.35,
+      -0.75,
+      0.35,
+      -0.75,
+      0.4,
+      -2.25,
+      0.4
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      0.75,
+      0.35,
+      2.2,
+      0.35,
+      2.2,
+      0.4,
+      0.75,
+      0.4
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      0.4,
+      -0.7,
+      0.4,
+      -0.7,
+      0.45,
+      -2.25,
+      0.45
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.1,
+      0.4,
+      0.1,
+      0.4,
+      0.1,
+      0.45,
+      -0.1,
+      0.45
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      0.7,
+      0.4,
+      2.2,
+      0.4,
+      2.2,
+      0.45,
+      0.7,
+      0.45
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      0.45,
+      -1.05,
+      0.45,
+      -1.05,
+      0.5,
+      -2.25,
+      0.5
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.05,
+      0.45,
+      2.25,
+      0.45,
+      2.25,
+      0.5,
+      1.05,
+      0.5
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      0.5,
+      -1.15,
+      0.5,
+      -1.15,
+      0.55,
+      -2.25,
+      0.55
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.15,
+      0.5,
+      2.75,
+      0.5,
+      2.75,
+      0.55,
+      1.15,
+      0.55
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      0.55,
+      -1.2,
+      0.55,
+      -1.2,
+      0.6,
+      -2.25,
+      0.6
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.2,
+      0.55,
+      2.6,
+      0.55,
+      2.6,
+      0.6,
+      1.2,
+      0.6
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      0.6,
+      -1.25,
+      0.6,
+      -1.25,
+      0.65,
+      -2.3,
+      0.65
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.25,
+      0.6,
+      2.55,
+      0.6,
+      2.55,
+      0.65,
+      1.25,
+      0.65
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      0.65,
+      -1.3,
+      0.65,
+      -1.3,
+      0.75,
+      -2.3,
+      0.75
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.3,
+      0.65,
+      2.55,
+      0.65,
+      2.55,
+      0.7,
+      1.3,
+      0.7
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.3,
+      0.7,
+      2.45,
+      0.7,
+      2.45,
+      0.75,
+      1.3,
+      0.75
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      0.75,
+      -1.35,
+      0.75,
+      -1.35,
+      0.95,
+      -2.3,
+      0.95
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.35,
+      0.75,
+      2.4,
+      0.75,
+      2.4,
+      1.05,
+      1.35,
+      1.05
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      0.95,
+      -1.35,
+      0.95,
+      -1.35,
+      1.25,
+      -2.25,
+      1.25
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.35,
+      1.05,
+      2.45,
+      1.05,
+      2.45,
+      1.1,
+      1.35,
+      1.1
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.35,
+      1.1,
+      2.75,
+      1.1,
+      2.75,
+      1.35,
+      1.35,
+      1.35
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      1.25,
+      -1.35,
+      1.25,
+      -1.35,
+      1.3,
+      -2.3,
+      1.3
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      1.3,
+      -1.35,
+      1.3,
+      -1.35,
+      1.35,
+      -2.25,
+      1.35
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      1.35,
+      -1.3,
+      1.35,
+      -1.3,
+      1.45,
+      -2.25,
+      1.45
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.3,
+      1.35,
+      2.75,
+      1.35,
+      2.75,
+      1.45,
+      1.3,
+      1.45
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      1.45,
+      -1.25,
+      1.45,
+      -1.25,
+      1.5,
+      -2.25,
+      1.5
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.25,
+      1.45,
+      2.75,
+      1.45,
+      2.75,
+      1.5,
+      1.25,
+      1.5
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      1.5,
+      -1.2,
+      1.5,
+      -1.2,
+      1.55,
+      -2.25,
+      1.55
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.2,
+      1.5,
+      2.75,
+      1.5,
+      2.75,
+      1.55,
+      1.2,
+      1.55
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      1.55,
+      -1.15,
+      1.55,
+      -1.15,
+      1.6,
+      -2.25,
+      1.6
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.15,
+      1.55,
+      2.75,
+      1.55,
+      2.75,
+      1.6,
+      1.15,
+      1.6
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      1.6,
+      -1.05,
+      1.6,
+      -1.05,
+      1.65,
+      -2.3,
+      1.65
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.05,
+      1.6,
+      2.75,
+      1.6,
+      2.75,
+      1.65,
+      1.05,
+      1.65
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      1.65,
+      -0.75,
+      1.65,
+      -0.75,
+      1.7,
+      -2.3,
+      1.7
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.05,
+      1.65,
+      0.05,
+      1.65,
+      0.05,
+      1.7,
+      -0.05,
+      1.7
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      0.75,
+      1.65,
+      2.75,
+      1.65,
+      2.75,
+      1.7,
+      0.75,
+      1.7
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      1.7,
+      -0.8,
+      1.7,
+      -0.8,
+      2.3,
+      -2.3,
+      2.3
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      0.8,
+      1.7,
+      2.75,
+      1.7,
+      2.75,
+      2.3,
+      0.8,
+      2.3
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      2.3,
+      -0.75,
+      2.3,
+      -0.75,
+      2.35,
+      -2.3,
+      2.35
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.05,
+      2.3,
+      0.05,
+      2.3,
+      0.05,
+      2.35,
+      -0.05,
+      2.35
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      0.75,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.35,
+      0.75,
+      2.35
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      2.35,
+      2.25,
+      2.35,
+      2.25,
+      2.65,
+      -2.25,
+      2.65
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      2.65,
+      2.25,
+      2.65,
+      2.25,
+      3.25,
+      -2.3,
+      3.25
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      3.25,
+      2.25,
+      3.25,
+      2.25,
+      3.7,
+      -2.25,
+      3.7
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.3,
+      3.7,
+      2.3,
+      3.7,
+      2.3,
+      3.75,
+      -2.3,
+      3.75
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.65,
+      3.75,
+      2.75,
+      3.75,
+      2.75,
+      3.8,
+      -2.65,
+      3.8
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.25,
+      3.8,
+      2.75,
+      3.8,
+      2.75,
+      3.85,
+      -2.25,
+      3.85
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.2,
+      3.85,
+      2.75,
+      3.85,
+      2.75,
+      4.7,
+      -2.2,
+      4.7
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.85,
+      4.15,
+      -2.55,
+      4.15,
+      -2.55,
+      4.7,
+      -2.85,
+      4.7
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2.05,
+      4.7,
+      1.45,
+      4.7,
+      1.45,
+      4.75,
+      -2.05,
+      4.75
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.75,
+      4.7,
+      2.75,
+      4.7,
+      2.75,
+      4.75,
+      1.75,
+      4.75
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2,
+      4.75,
+      1.4,
+      4.75,
+      1.4,
+      4.8,
+      -2,
+      4.8
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.8,
+      4.75,
+      2.75,
+      4.75,
+      2.75,
+      4.8,
+      1.8,
+      4.8
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2,
+      4.8,
+      -0.95,
+      4.8,
+      -0.95,
+      4.85,
+      -2,
+      4.85
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.5,
+      4.8,
+      1.35,
+      4.8,
+      1.35,
+      4.85,
+      -0.5,
+      4.85
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.85,
+      4.8,
+      2.75,
+      4.8,
+      2.75,
+      4.85,
+      1.85,
+      4.85
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2,
+      4.85,
+      -1,
+      4.85,
+      -1,
+      5.05,
+      -2,
+      5.05
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.35,
+      4.85,
+      1.3,
+      4.85,
+      1.3,
+      4.9,
+      -0.35,
+      4.9
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.9,
+      4.85,
+      2.75,
+      4.85,
+      2.75,
+      4.9,
+      1.9,
+      4.9
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.3,
+      4.9,
+      1.25,
+      4.9,
+      1.25,
+      4.95,
+      -0.3,
+      4.95
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.95,
+      4.9,
+      2.75,
+      4.9,
+      2.75,
+      4.95,
+      1.95,
+      4.95
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.3,
+      4.95,
+      1.2,
+      4.95,
+      1.2,
+      5,
+      -0.3,
+      5
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      2.15,
+      4.95,
+      2.75,
+      4.95,
+      2.75,
+      5,
+      2.15,
+      5
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.3,
+      5,
+      1.15,
+      5,
+      1.15,
+      5.05,
+      -0.3,
+      5.05
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      2.2,
+      5,
+      2.75,
+      5,
+      2.75,
+      5.05,
+      2.2,
+      5.05
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -2,
+      5.05,
+      -1.05,
+      5.05,
+      -1.05,
+      5.1,
+      -2,
+      5.1
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.3,
+      5.05,
+      1.1,
+      5.05,
+      1.1,
+      5.1,
+      -0.3,
+      5.1
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      2.25,
+      5.05,
+      2.75,
+      5.05,
+      2.75,
+      5.1,
+      2.25,
+      5.1
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.95,
+      5.1,
+      -1.05,
+      5.1,
+      -1.05,
+      5.2,
+      -1.95,
+      5.2
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.3,
+      5.1,
+      1.05,
+      5.1,
+      1.05,
+      5.15,
+      -0.3,
+      5.15
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      2.3,
+      5.1,
+      2.75,
+      5.1,
+      2.75,
+      5.15,
+      2.3,
+      5.15
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.3,
+      5.15,
+      1,
+      5.15,
+      1,
+      5.25,
+      -0.3,
+      5.25
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      2.35,
+      5.15,
+      2.4,
+      5.15,
+      2.4,
+      5.2,
+      2.35,
+      5.2
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      2.7,
+      5.15,
+      2.75,
+      5.15,
+      2.75,
+      5.2,
+      2.7,
+      5.2
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.95,
+      5.2,
+      -1.2,
+      5.2,
+      -1.2,
+      5.25,
+      -1.95,
+      5.25
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.95,
+      5.25,
+      -1.45,
+      5.25,
+      -1.45,
+      5.3,
+      -1.95,
+      5.3
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.35,
+      5.25,
+      1,
+      5.25,
+      1,
+      5.35,
+      -0.35,
+      5.35
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.95,
+      5.3,
+      -1.5,
+      5.3,
+      -1.5,
+      5.5,
+      -1.95,
+      5.5
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.4,
+      5.35,
+      1,
+      5.35,
+      1,
+      5.4,
+      -0.4,
+      5.4
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.55,
+      5.4,
+      1,
+      5.4,
+      1,
+      5.5,
+      -0.55,
+      5.5
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.55,
+      5.5,
+      -0.35,
+      5.5,
+      -0.35,
+      5.55,
+      -0.55,
+      5.55
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      0.65,
+      5.5,
+      1.05,
+      5.5,
+      1.05,
+      5.55,
+      0.65,
+      5.55
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.55,
+      5.55,
+      -0.4,
+      5.55,
+      -0.4,
+      5.85,
+      -0.55,
+      5.85
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      0.7,
+      5.55,
+      0.75,
+      5.55,
+      0.75,
+      5.6,
+      0.7,
+      5.6
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      2.05,
+      5.75,
+      2.15,
+      5.75,
+      2.15,
+      5.8,
+      2.05,
+      5.8
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.3,
+      5.8,
+      1.75,
+      5.8,
+      1.75,
+      5.85,
+      1.3,
+      5.85
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      2,
+      5.8,
+      2.2,
+      5.8,
+      2.2,
+      5.85,
+      2,
+      5.85
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.1,
+      5.85,
+      -1.05,
+      5.85,
+      -1.05,
+      5.9,
+      -1.1,
+      5.9
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -0.6,
+      5.85,
+      -0.4,
+      5.85,
+      -0.4,
+      5.9,
+      -0.6,
+      5.9
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.3,
+      5.85,
+      2.25,
+      5.85,
+      2.25,
+      5.9,
+      1.3,
+      5.9
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      -1.45,
+      5.9,
+      -0.4,
+      5.9,
+      -0.4,
+      6,
+      -1.45,
+      6
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.3,
+      5.9,
+      2.3,
+      5.9,
+      2.3,
+      5.95,
+      1.3,
+      5.95
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      2.7,
+      5.9,
+      2.75,
+      5.9,
+      2.75,
+      5.95,
+      2.7,
+      5.95
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      1.3,
+      5.95,
+      2.35,
+      5.95,
+      2.35,
+      6,
+      1.3,
+      6
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    },
+    {
+     "key": "clubEarly",
+     "title": "",
+     "level": 0,
+     "poly": [
+      2.65,
+      5.95,
+      2.75,
+      5.95,
+      2.75,
+      6,
+      2.65,
+      6
+     ],
+     "tri": [
+      3,
+      0,
+      1,
+      3,
+      1,
+      2
+     ]
+    }
+   ],
+   "doors": []
+  }
+ },
+ "phrases": {
+  "想去哪里？": [
+   "想去哪裡？",
+   "どこへ行く？",
+   "Where to?"
+  ],
+  "现在在这里": [
+   "現在在這裡",
+   "いまここ",
+   "You are here"
+  ],
+  "回到室外": [
+   "回到室外",
+   "屋外へ戻る",
+   "Go outdoors"
+  ],
+  "关闭": [
+   "關閉",
+   "閉じる",
+   "Close"
+  ],
+  "俯瞰": [
+   "俯瞰",
+   "見下ろし",
+   "From above"
+  ],
+  "全校": [
+   "全校",
+   "キャンパス全景",
+   "Whole campus"
+  ],
+  "拖动旋转，滚轮缩放": [
+   "拖動旋轉，滾輪縮放",
+   "ドラッグで回転、ホイールでズーム",
+   "Drag to orbit, scroll to zoom"
+  ],
+  "拍一张": [
+   "拍一張",
+   "撮影",
+   "Take photo"
+  ],
+  "语言": [
+   "語言",
+   "言語",
+   "Language"
+  ],
+  "视角": [
+   "視角",
+   "視点",
+   "Camera"
+  ],
+  "转头速度": [
+   "轉頭速度",
+   "視点の速さ",
+   "Look speed"
+  ],
+  "视线高度": [
+   "視線高度",
+   "目線の高さ",
+   "Eye level"
+  ],
+  "快走速度": [
+   "快走速度",
+   "早歩きの速さ",
+   "Hurry speed"
+  ],
+  "推荐": [
+   "建議",
+   "おすすめ",
+   "Best"
+  ],
+  "亮度": [
+   "亮度",
+   "明るさ",
+   "Brightness"
+  ],
+  "室内布置": [
+   "室內佈置",
+   "室内のかざり",
+   "Indoor decorations"
+  ],
+  "祭典当天": [
+   "祭典當天",
+   "祭り当日",
+   "Festival day"
+  ],
+  "平日": [
+   "平日",
+   "ふだん",
+   "Ordinary day"
+  ],
+  "上下反转": [
+   "上下反轉",
+   "上下を反転",
+   "Invert vertical"
+  ],
+  "操作方式": [
+   "操作方式",
+   "操作方法",
+   "Input"
+  ],
+  "全屏": [
+   "全螢幕",
+   "全画面",
+   "Full screen"
+  ],
+  "退出全屏": [
+   "離開全螢幕",
+   "全画面を終了",
+   "Exit full screen"
+  ],
+  "隐藏界面": [
+   "隱藏介面",
+   "UIを隠す",
+   "Hide interface"
+  ],
+  "操作": [
+   "操作",
+   "操作",
+   "Controls"
+  ],
+  "拖动": [
+   "拖曳",
+   "ドラッグ",
+   "Drag"
+  ],
+  "取消": [
+   "取消",
+   "やめる",
+   "Cancel"
+  ],
+  "关门": [
+   "關門",
+   "扉を閉める",
+   "Close door"
+  ],
+  "传送": [
+   "傳送",
+   "移動",
+   "Travel"
+  ],
+  "相机": [
+   "相機",
+   "カメラ",
+   "Camera"
+  ],
+  "时段": [
+   "時段",
+   "時間帯",
+   "Time"
+  ],
+  "设置": [
+   "設定",
+   "設定",
+   "Settings"
+  ],
+  "低": [
+   "低",
+   "低め",
+   "Low"
+  ],
+  "标准": [
+   "標準",
+   "標準",
+   "Standard"
+  ],
+  "高": [
+   "高",
+   "高め",
+   "High"
+  ],
+  "慢": [
+   "慢",
+   "ゆっくり",
+   "Slow"
+  ],
+  "适中": [
+   "適中",
+   "ふつう",
+   "Medium"
+  ],
+  "快": [
+   "快",
+   "速い",
+   "Fast"
+  ],
+  "自动": [
+   "自動",
+   "自動",
+   "Auto"
+  ],
+  "触屏": [
+   "觸控",
+   "タッチ",
+   "Touch"
+  ],
+  "键鼠": [
+   "鍵盤滑鼠",
+   "キーボード",
+   "Keyboard"
+  ],
+  "行走": [
+   "行走",
+   "歩く",
+   "Walk"
+  ],
+  "转头": [
+   "轉頭",
+   "視点",
+   "Look"
+  ],
+  "快走": [
+   "快走",
+   "早歩き",
+   "Hurry"
+  ],
+  "门、换布置": [
+   "開關門、換布置",
+   "扉・模様替え",
+   "Doors, layout"
+  ],
+  "拍照": [
+   "拍照",
+   "撮影",
+   "Photo"
+  ],
+  "回正门": [
+   "回正門",
+   "正門へ",
+   "Main gate"
+  ],
+  "返回": [
+   "返回",
+   "戻る",
+   "Back"
+  ],
+  "清晨": [
+   "清晨",
+   "早朝",
+   "Morning"
+  ],
+  "白昼": [
+   "白天",
+   "昼",
+   "Day"
+  ],
+  "夕照": [
+   "夕照",
+   "夕暮れ",
+   "Dusk"
+  ],
+  "夜晚": [
+   "夜晚",
+   "夜",
+   "Night"
+  ],
+  "操场直道": [
+   "操場直線跑道",
+   "グラウンド直線コース",
+   "Track Straightaway"
+  ],
+  "主舞台后台": [
+   "主舞台後台",
+   "メインステージ裏",
+   "Main Stage Backstage"
+  ],
+  "操场主舞台": [
+   "操場主舞台",
+   "メインステージ",
+   "Field Main Stage"
+  ],
+  "操场观众席": [
+   "操場觀眾席",
+   "グラウンド客席",
+   "Track Spectator Area"
+  ],
+  "音乐堂门廊": [
+   "音樂堂門廊",
+   "音楽堂エントランス",
+   "Music Hall Porch"
+  ],
+  "体育馆架空层": [
+   "體育館挑高層",
+   "体育館ピロティ",
+   "Gymnasium Pilotis"
+  ],
+  "蓮ノ湖 · 栈桥": [
+   "蓮ノ湖 · 棧橋",
+   "蓮ノ湖・桟橋",
+   "Lake Hasu · Pier"
+  ],
+  "蓮ノ湖 · 南岸": [
+   "蓮ノ湖 · 南岸",
+   "蓮ノ湖・南岸",
+   "Lake Hasu · South Shore"
+  ],
+  "通往湖畔的小径": [
+   "通往湖畔的小徑",
+   "湖畔へ続く小道",
+   "Path to Lakeside"
+  ],
+  "校舍后方 · 物置": [
+   "校舍後方 · 物置",
+   "校舎裏・物置",
+   "Behind School · Storage Shed"
+  ],
+  "校舍后草坪": [
+   "校舍後草坪",
+   "校舎裏の芝生",
+   "Back Lawn"
+  ],
+  "校舍连廊": [
+   "校舍連通走廊",
+   "校舎渡り廊下",
+   "Connecting Walkway"
+  ],
+  "食堂露台": [
+   "食堂露台",
+   "食堂テラス",
+   "Cafeteria Terrace"
+  ],
+  "屋顶花园": [
+   "屋頂花園",
+   "屋上庭園",
+   "Rooftop Garden"
+  ],
+  "校舍正入口": [
+   "校舍正門口",
+   "校舎正面玄関",
+   "School Main Entrance"
+  ],
+  "第二音乐堂": [
+   "第二音樂堂",
+   "第二音楽堂",
+   "2nd Music Hall"
+  ],
+  "停车场": [
+   "停車場",
+   "駐車場",
+   "Parking Lot"
+  ],
+  "正门公交站": [
+   "正門公車站",
+   "正門バス停",
+   "Main Gate Bus Stop"
+  ],
+  "上山路 · 山下": [
+   "上山路 · 山下",
+   "坂道・ふもと",
+   "Hill Road · Foot"
+  ],
+  "上山路 · 坡道": [
+   "上山路 · 坡道",
+   "坂道・中腹",
+   "Hill Road · Slope"
+  ],
+  "寮前庭": [
+   "寮前庭",
+   "寮前庭",
+   "Dorm Courtyard"
+  ],
+  "通往寮的山路": [
+   "通往寮的山路",
+   "寮へ続く坂道",
+   "Road to the Dormitory"
+  ],
+  "部室棟前": [
+   "部室棟前",
+   "部室棟前",
+   "Front of Club Building"
+  ],
+  "日本庭园": [
+   "日本庭園",
+   "日本庭園",
+   "Japanese Garden"
+  ],
+  "操场": [
+   "操場",
+   "グラウンド",
+   "Athletic Field"
+  ],
+  "野外舞台": [
+   "戶外舞台",
+   "野外ステージ",
+   "Outdoor Stage"
+  ],
+  "摊位主街": [
+   "攤位大街",
+   "屋台のメイン通り",
+   "Festival Stall Street"
+  ],
+  "正门": [
+   "正門",
+   "正門",
+   "Main Gate"
+  ],
+  "音乐堂周边": [
+   "音樂堂周邊",
+   "音楽堂周辺",
+   "Around Music Hall"
+  ],
+  "体育馆周边": [
+   "體育館周邊",
+   "体育館周辺",
+   "Around Gymnasium"
+  ],
+  "食堂周边": [
+   "食堂周邊",
+   "食堂周辺",
+   "Around Cafeteria"
+  ],
+  "中庭": [
+   "中庭",
+   "中庭",
+   "Courtyard"
+  ],
+  "中庭阶梯": [
+   "中庭階梯",
+   "中庭階段",
+   "Courtyard Steps"
+  ],
+  "校舍前广场": [
+   "校舍前廣場",
+   "校舎前広場",
+   "Front Plaza"
+  ],
+  "樱花道": [
+   "櫻花道",
+   "桜並木",
+   "Cherry Blossom Avenue"
+  ],
+  "校舍 · 学园偶像部展示室": [
+   "校舍 · 學園偶像部展示室",
+   "校舎・スクールアイドル部展示室",
+   "School · Idol Club Exhibit"
+  ],
+  "校舍 · 保健室": [
+   "校舍 · 保健室",
+   "校舎・保健室",
+   "School · Nurse’s Office"
+  ],
+  "校舍 · 一年级教室": [
+   "校舍 · 一年級教室",
+   "校舎・1年生教室",
+   "School · Year 1 Classroom"
+  ],
+  "校舍 · 三年级教室": [
+   "校舍 · 三年級教室",
+   "校舎・3年生教室",
+   "School · Year 3 Classroom"
+  ],
+  "屋顶 · 藤架与花坛": [
+   "屋頂 · 花棚與花壇",
+   "屋上・パーゴラと花壇",
+   "Rooftop · Pergola & Flowerbeds"
+  ],
+  "食堂": [
+   "食堂",
+   "お食事処",
+   "Dining room"
+  ],
+  "体育馆": [
+   "體育館",
+   "体育館",
+   "Gymnasium"
+  ],
+  "音乐堂": [
+   "音樂堂",
+   "音楽堂",
+   "Music Hall"
+  ],
+  "部室棟": [
+   "部室棟",
+   "部室棟",
+   "Club Building"
+  ],
+  "寮 · 门前坡道": [
+   "寮 · 門前坡道",
+   "寮へ続く坂道",
+   "Dorm · Approach Road"
+  ],
+  "寮 · 正门前": [
+   "寮 · 正門前",
+   "寮・正門前",
+   "Dorm · Front Gate"
+  ],
+  "寮前庭 · 喷泉": [
+   "寮前庭 · 噴泉",
+   "寮前庭・噴水",
+   "Dorm Courtyard · Fountain"
+  ],
+  "舞台后台": [
+   "舞台後台",
+   "メインステージ裏",
+   "Main Stage Backstage"
+  ],
+  "音乐堂 · 大厅": [
+   "音樂堂 · 大廳",
+   "音楽堂・客席ホール",
+   "Music Hall · Auditorium"
+  ],
+  "音乐堂 · 舞台": [
+   "音樂堂 · 舞台",
+   "音楽堂・ステージ",
+   "Music Hall · Stage"
+  ],
+  "第二音乐堂 · 八重咲观众席": [
+   "第二音樂堂 · 八重咲觀眾席",
+   "第二音楽堂・八重咲客席",
+   "2nd Music Hall · Yaesaki Seating"
+  ],
+  "第二音乐堂 · 八重咲舞台": [
+   "第二音樂堂 · 八重咲舞台",
+   "第二音楽堂・八重咲ステージ",
+   "2nd Music Hall · Yaesaki Stage"
+  ],
+  "食堂 · 用餐区与露台": [
+   "食堂 · 用餐區與露台",
+   "食堂・客席とテラス",
+   "Cafeteria · Dining & Terrace"
+  ],
+  "体育馆 · 篮球场": [
+   "體育館 · 籃球場",
+   "体育館・バスケットコート",
+   "Gymnasium · Basketball Court"
+  ],
+  "校舍 · 鞋柜门厅": [
+   "校舍 · 鞋櫃門廳",
+   "校舎・昇降口",
+   "School · Shoe Locker Foyer"
+  ],
+  "校舍 · 一楼走廊": [
+   "校舍 · 一樓走廊",
+   "校舎・1階廊下",
+   "School · 1F Corridor"
+  ],
+  "校舍 · 二年级教室": [
+   "校舍 · 二年級教室",
+   "校舎・2年生教室",
+   "School · Year 2 Classroom"
+  ],
+  "校舍 · 学生会室门前": [
+   "校舍 · 學生會室門前",
+   "校舎・生徒会室前廊下",
+   "School · Outside Student Council"
+  ],
+  "学生会室": [
+   "學生會室",
+   "生徒会室",
+   "Student Council Room"
+  ],
+  "校舍 · 图书馆": [
+   "校舍 · 圖書館",
+   "校舎・図書室",
+   "School · Library"
+  ],
+  "放送室 · 主控间": [
+   "放送室 · 主控室",
+   "放送室・調整室",
+   "Broadcast · Control Room"
+  ],
+  "放送室 · 配信录音间": [
+   "放送室 · 直播錄音間",
+   "放送室・配信スタジオ",
+   "Broadcast · Livestream Booth"
+  ],
+  "音乐堂 · 舞台侧台": [
+   "音樂堂 · 舞台側台",
+   "音楽堂・ステージ袖",
+   "Music Hall · Stage Wing"
+  ],
+  "部室棟 · 楼门": [
+   "部室棟 · 大門",
+   "部室棟・1階ホール",
+   "Club Building · Entrance"
+  ],
+  "二楼走廊": [
+   "二樓走廊",
+   "2階廊下",
+   "2F Hallway"
+  ],
+  "部室棟 · 大仓库与圣堂区": [
+   "部室棟 · 大倉庫與聖堂區",
+   "部室棟・大倉庫と聖堂エリア",
+   "Club Building · Storehouse & Sanctuary"
+  ],
+  "部室（103、104 期）": [
+   "部室（103、104 期）",
+   "部室（103・104期）",
+   "Clubroom (Terms 103–104)"
+  ],
+  "部室（105 期）": [
+   "部室（105 期）",
+   "部室（105期）",
+   "Clubroom (Term 105)"
+  ],
+  "练习室": [
+   "練習室",
+   "レッスン室",
+   "Practice Room"
+  ],
+  "正入口": [
+   "正門口",
+   "正面玄関",
+   "Main Entrance"
+  ],
+  "一楼 · 玄关": [
+   "一樓 · 玄關",
+   "1階・玄関",
+   "1F · Entrance Hall"
+  ],
+  "一楼 · 谈话室": [
+   "一樓 · 談話室",
+   "1階・談話室",
+   "1F · Lounge"
+  ],
+  "一楼 · 调理室": [
+   "一樓 · 調理室",
+   "1階・調理室",
+   "1F · Cooking Room"
+  ],
+  "一楼 · 大浴场": [
+   "一樓 · 大浴場",
+   "1階・大浴場",
+   "1F · Bathhouse"
+  ],
+  "楼梯与二楼走廊": [
+   "樓梯與二樓走廊",
+   "階段・2階廊下",
+   "Stairs & 2F Corridor"
+  ],
+  "寮与前庭": [
+   "寮與前庭",
+   "寮と前庭",
+   "Dormitory & Courtyard"
+  ],
+  "湖与栈桥": [
+   "湖與棧橋",
+   "蓮ノ湖と桟橋",
+   "Lake Hasu & Pier"
+  ],
+  "日本庭园俯瞰": [
+   "日本庭園俯瞰",
+   "日本庭園・見下ろし",
+   "Japanese Garden View"
+  ],
+  "音乐堂与花市": [
+   "音樂堂與花市",
+   "音楽堂と花飾り・屋台街",
+   "Music Hall & Flower Market"
+  ],
+  "体育馆穹顶": [
+   "體育館穹頂",
+   "体育館ドーム",
+   "Gymnasium Dome"
+  ],
+  "校舍 · 一楼大厅": [
+   "校舍 · 一樓大廳",
+   "校舎・1階ホール",
+   "School · 1F Hall"
+  ],
+  "校舍 · 楼梯": [
+   "校舍 · 樓梯",
+   "校舎・階段",
+   "School · Stairs"
+  ],
+  "校舍 · 二楼走廊": [
+   "校舍 · 二樓走廊",
+   "校舎・2階廊下",
+   "School · 2F Corridor"
+  ],
+  "校舍 · 二楼大厅": [
+   "校舍 · 二樓大廳",
+   "校舎・2階ホール",
+   "School · 2F Hall"
+  ],
+  "校舍 · 三楼走廊": [
+   "校舍 · 三樓走廊",
+   "校舎・3階廊下",
+   "School · 3F Corridor"
+  ],
+  "校舍 · 三楼大厅": [
+   "校舍 · 三樓大廳",
+   "校舎・3階ホール",
+   "School · 3F Hall"
+  ],
+  "校舍 · 四楼走廊": [
+   "校舍 · 四樓走廊",
+   "校舎・4階廊下",
+   "School · 4F Corridor"
+  ],
+  "校舍 · 四楼大厅": [
+   "校舍 · 四樓大廳",
+   "校舎・4階ホール",
+   "School · 4F Hall"
+  ],
+  "校舍 · 天台温室": [
+   "校舍 · 天台溫室",
+   "校舎・屋上温室",
+   "School · Rooftop Greenhouse"
+  ],
+  "校舍 · 图书馆门前": [
+   "校舍 · 圖書館門前",
+   "校舎・図書室前廊下",
+   "School · Outside the Library"
+  ],
+  "寮 · 楼梯": [
+   "寮 · 樓梯",
+   "寮・階段",
+   "Dormitory · Stairs"
+  ],
+  "部室棟 · 一楼门厅": [
+   "部室棟 · 一樓門廳",
+   "部室棟・1階ホール",
+   "Club Building · 1F Lobby"
+  ],
+  "寮 · 一楼": [
+   "寮 · 一樓",
+   "寮・1階",
+   "Dormitory · 1F"
+  ],
+  "校舍": [
+   "校舍",
+   "校舎",
+   "School"
+  ],
+  "寮 · 玄关": [
+   "寮 · 玄關",
+   "寮・玄関",
+   "Dormitory · Entrance"
+  ],
+  "寮 · 一楼谈话室": [
+   "寮 · 一樓談話室",
+   "寮・1階談話室",
+   "Dormitory · 1F Lounge"
+  ],
+  "寮 · 调理室": [
+   "寮 · 調理室",
+   "寮・調理室",
+   "Dormitory · Cooking Room"
+  ],
+  "寮 · 大浴场": [
+   "寮 · 大浴場",
+   "寮・大浴場",
+   "Dormitory · Bathhouse"
+  ],
+  "寮 · 二楼走廊": [
+   "寮 · 二樓走廊",
+   "寮・2階廊下",
+   "Dormitory · 2F Corridor"
+  ],
+  "部室棟 · 二楼走廊": [
+   "部室棟 · 二樓走廊",
+   "部室棟・2階廊下",
+   "Club Building · 2F Hallway"
+  ],
+  "部室棟 · 部室（103、104 期）": [
+   "部室棟 · 部室（103、104 期）",
+   "部室棟・部室（103・104期）",
+   "Club Building · Clubroom (103–104)"
+  ],
+  "部室棟 · 部室（105 期）": [
+   "部室棟 · 部室（105 期）",
+   "部室棟・部室（105期）",
+   "Club Building · Clubroom (105)"
+  ],
+  "第二音乐堂 · 舞台后台": [
+   "第二音樂堂 · 舞台後台",
+   "第二音楽堂・バックステージ",
+   "2nd Music Hall · Backstage"
+  ],
+  "第二音乐堂 · 门厅": [
+   "第二音樂堂 · 門廳",
+   "第二音楽堂・ロビー",
+   "2nd Music Hall · Lobby"
+  ],
+  "蓮ノ湖": [
+   "蓮ノ湖",
+   "蓮ノ湖",
+   "Lake Hasu"
+  ],
+  "寮": [
+   "寮",
+   "寮",
+   "Dormitory"
+  ],
+  "室外": [
+   "室外",
+   "屋外",
+   "Outdoors"
+  ],
+  "室内": [
+   "室內",
+   "屋内",
+   "Indoors"
+  ],
+  "一楼": [
+   "一樓",
+   "1階",
+   "1F"
+  ],
+  "二楼": [
+   "二樓",
+   "二階",
+   "Upper floor"
+  ],
+  "三楼": [
+   "三樓",
+   "3階",
+   "3F"
+  ],
+  "四楼": [
+   "四樓",
+   "4階",
+   "4F"
+  ],
+  "屋顶": [
+   "屋頂",
+   "屋上",
+   "Roof"
+  ],
+  "成员房间": [
+   "成員房間",
+   "メンバーの部屋",
+   "Members' rooms"
+  ],
+  "位置不明": [
+   "位置不明",
+   "場所は不明",
+   "Location unknown"
+  ],
+  "玄关": [
+   "玄關",
+   "玄関",
+   "Entrance Hall"
+  ],
+  "展示室": [
+   "展示室",
+   "展示室",
+   "Exhibit"
+  ],
+  "保健室": [
+   "保健室",
+   "保健室",
+   "Nurse’s Office"
+  ],
+  "谈话室": [
+   "談話室",
+   "談話室",
+   "Lounge"
+  ],
+  "调理室": [
+   "調理室",
+   "調理室",
+   "Cooking Room"
+  ],
+  "大浴场": [
+   "大浴場",
+   "大浴場",
+   "Bathhouse"
+  ],
+  "楼梯": [
+   "樓梯",
+   "階段",
+   "Stairs"
+  ],
+  "一楼门厅": [
+   "一樓門廳",
+   "1階ホール",
+   "1F Lobby"
+  ],
+  "部室": [
+   "部室",
+   "部室",
+   "Clubroom"
+  ],
+  "大仓库": [
+   "大倉庫",
+   "大倉庫",
+   "Storehouse"
+  ],
+  "鞋柜门厅": [
+   "鞋櫃門廳",
+   "昇降口",
+   "Shoe Locker Foyer"
+  ],
+  "走廊": [
+   "走廊",
+   "通路",
+   "Corridor"
+  ],
+  "教室": [
+   "教室",
+   "教室",
+   "Classroom"
+  ],
+  "学生会室门前": [
+   "學生會室門前",
+   "生徒会室前廊下",
+   "Outside Student Council"
+  ],
+  "图书馆": [
+   "圖書館",
+   "図書室",
+   "Library"
+  ],
+  "主控间": [
+   "主控室",
+   "調整室",
+   "Control Room"
+  ],
+  "录音间": [
+   "錄音間",
+   "配信スタジオ",
+   "Studio"
+  ],
+  "大厅": [
+   "大廳",
+   "客席ホール",
+   "Auditorium"
+  ],
+  "舞台": [
+   "舞台",
+   "ステージ",
+   "Stage"
+  ],
+  "侧台": [
+   "側台",
+   "袖",
+   "Wing"
+  ],
+  "观众席": [
+   "觀眾席",
+   "客席",
+   "Seating"
+  ],
+  "球场": [
+   "球場",
+   "コート",
+   "Court"
+  ],
+  "学园偶像部展示室": [
+   "學園偶像部展示室",
+   "スクールアイドル部展示室",
+   "Idol Club Exhibit"
+  ],
+  "一年级教室": [
+   "一年級教室",
+   "1年生教室",
+   "Year 1 Classroom"
+  ],
+  "三年级教室": [
+   "三年級教室",
+   "3年生教室",
+   "Year 3 Classroom"
+  ],
+  "藤架与花坛": [
+   "花棚與花壇",
+   "パーゴラと花壇",
+   "Pergola & Flowerbeds"
+  ],
+  "门前坡道": [
+   "門前坡道",
+   "寮へ続く坂道",
+   "Approach Road"
+  ],
+  "正门前": [
+   "正門前",
+   "正門前",
+   "Front Gate"
+  ],
+  "南岸": [
+   "南岸",
+   "南岸",
+   "South Shore"
+  ],
+  "栈桥": [
+   "棧橋",
+   "桟橋",
+   "Pier"
+  ],
+  "八重咲观众席": [
+   "八重咲觀眾席",
+   "八重咲客席",
+   "Yaesaki Seating"
+  ],
+  "八重咲舞台": [
+   "八重咲舞台",
+   "八重咲ステージ",
+   "Yaesaki Stage"
+  ],
+  "用餐区与露台": [
+   "用餐區與露台",
+   "客席とテラス",
+   "Dining & Terrace"
+  ],
+  "篮球场": [
+   "籃球場",
+   "バスケットコート",
+   "Basketball Court"
+  ],
+  "一楼走廊": [
+   "一樓走廊",
+   "1階廊下",
+   "1F Corridor"
+  ],
+  "二年级教室": [
+   "二年級教室",
+   "2年生教室",
+   "Year 2 Classroom"
+  ],
+  "配信录音间": [
+   "直播錄音間",
+   "配信スタジオ",
+   "Livestream Booth"
+  ],
+  "舞台侧台": [
+   "舞台側台",
+   "ステージ袖",
+   "Stage Wing"
+  ],
+  "楼门": [
+   "大門",
+   "1階ホール",
+   "Entrance"
+  ],
+  "大仓库与圣堂区": [
+   "大倉庫與聖堂區",
+   "大倉庫と聖堂エリア",
+   "Storehouse & Sanctuary"
+  ],
+  "金泽站": [
+   "金澤站",
+   "金沢駅",
+   "Kanazawa Station"
+  ],
+  "鼓门与迎宾穹顶": [
+   "鼓門與迎賓穹頂",
+   "鼓門ともてなしドーム",
+   "Tsuzumi Gate"
+  ],
+  "鼓门": [
+   "鼓門",
+   "鼓門",
+   "Gate"
+  ],
+  "穹顶": [
+   "穹頂",
+   "ドーム",
+   "Dome"
+  ],
+  "夜间站前": [
+   "夜間站前",
+   "駅前広場",
+   "Station plaza"
+  ],
+  "兼六园": [
+   "兼六園",
+   "兼六園",
+   "Kenrokuen"
+  ],
+  "霞之池与徽轸灯笼": [
+   "霞之池與徽軫燈籠",
+   "霞ヶ池と徽軫灯籠",
+   "Kasumigaike Pond"
+  ],
+  "徽轸灯笼": [
+   "徽軫燈籠",
+   "徽軫灯籠",
+   "Kotoji lantern"
+  ],
+  "石桥": [
+   "石橋",
+   "石橋",
+   "Stone bridge"
+  ],
+  "唐崎松": [
+   "唐崎松",
+   "唐崎松",
+   "Karasaki pine"
+  ],
+  "曲水": [
+   "曲水",
+   "曲水",
+   "Stream"
+  ],
+  "近江町市场": [
+   "近江町市場",
+   "近江町市場",
+   "Omicho Market"
+  ],
+  "一服横丁与鲜鱼摊": [
+   "一服橫丁與鮮魚攤",
+   "いっぷく横丁と鮮魚店",
+   "Oden and seafood"
+  ],
+  "市场拱廊": [
+   "市場拱廊",
+   "市場通り",
+   "Arcade"
+  ],
+  "关东煮 一福屋": [
+   "關東煮 一福屋",
+   "おでん いっぷくや",
+   "Ippukuya"
+  ],
+  "热锅": [
+   "熱鍋",
+   "おでん鍋",
+   "Oden pot"
+  ],
+  "鲜鱼摊": [
+   "鮮魚攤",
+   "鮮魚店",
+   "Fish counter"
+  ],
+  "招财猫": [
+   "招財貓",
+   "招き猫",
+   "Lucky cat"
+  ],
+  "市场入口": [
+   "市場入口",
+   "エムザ口",
+   "M'za entrance"
+  ],
+  "中通街": [
+   "中通街",
+   "中通り",
+   "Naka-dori"
+  ],
+  "Yamaka 水产": [
+   "Yamaka 水產",
+   "ヤマカ水産",
+   "Yamaka seafood"
+  ],
+  "通往二楼": [
+   "通往二樓",
+   "二階への階段",
+   "Stairs to the second floor"
+  ],
+  "二楼食街": [
+   "二樓食街",
+   "二階の飲食店街",
+   "Restaurant floor"
+  ],
+  "近江屋传兵卫": [
+   "近江屋傳兵衛",
+   "近江屋伝兵衛",
+   "Omiya Denbei"
+  ],
+  "主计町茶屋街": [
+   "主計町茶屋街",
+   "主計町茶屋街",
+   "Kazuemachi"
+  ],
+  "浅野川与暗坂": [
+   "淺野川與暗坂",
+   "浅野川と暗がり坂",
+   "Asano River and old lanes"
+  ],
+  "浅野川畔": [
+   "淺野川畔",
+   "浅野川沿い",
+   "Riverside"
+  ],
+  "暗坂": [
+   "暗坂",
+   "暗がり坂",
+   "Kuragari-zaka"
+  ],
+  "桥上": [
+   "橋上",
+   "橋の上",
+   "Bridge"
+  ],
+  "屋檐下": [
+   "屋簷下",
+   "軒下",
+   "Under the eaves"
+  ],
+  "东茶屋街": [
+   "東茶屋街",
+   "ひがし茶屋街",
+   "Higashi Chaya"
+  ],
+  "二番丁与宗友茶室": [
+   "二番丁與宗友茶室",
+   "二番丁と宗友",
+   "Soyu tea room"
+  ],
+  "二番丁": [
+   "二番丁",
+   "二番丁",
+   "Nibancho"
+  ],
+  "菓铺 Kazu": [
+   "菓舖 Kazu",
+   "菓舗 Kazu",
+   "Kazu Nakashima"
+  ],
+  "水果大福": [
+   "水果大福",
+   "フルーツ大福",
+   "Fruit daifuku"
+  ],
+  "宗友": [
+   "宗友",
+   "宗友",
+   "Soyu"
+  ],
+  "茶具": [
+   "茶具",
+   "お茶道具",
+   "Tea utensils"
+  ],
+  "茶室": [
+   "茶室",
+   "茶室",
+   "Tea room"
+  ],
+  "卯辰山": [
+   "卯辰山",
+   "卯辰山",
+   "Mt. Utatsu"
+  ],
+  "见晴台俯瞰金泽": [
+   "見晴臺俯瞰金澤",
+   "見晴らし台からの眺め",
+   "Kanazawa lookout"
+  ],
+  "市区远景": [
+   "市區遠景",
+   "街並み",
+   "City panorama"
+  ],
+  "长椅": [
+   "長椅",
+   "ベンチ",
+   "Benches"
+  ],
+  "林间小径": [
+   "林間小徑",
+   "木立の小径",
+   "Woodland path"
+  ],
+  "栏杆边": [
+   "欄杆邊",
+   "柵のそば",
+   "At the rail"
+  ],
+  "石川县立图书馆": [
+   "石川縣立圖書館",
+   "石川県立図書館",
+   "Ishikawa Library"
+  ],
+  "圆形书架与空中回廊": [
+   "圓形書架與空中迴廊",
+   "ブックコロシアム",
+   "Book Coliseum"
+  ],
+  "圆形大厅": [
+   "圓形大廳",
+   "円形の広場",
+   "Central hall"
+  ],
+  "书架间": [
+   "書架間",
+   "書架",
+   "Stacks"
+  ],
+  "空中连桥": [
+   "空中連橋",
+   "空中ブリッジ",
+   "Footbridge"
+  ],
+  "四楼回廊": [
+   "四樓迴廊",
+   "4階回廊",
+   "Level four"
+  ],
+  "能登岛水族馆": [
+   "能登島水族館",
+   "のとじま水族館",
+   "Notojima Aquarium"
+  ],
+  "蓝色世界与水下隧道": [
+   "藍色世界與水下隧道",
+   "青の世界と海底トンネル",
+   "Blue World and tunnel"
+  ],
+  "鲸鲨水槽": [
+   "鯨鯊水槽",
+   "ジンベエザメ",
+   "Whale shark"
+  ],
+  "圆形观察窗": [
+   "圓形觀察窗",
+   "丸窓",
+   "Porthole"
+  ],
+  "回廊": [
+   "迴廊",
+   "回廊",
+   "Gallery"
+  ],
+  "水母馆": [
+   "水母館",
+   "クラゲ",
+   "Jellyfish"
+  ],
+  "触摸池": [
+   "觸摸池",
+   "ふれあい水槽",
+   "Touch tank"
+  ],
+  "潮池": [
+   "潮池",
+   "磯の生き物",
+   "Tide pool"
+  ],
+  "海底隧道": [
+   "海底隧道",
+   "海底トンネル",
+   "Tunnel"
+  ],
+  "望远镜": [
+   "望遠鏡",
+   "望遠鏡",
+   "Binoculars"
+  ],
+  "海豚池": [
+   "海豚池",
+   "イルカプール",
+   "Dolphin pool"
+  ],
+  "海豹池": [
+   "海豹池",
+   "アザラシ",
+   "Seals"
+  ],
+  "健民运动广场": [
+   "健民運動廣場",
+   "健民スポレクプラザ",
+   "Kenmin Sports Plaza"
+  ],
+  "室内滑冰场": [
+   "室內滑冰場",
+   "アイスリンク",
+   "Indoor ice rink"
+  ],
+  "冰面中央": [
+   "冰面中央",
+   "リンク中央",
+   "Centre ice"
+  ],
+  "租鞋处": [
+   "租鞋處",
+   "貸靴",
+   "Skate hire"
+  ],
+  "场边长椅": [
+   "場邊長椅",
+   "リンクサイド",
+   "Rinkside"
+  ],
+  "加贺友禅会馆": [
+   "加賀友禪會館",
+   "加賀友禅会館",
+   "Kaga Yuzen Hall"
+  ],
+  "和服与手绘染色": [
+   "和服與手繪染色",
+   "着物と手描き友禅",
+   "Kimono painting"
+  ],
+  "和服展廊": [
+   "和服展廊",
+   "着物の展示",
+   "Kimono"
+  ],
+  "手绘花样": [
+   "手繪花樣",
+   "手描きの花",
+   "Flower motif"
+  ],
+  "染色体验": [
+   "染色體驗",
+   "染め体験",
+   "Dyeing tables"
+  ],
+  "工艺展厅": [
+   "工藝展廳",
+   "展示室",
+   "Gallery"
+  ],
+  "金泽 GAMERS": [
+   "金澤 GAMERS",
+   "金沢ゲーマーズ",
+   "Gamers Kanazawa"
+  ],
+  "徽章与扭蛋": [
+   "徽章與扭蛋",
+   "缶バッジとカプセルトイ",
+   "Badges and capsules"
+  ],
+  "店内": [
+   "店內",
+   "店内",
+   "Store"
+  ],
+  "徽章墙": [
+   "徽章牆",
+   "缶バッジ",
+   "Badge wall"
+  ],
+  "扭蛋机": [
+   "扭蛋機",
+   "カプセルトイ",
+   "Capsule machines"
+  ],
+  "西餐厅 Otsuka": [
+   "西餐廳 Otsuka",
+   "グリルオーツカ",
+   "Grill Otsuka"
+  ],
+  "金泽蛋包饭": [
+   "金澤蛋包飯",
+   "ハントンライス",
+   "Hanton rice"
+  ],
+  "蛋包饭": [
+   "蛋包飯",
+   "ハントンライス",
+   "Hanton rice"
+  ],
+  "门口": [
+   "門口",
+   "入口",
+   "Doorway"
+  ],
+  "海鲜丼家 平井": [
+   "海鮮丼家 平井",
+   "海鮮丼家ひら井",
+   "Kaisendon Hirai"
+  ],
+  "近江町市场馆店": [
+   "近江町市場館店",
+   "近江町いちば館店",
+   "Omicho Ichibakan"
+  ],
+  "店门": [
+   "店門",
+   "店先",
+   "Entrance"
+  ],
+  "金枪鱼丼": [
+   "鮪魚丼",
+   "まぐろ丼",
+   "Tuna bowl"
+  ],
+  "样品柜": [
+   "樣品櫃",
+   "見本",
+   "Display"
+  ],
+  "从店里看出去": [
+   "從店裡看出去",
+   "店内から入口へ",
+   "Inside the restaurant"
+  ],
+  "牧果实店": [
+   "牧果實店",
+   "牧果実店",
+   "Maki Fruit Shop"
+  ],
+  "近江町的时令水果": [
+   "近江町的時令水果",
+   "近江町の旬の果物",
+   "Seasonal fruit"
+  ],
+  "水果杯": [
+   "水果杯",
+   "カットフルーツ",
+   "Fruit cups"
+  ],
+  "水果柜台": [
+   "水果櫃檯",
+   "果実の売り場",
+   "Fruit counter"
+  ],
+  "时令果篮": [
+   "時令果籃",
+   "季節の果物",
+   "Seasonal fruit"
+  ],
+  "市场走廊": [
+   "市場走廊",
+   "市場の通路",
+   "Market lane"
+  ],
+  "西茶屋街": [
+   "西茶屋街",
+   "にし茶屋街",
+   "Nishi Chaya"
+  ],
+  "忍者武器馆与甘纳豆": [
+   "忍者武器館與甘納豆",
+   "忍者武器と甘納豆",
+   "Ninja museum and sweets"
+  ],
+  "忍者武器博物馆": [
+   "忍者武器博物館",
+   "忍者武器ミュージアム",
+   "Ninja museum"
+  ],
+  "展示厅": [
+   "展示廳",
+   "展示室",
+   "Exhibits"
+  ],
+  "手里剑靶场": [
+   "手裏劍靶場",
+   "手裏剣体験",
+   "Throwing range"
+  ],
+  "甘纳豆川村": [
+   "甘納豆川村",
+   "甘納豆かわむら",
+   "Kawamura"
+  ],
+  "抹茶冰淇淋": [
+   "抹茶冰淇淋",
+   "抹茶アイス",
+   "Matcha ice cream"
+  ],
+  "茶屋街": [
+   "茶屋街",
+   "茶屋街",
+   "Street"
+  ],
+  "冰菓子 Ritsuka": [
+   "冰菓子 Ritsuka",
+   "氷菓子りつか",
+   "Ritsuka"
+  ],
+  "茶屋里的刨冰": [
+   "茶屋裡的刨冰",
+   "茶屋でかき氷",
+   "Shaved ice"
+  ],
+  "门帘": [
+   "門簾",
+   "のれん",
+   "Entrance"
+  ],
+  "刨冰": [
+   "刨冰",
+   "かき氷",
+   "Shaved ice"
+  ],
+  "茶座": [
+   "茶座",
+   "テーブル席",
+   "Table"
+  ],
+  "金泽茶屋": [
+   "金澤茶屋",
+   "金沢茶屋",
+   "Kanazawa Chaya"
+  ],
+  "料理旅馆的宴席": [
+   "料理旅館的宴席",
+   "料理旅館の宴席",
+   "Ryokan banquet"
+  ],
+  "会席料理": [
+   "會席料理",
+   "会席料理",
+   "Kaiseki"
+  ],
+  "花鸟屏风": [
+   "花鳥屏風",
+   "花の絵",
+   "Flower panel"
+  ],
+  "大宴会厅": [
+   "大宴會廳",
+   "大広間",
+   "Banquet"
+  ],
+  "香屋": [
+   "香屋",
+   "香屋",
+   "Koya"
+  ],
+  "香道与香袋": [
+   "香道與香袋",
+   "香道と匂い袋",
+   "Incense sachets"
+  ],
+  "町屋入口": [
+   "町屋入口",
+   "町家の入口",
+   "Entrance"
+  ],
+  "香袋": [
+   "香袋",
+   "匂い袋",
+   "Sachets"
+  ],
+  "闻香席": [
+   "聞香席",
+   "聞香",
+   "Incense"
+  ],
+  "金箔工房 Katani": [
+   "金箔工房 Katani",
+   "かなざわカタニ",
+   "Katani"
+  ],
+  "贴箔与手镜": [
+   "貼箔與手鏡",
+   "金箔貼りと手鏡",
+   "Gold leaf"
+  ],
+  "工房入口": [
+   "工房入口",
+   "入口",
+   "Entrance"
+  ],
+  "手镜": [
+   "手鏡",
+   "手鏡",
+   "Hand mirror"
+  ],
+  "金箔工台": [
+   "金箔工檯",
+   "箔貼りの机",
+   "Gilding table"
+  ],
+  "玉泉院丸庭园": [
+   "玉泉院丸庭園",
+   "玉泉院丸庭園",
+   "Gyokusen-inmaru"
+  ],
+  "金泽城的池泉与石垣": [
+   "金澤城的池泉與石垣",
+   "金沢城の池と石垣",
+   "Castle garden"
+  ],
+  "池畔": [
+   "池畔",
+   "池のほとり",
+   "Pond"
+  ],
+  "瀑布": [
+   "瀑布",
+   "滝",
+   "Waterfall"
+  ],
+  "玉泉庵": [
+   "玉泉庵",
+   "玉泉庵",
+   "Tea house"
+  ],
+  "眺望台": [
+   "眺望臺",
+   "眺望台",
+   "Overlook"
+  ],
+  "金泽城 石川门": [
+   "金澤城 石川門",
+   "金沢城 石川門",
+   "Ishikawa Gate"
+  ],
+  "石川桥与白壁橹": [
+   "石川橋與白壁櫓",
+   "石川橋と白壁の櫓",
+   "Castle bridge and towers"
+  ],
+  "隅橹": [
+   "隅櫓",
+   "隅櫓",
+   "Tower"
+  ],
+  "枡形": [
+   "枡形",
+   "枡形",
+   "Gate court"
+  ],
+  "石川桥": [
+   "石川橋",
+   "石川橋",
+   "Bridge"
+  ],
+  "二之门": [
+   "二之門",
+   "二の門",
+   "Inner gate"
+  ],
+  "尾山神社": [
+   "尾山神社",
+   "尾山神社",
+   "Oyama Shrine"
+  ],
+  "神门的彩色玻璃": [
+   "神門的彩色玻璃",
+   "神門のギヤマン",
+   "Stained glass gate"
+  ],
+  "鸟居": [
+   "鳥居",
+   "鳥居",
+   "Torii"
+  ],
+  "彩色玻璃": [
+   "彩色玻璃",
+   "ギヤマン",
+   "Stained glass"
+  ],
+  "拜殿": [
+   "拜殿",
+   "拝殿",
+   "Main hall"
+  ],
+  "签柜": [
+   "籤櫃",
+   "おみくじ",
+   "Fortunes"
+  ],
+  "神苑": [
+   "神苑",
+   "神苑",
+   "Garden"
+  ],
+  "明治纪念之标": [
+   "明治紀念之標",
+   "明治紀念之標",
+   "Meiji Monument"
+  ],
+  "兼六园的铜像与草坪": [
+   "兼六園的銅像與草坪",
+   "兼六園の銅像と芝生",
+   "Kenrokuen lawn"
+  ],
+  "纪念碑": [
+   "紀念碑",
+   "記念碑",
+   "Monument"
+  ],
+  "草坪": [
+   "草坪",
+   "芝生",
+   "Lawn"
+  ],
+  "石阶侧面": [
+   "石階側面",
+   "石段脇",
+   "Stone steps"
+  ],
+  "八百萬本铺": [
+   "八百萬本舖",
+   "八百萬本舗",
+   "Yaoyorozu Honpo"
+  ],
+  "金扇屏风与九谷烧": [
+   "金扇屏風與九谷燒",
+   "金の屏風と九谷焼",
+   "Local crafts"
+  ],
+  "九谷烧": [
+   "九谷燒",
+   "九谷焼",
+   "Kutani ware"
+  ],
+  "金扇屏风": [
+   "金扇屏風",
+   "金の屏風",
+   "Gold screen"
+  ],
+  "达摩": [
+   "達摩",
+   "だるま",
+   "Daruma"
+  ],
+  "寺町屋 风心庵": [
+   "寺町屋 風心庵",
+   "てらまちや 風心庵",
+   "Fushin-an"
+  ],
+  "风铃堂": [
+   "風鈴堂",
+   "風鈴堂",
+   "Wind chimes"
+  ],
+  "梁下风铃": [
+   "樑下風鈴",
+   "梁の風鈴",
+   "Chimes"
+  ],
+  "风铃墙": [
+   "風鈴牆",
+   "風鈴の壁",
+   "Chime wall"
+  ],
+  "长町武家屋敷迹": [
+   "長町武家屋敷跡",
+   "長町武家屋敷跡",
+   "Nagamachi"
+  ],
+  "土墙与大野庄用水": [
+   "土牆與大野庄用水",
+   "土塀と大野庄用水",
+   "Samurai district"
+  ],
+  "水渠边": [
+   "水渠邊",
+   "用水沿い",
+   "Canal"
+  ],
+  "土墙小路": [
+   "土牆小路",
+   "土塀の道",
+   "Clay walls"
+  ],
+  "屋敷门": [
+   "屋敷門",
+   "屋敷門",
+   "Gate"
+  ],
+  "竪町商店街": [
+   "豎町商店街",
+   "竪町ストリート",
+   "Tatemachi"
+  ],
+  "钟表店与步行街": [
+   "鐘錶店與步行街",
+   "時計店と商店街",
+   "Clock shop and avenue"
+  ],
+  "WING 表店": [
+   "WING 錶店",
+   "WING",
+   "WING"
+  ],
+  "大钟": [
+   "大鐘",
+   "大時計",
+   "Clock"
+  ],
+  "贝尔塞尔": [
+   "貝爾塞爾",
+   "ベルセル",
+   "Belsel"
+  ],
+  "商店街": [
+   "商店街",
+   "商店街",
+   "Shopping street"
+  ],
+  "APINA 野野市": [
+   "APINA 野野市",
+   "アピナ野々市",
+   "Apina Nonoichi"
+  ],
+  "棒球练习场 四号打席": [
+   "棒球練習場 四號打席",
+   "バッティングスタジアム",
+   "Batting cage 4"
+  ],
+  "打席入口": [
+   "打席入口",
+   "打席の入口",
+   "Cage entrance"
+  ],
+  "柜台": [
+   "櫃檯",
+   "カウンター",
+   "Counter"
+  ],
+  "山代温泉 天祥": [
+   "山代溫泉 天祥",
+   "ゆのくに天祥",
+   "Yunokuni Tensyo"
+  ],
+  "日式套房与露天浴池": [
+   "日式套房與露天浴池",
+   "山代温泉の露天風呂",
+   "Yamashiro Onsen"
+  ],
+  "大堂": [
+   "大堂",
+   "ロビー",
+   "Lobby"
+  ],
+  "和室": [
+   "和室",
+   "和室",
+   "Tea room"
+  ],
+  "露天浴池": [
+   "露天浴池",
+   "露天風呂",
+   "Open-air bath"
+  ],
+  "牛重 寺冈": [
+   "牛重 寺岡",
+   "うし重てらおか",
+   "Teraoka"
+  ],
+  "能登牛排饭": [
+   "能登牛排飯",
+   "能登牛のステーキ重",
+   "Noto beef steak"
+  ],
+  "能登牛排": [
+   "能登牛排",
+   "能登牛",
+   "Steak"
+  ],
+  "和栗白露": [
+   "和栗白露",
+   "和栗白露",
+   "Waguri Hakuro"
+  ],
+  "栗丝甜点与障子窗": [
+   "栗絲甜點與障子窗",
+   "和栗のモンブラン",
+   "Chestnut Mont Blanc"
+  ],
+  "栗丝甜点": [
+   "栗絲甜點",
+   "モンブラン",
+   "Mont Blanc"
+  ],
+  "金泽 Kurumi": [
+   "金澤 Kurumi",
+   "金澤くるみ",
+   "Kanazawa Kurumi"
+  ],
+  "水引饰品工房": [
+   "水引飾品工房",
+   "水引アクセサリー工房",
+   "Mizuhiki knots"
+  ],
+  "梅结": [
+   "梅結",
+   "梅結び",
+   "Plum knots"
+  ],
+  "成品架": [
+   "成品架",
+   "飾り棚",
+   "Ornaments"
+  ],
+  "九谷烧陶艺体验": [
+   "九谷燒陶藝體驗",
+   "九谷焼ろくろ体験",
+   "Kutani pottery"
+  ],
+  "九谷烧展柜": [
+   "九谷燒展櫃",
+   "九谷焼の棚",
+   "Pottery shelf"
+  ],
+  "拉坯机": [
+   "拉坯機",
+   "ろくろ",
+   "Potter's wheel"
+  ],
+  "花顶": [
+   "花頂",
+   "花の天井",
+   "Flowers"
+  ],
+  "大野港": [
+   "大野港",
+   "大野港",
+   "Ono Port"
+  ],
+  "酱油街与大野大桥": [
+   "醬油街與大野大橋",
+   "醤油の町と大野大橋",
+   "Bridge and soy sauce town"
+  ],
+  "酱油街": [
+   "醬油街",
+   "醤油の町",
+   "Old town"
+  ],
+  "系泊渔船": [
+   "繫泊漁船",
+   "漁船",
+   "Fishing boats"
+  ],
+  "灯塔": [
+   "燈塔",
+   "灯台",
+   "Lighthouse"
+  ],
+  "大野机关纪念馆": [
+   "大野機關紀念館",
+   "大野からくり記念館",
+   "Karakuri Museum"
+  ],
+  "齿轮与木构回廊": [
+   "齒輪與木構迴廊",
+   "歯車と木の回廊",
+   "Mechanical wonders"
+  ],
+  "入口": [
+   "入口",
+   "入口",
+   "Entrance"
+  ],
+  "木构外墙": [
+   "木構外牆",
+   "木の外壁",
+   "Timber facade"
+  ],
+  "齿轮与钟摆": [
+   "齒輪與鐘擺",
+   "歯車と振り子",
+   "Gears and pendulum"
+  ],
+  "发明展台": [
+   "發明展臺",
+   "発明品",
+   "Inventions"
+  ],
+  "酱油之乡 醪藏": [
+   "醬油之鄉 醪藏",
+   "もろみ蔵",
+   "Moromigura"
+  ],
+  "乌冬与奶油红豆汤": [
+   "烏龍麵與奶油紅豆湯",
+   "うどんとクリームぜんざい",
+   "Udon and zenzai"
+  ],
+  "酱油仓": [
+   "醬油倉",
+   "醤油蔵",
+   "Storehouse"
+  ],
+  "乌冬与红豆汤": [
+   "烏龍麵與紅豆湯",
+   "うどんとぜんざい",
+   "Udon and zenzai"
+  ],
+  "酱油柜": [
+   "醬油櫃",
+   "醤油の棚",
+   "Soy sauce shelf"
+  ],
+  "金泽寿司": [
+   "金澤壽司",
+   "金澤寿し",
+   "Kanazawa Sushi"
+  ],
+  "押寿司体验厨房": [
+   "押壽司體驗廚房",
+   "押寿し体験厨房",
+   "Pressed sushi kitchen"
+  ],
+  "体验教室": [
+   "體驗教室",
+   "体験教室",
+   "Kitchen"
+  ],
+  "木制寿司模": [
+   "木製壽司模",
+   "木の押し型",
+   "Sushi mould"
+  ],
+  "茶房 柳庵": [
+   "茶房 柳庵",
+   "茶房やなぎ庵",
+   "Yanagi-an"
+  ],
+  "窗边的金箔蜜豆": [
+   "窗邊的金箔蜜豆",
+   "金箔あんみつ",
+   "Gold leaf anmitsu"
+  ],
+  "金箔蜜豆": [
+   "金箔蜜豆",
+   "金箔あんみつ",
+   "Anmitsu"
+  ],
+  "窗边座": [
+   "窗邊座",
+   "窓際の席",
+   "By the window"
+  ],
+  "茜屋": [
+   "茜屋",
+   "茜や",
+   "Akaneya"
+  ],
+  "加贺友禅工房": [
+   "加賀友禪工房",
+   "加賀友禅工房",
+   "Yuzen dyeing studio"
+  ],
+  "茜色门帘": [
+   "茜色門簾",
+   "茜色ののれん",
+   "Curtain"
+  ],
+  "染样": [
+   "染樣",
+   "染め見本",
+   "Dye samples"
+  ],
+  "手提袋": [
+   "手提袋",
+   "トートバッグ",
+   "Totes"
+  ],
+  "和菓子村上": [
+   "和菓子村上",
+   "和菓子村上",
+   "Murakami"
+  ],
+  "长町店的团子与茶": [
+   "長町店的糰子與茶",
+   "長町店の団子とお茶",
+   "Dango in Nagamachi"
+  ],
+  "和菓子柜台": [
+   "和菓子櫃檯",
+   "和菓子の棚",
+   "Sweets case"
+  ],
+  "抹茶与团子": [
+   "抹茶與糰子",
+   "抹茶と団子",
+   "Tea and dango"
+  ],
+  "和仓温泉 滨鹤": [
+   "和倉溫泉 濱鶴",
+   "和倉温泉 はまづる",
+   "Hamazuru"
+  ],
+  "宴会厅与海鲜船盛": [
+   "宴會廳與海鮮船盛",
+   "宴会場と舟盛り",
+   "Wakura Onsen"
+  ],
+  "海鲜船盛": [
+   "海鮮船盛",
+   "舟盛り",
+   "Boat platter"
+  ],
+  "刺身": [
+   "刺身",
+   "お刺身",
+   "Sashimi"
+  ],
+  "和室宴席": [
+   "和室宴席",
+   "宴席",
+   "Banquet"
+  ],
+  "增穗浦海岸": [
+   "增穗浦海岸",
+   "増穂浦海岸",
+   "Masuhogaura"
+  ],
+  "长椅与富来海街道": [
+   "長椅與富來海街道",
+   "長いベンチととぎ海街道",
+   "Long bench and Togi"
+  ],
+  "眺望长椅": [
+   "眺望長椅",
+   "ベンチ全景",
+   "Long bench"
+  ],
+  "纪念石碑": [
+   "紀念石碑",
+   "記念の石碑",
+   "Stone marker"
+  ],
+  "手印砖": [
+   "手印磚",
+   "手形プレート",
+   "Handprint tiles"
+  ],
+  "海上落日": [
+   "海上落日",
+   "日本海の夕日",
+   "Sunset view"
+  ],
+  "浪花": [
+   "浪花",
+   "波打ち際",
+   "Breaking waves"
+  ],
+  "樱贝": [
+   "櫻貝",
+   "さくら貝",
+   "Pink shells"
+  ],
+  "道之驿": [
+   "道之驛",
+   "道の駅",
+   "Roadside station"
+  ],
+  "特产卖场": [
+   "特產賣場",
+   "特産品売場",
+   "Local produce"
+  ],
+  "炸虾堡与冰淇淋": [
+   "炸蝦堡與冰淇淋",
+   "えびバーガーとソフト",
+   "Shrimp burger and soft serve"
+  ],
+  "樱贝瓶": [
+   "櫻貝瓶",
+   "さくら貝の小瓶",
+   "Shell bottles"
+  ],
+  "贝壳资料馆": [
+   "貝殼資料館",
+   "貝の展示室",
+   "Shell collection"
+  ],
+  "谜屋咖啡店": [
+   "謎屋咖啡店",
+   "謎屋珈琲店",
+   "Nazoya Coffee"
+  ],
+  "金泽杜之里店": [
+   "金澤杜之里店",
+   "金沢杜の里店",
+   "Morinosato puzzle café"
+  ],
+  "咖啡豆柜": [
+   "咖啡豆櫃",
+   "コーヒー豆",
+   "Coffee jars"
+  ],
+  "推理小说架": [
+   "推理小說架",
+   "ミステリー文庫",
+   "Mystery books"
+  ],
+  "八番拉面": [
+   "八番拉麵",
+   "８番らーめん",
+   "Hachiban Ramen"
+  ],
+  "站西本町店": [
+   "站西本町店",
+   "駅西本町店",
+   "Ekinishihonmachi"
+  ],
+  "拉面和煎饺": [
+   "拉麵和煎餃",
+   "らーめんと餃子",
+   "Ramen and gyoza"
+  ],
+  "吧台": [
+   "吧檯",
+   "カウンター",
+   "Counter"
+  ],
+  "临窗座": [
+   "臨窗座",
+   "窓の席",
+   "Window seats"
+  ],
+  "犀川": [
+   "犀川",
+   "犀川",
+   "Sai River"
+  ],
+  "犀川大桥与犀星之路": [
+   "犀川大橋與犀星之路",
+   "犀川大橋と犀星のみち",
+   "Saigawa Bridge"
+  ],
+  "河岸岔路": [
+   "河岸岔路",
+   "河川敷の分かれ道",
+   "Fork by the river"
+  ],
+  "沿河步道": [
+   "沿河步道",
+   "川沿いの道",
+   "Riverside walk"
+  ],
+  "大桥入口": [
+   "大橋入口",
+   "大橋の入口",
+   "Bridge entrance"
+  ],
+  "西岸": [
+   "西岸",
+   "西岸",
+   "West bank"
+  ],
+  "樱花并木": [
+   "櫻花並木",
+   "桜並木",
+   "Cherry walk"
+  ],
+  "犀星之路": [
+   "犀星之路",
+   "犀星のみち",
+   "Saisei path"
+  ],
+  "电话亭": [
+   "電話亭",
+   "電話ボックス",
+   "Phone booth"
+  ],
+  "浅堰": [
+   "淺堰",
+   "堰",
+   "Weir"
+  ],
+  "桥上路灯": [
+   "橋上路燈",
+   "橋の街灯",
+   "Bridge lights"
+  ],
+  "垂柳": [
+   "垂柳",
+   "しだれ柳",
+   "Willow"
+  ],
+  "桥畔黄昏": [
+   "橋畔黃昏",
+   "夕暮れの橋",
+   "Dusk by the bridge"
+  ],
+  "自行车": [
+   "腳踏車",
+   "自転車",
+   "Bicycle"
+  ],
+  "妙立寺": [
+   "妙立寺",
+   "妙立寺",
+   "Myoryuji"
+  ],
+  "暗井与朱红阶梯": [
+   "暗井與朱紅階梯",
+   "忍者寺の井戸と階段",
+   "Ninja temple"
+  ],
+  "山门": [
+   "山門",
+   "山門",
+   "Gate"
+  ],
+  "绘马架": [
+   "繪馬架",
+   "絵馬",
+   "Wish plaques"
+  ],
+  "本堂": [
+   "本堂",
+   "本堂",
+   "Main hall"
+  ],
+  "暗井": [
+   "暗井",
+   "隠し井戸",
+   "Hidden well"
+  ],
+  "朱红阶梯": [
+   "朱紅階梯",
+   "赤い階段",
+   "Red stairs"
+  ],
+  "楼上和室": [
+   "樓上和室",
+   "二階の和室",
+   "Upper room"
+  ],
+  "手取游乐园": [
+   "手取遊樂園",
+   "手取フィッシュランド",
+   "Tedori Fish Land"
+  ],
+  "摩天轮与神秘小屋": [
+   "摩天輪與神祕小屋",
+   "観覧車と不思議な家",
+   "Ferris wheel and Mystery Zone"
+  ],
+  "双龙船": [
+   "雙龍船",
+   "ツインドラゴン",
+   "Twin Dragon"
+  ],
+  "神秘小屋": [
+   "神祕小屋",
+   "不思議な家",
+   "Mystery Zone"
+  ],
+  "倾斜房间": [
+   "傾斜房間",
+   "傾いた部屋",
+   "Tilted room"
+  ],
+  "飞龙过山车": [
+   "飛龍雲霄飛車",
+   "ドラゴンコースター",
+   "Dragon coaster"
+  ],
+  "跳跳蛙": [
+   "跳跳蛙",
+   "フロッグジャンピング",
+   "Frog jump"
+  ],
+  "摩天轮": [
+   "摩天輪",
+   "観覧車",
+   "Ferris wheel"
+  ],
+  "旋转木马": [
+   "旋轉木馬",
+   "メリーゴーランド",
+   "Carousel"
+  ],
+  "气垫球": [
+   "氣墊球",
+   "ホッケー",
+   "Air hockey"
+  ],
+  "金泽屋咖啡店": [
+   "金澤屋咖啡店",
+   "金澤屋珈琲店",
+   "Kanazawaya"
+  ],
+  "本店的手冲咖啡": [
+   "本店的手沖咖啡",
+   "本店のハンドドリップ",
+   "Hand-drip coffee"
+  ],
+  "拿铁与点心": [
+   "拿鐵與點心",
+   "ラテとお菓子",
+   "Latte and cake"
+  ],
+  "手冲台": [
+   "手沖檯",
+   "ドリップ台",
+   "Coffee bar"
+  ],
+  "窗边": [
+   "窗邊",
+   "窓際",
+   "Window"
+  ],
+  "金泽乌鸡庵": [
+   "金澤烏雞庵",
+   "金澤烏鶏庵",
+   "Ukeian"
+  ],
+  "东山店的金箔冰淇淋": [
+   "東山店的金箔冰淇淋",
+   "東山店の金箔ソフト",
+   "Gold leaf soft serve"
+  ],
+  "金箔冰淇淋": [
+   "金箔冰淇淋",
+   "金箔ソフト",
+   "Gold leaf soft serve"
+  ],
+  "蜂蜜蛋糕": [
+   "蜂蜜蛋糕",
+   "かすていら",
+   "Castella"
+  ],
+  "校外": [
+   "校外",
+   "校外",
+   "Off campus"
+  ],
+  "漫步金泽": [
+   "漫步金澤",
+   "金沢さんぽ",
+   "Kanazawa"
+  ],
+  "全部": [
+   "全部",
+   "すべて",
+   "All"
+  ],
+  "103期": [
+   "103期",
+   "103期",
+   "103"
+  ],
+  "104期": [
+   "104期",
+   "104期",
+   "104"
+  ],
+  "105期": [
+   "105期",
+   "105期",
+   "105"
+  ],
+  "活动记录": [
+   "活動記錄",
+   "活動記録",
+   "Story"
+  ],
+  "搜地点或店名": [
+   "搜尋地點或店名",
+   "場所・お店を検索",
+   "Find a place or shop"
+  ],
+  "默认位置": [
+   "預設位置",
+   "スタート地点",
+   "Default spot"
+  ],
+  "返回校园": [
+   "返回校園",
+   "キャンパスに戻る",
+   "Back to campus"
+  ],
+  "没有找到匹配的地点": [
+   "找不到符合的地點",
+   "該当する場所はありません",
+   "No places found"
+  ],
+  "拍照机位": [
+   "拍照機位",
+   "撮影スポット",
+   "Photo spots"
+  ],
+  "个机位": [
+   "個機位",
+   "か所",
+   " views"
+  ],
+  "处": [
+   "處",
+   "か所",
+   " stops"
+  ],
+  "四季与天气": [
+   "四季與天氣",
+   "季節と天気",
+   "Seasons & weather"
+  ],
+  "春": [
+   "春",
+   "春",
+   "Spring"
+  ],
+  "夏": [
+   "夏",
+   "夏",
+   "Summer"
+  ],
+  "秋": [
+   "秋",
+   "秋",
+   "Autumn"
+  ],
+  "冬": [
+   "冬",
+   "冬",
+   "Winter"
+  ],
+  "随季节": [
+   "隨季節",
+   "おまかせ",
+   "Auto"
+  ],
+  "晴天": [
+   "晴天",
+   "晴れ",
+   "Sun"
+  ],
+  "多云": [
+   "多雲",
+   "曇り",
+   "Clouds"
+  ],
+  "薄雾": [
+   "薄霧",
+   "霧",
+   "Mist"
+  ],
+  "下雨": [
+   "下雨",
+   "雨",
+   "Rain"
+  ],
+  "下雪": [
+   "下雪",
+   "雪",
+   "Snow"
+  ],
+  "强度": [
+   "強度",
+   "強さ",
+   "Intensity"
+  ],
+  "落叶": [
+   "落葉",
+   "落葉",
+   "Leaf fall"
+  ],
+  "四季轮换": [
+   "四季輪換",
+   "季節の移ろい",
+   "Cycle seasons"
+  ],
+  "每季 3 分钟": [
+   "每季 3 分鐘",
+   "各季節 3 分",
+   "3 min each"
+  ],
+  "积雪": [
+   "積雪",
+   "積雪",
+   "Snow"
+  ],
+  "跟随": [
+   "跟隨",
+   "自動",
+   "Auto"
+  ],
+  "天气": [
+   "天氣",
+   "天気",
+   "Weather"
+  ],
+  "显示人物": [
+   "顯示人物",
+   "メンバー表示",
+   "Show members"
+  ],
+  "角色": [
+   "角色",
+   "メンバー",
+   "Members"
+  ],
+  "退出游戏": [
+   "退出遊戲",
+   "ゲームを終了",
+   "Quit game"
+  ],
+  "继续漫步": [
+   "繼續漫步",
+   "散歩を続ける",
+   "Keep walking"
+  ],
+  "确认退出": [
+   "確認退出",
+   "終了する",
+   "Quit"
+  ],
+  "画质设置": [
+   "畫質設定",
+   "画質設定",
+   "Graphics"
+  ],
+  "音乐": [
+   "音樂",
+   "音楽",
+   "Music"
+  ],
+  "上一首": [
+   "上一首",
+   "前へ",
+   "Prev"
+  ],
+  "下一首": [
+   "下一首",
+   "次へ",
+   "Next"
+  ],
+  "播放": [
+   "播放",
+   "再生",
+   "Play"
+  ],
+  "暂停": [
+   "暫停",
+   "一時停止",
+   "Pause"
+  ],
+  "随机": [
+   "隨機",
+   "ランダム",
+   "Shuffle"
+  ],
+  "顺序": [
+   "順序",
+   "順番",
+   "In order"
+  ],
+  "单曲": [
+   "單曲",
+   "リピート",
+   "Repeat"
+  ],
+  "环境声": [
+   "環境聲",
+   "環境音",
+   "Ambience"
+  ],
+  "脚步": [
+   "腳步",
+   "足音",
+   "Steps"
+  ],
+  "跑步换气": [
+   "跑步換氣",
+   "走る息",
+   "Breath"
+  ],
+  "音量": [
+   "音量",
+   "音量",
+   "Volume"
+  ],
+  "鼠标": [
+   "滑鼠",
+   "マウス",
+   "Mouse"
+  ],
+  "鼠标指针": [
+   "滑鼠指標",
+   "カーソル",
+   "Cursor"
+  ],
+  "G · 自由相机": [
+   "G · 自由相機",
+   "G · フリーカメラ",
+   "G · Free camera"
+  ],
+  "G · 返回   空格 ↑ Ctrl ↓": [
+   "G · 返回   空格 ↑ Ctrl ↓",
+   "G · 戻る   Space ↑ Ctrl ↓",
+   "G · Return   Space ↑ Ctrl ↓"
+  ],
+  "Alt   继续漫步": [
+   "Alt   繼續漫步",
+   "Alt   散歩に戻る",
+   "Alt   Resume"
+  ],
+  "照片已保存": [
+   "照片已儲存",
+   "写真を保存しました",
+   "Photo saved"
+  ],
+  "莲之空女学院": [
+   "蓮之空女學院",
+   "蓮ノ空女学院",
+   "Hasunosora"
+  ],
+  "隐藏地点": [
+   "隱藏地點",
+   "リストを隠す",
+   "Hide list"
+  ],
+  "显示地点": [
+   "顯示地點",
+   "リストを表示",
+   "Show list"
+  ],
+  "收起": [
+   "收起",
+   "閉じる",
+   "Collapse"
+  ],
+  "展开": [
+   "展開",
+   "展開",
+   "Expand"
+  ],
+  "看向": [
+   "看向",
+   "方向",
+   "Look"
+  ],
+  "收起俯瞰列表": [
+   "收起俯瞰列表",
+   "リストを隠す",
+   "Hide camera list"
+  ],
+  "展开俯瞰列表": [
+   "展開俯瞰列表",
+   "リストを表示",
+   "Show camera list"
+  ],
+  "查看拍照机位": [
+   "查看拍照機位",
+   "撮影スポット",
+   "Photo spots"
+  ],
+  "关闭相册": [
+   "關閉相簿",
+   "アルバムを閉じる",
+   "Close album"
+  ],
+  "返回地点列表": [
+   "返回地點列表",
+   "一覧に戻る",
+   "Back to places"
+  ],
+  "走路": [
+   "走路",
+   "歩く",
+   "Walk"
+  ],
+  "画质预设": [
+   "畫質預設",
+   "画質プリセット",
+   "Preset"
+  ],
+  "流畅": [
+   "流暢",
+   "軽量",
+   "Smooth"
+  ],
+  "均衡": [
+   "均衡",
+   "バランス",
+   "Balanced"
+  ],
+  "高画质": [
+   "高畫質",
+   "高画質",
+   "Quality"
+  ],
+  "显示": [
+   "顯示",
+   "ディスプレイ",
+   "Display"
+  ],
+  "超分辨率": [
+   "超解析度",
+   "超解像",
+   "Upscaling"
+  ],
+  "虚幻 TSR": [
+   "Unreal TSR",
+   "Unreal TSR",
+   "Unreal TSR"
+  ],
+  "DLSS 模式": [
+   "DLSS 模式",
+   "DLSS モード",
+   "DLSS mode"
+  ],
+  "TSR 比例": [
+   "TSR 比例",
+   "TSR 比率",
+   "TSR scale"
+  ],
+  "质量": [
+   "品質",
+   "品質優先",
+   "Quality"
+  ],
+  "性能": [
+   "效能",
+   "速度優先",
+   "Performance"
+  ],
+  "帧率上限": [
+   "幀率上限",
+   "上限 FPS",
+   "FPS cap"
+  ],
+  "不限": [
+   "不限",
+   "無制限",
+   "Off"
+  ],
+  "垂直同步": [
+   "垂直同步",
+   "垂直同期",
+   "VSync"
+  ],
+  "关": [
+   "關",
+   "オフ",
+   "Off"
+  ],
+  "开启": [
+   "開啟",
+   "オン",
+   "On"
+  ],
+  "场景细节": [
+   "場景細節",
+   "シーンの詳細",
+   "Scene detail"
+  ],
+  "中": [
+   "中",
+   "中",
+   "Medium"
+  ],
+  "阴影": [
+   "陰影",
+   "影",
+   "Shadows"
+  ],
+  "全局光照": [
+   "全域光照",
+   "間接光",
+   "Indirect light"
+  ],
+  "反射": [
+   "反射",
+   "反射",
+   "Reflections"
+  ],
+  "纹理": [
+   "紋理",
+   "テクスチャ",
+   "Textures"
+  ],
+  "视距": [
+   "視距",
+   "描画距離",
+   "View distance"
+  ],
+  "植被": [
+   "植被",
+   "植生",
+   "Foliage"
+  ],
+  "特效": [
+   "特效",
+   "エフェクト",
+   "Effects"
+  ],
+  "后期处理": [
+   "後處理",
+   "ポスト処理",
+   "Post effects"
+  ],
+  "恢复默认": [
+   "恢復預設",
+   "初期設定",
+   "Reset"
+  ],
+  "应用": [
+   "套用",
+   "適用",
+   "Apply"
+  ],
+  "请在本地游戏里应用画质": [
+   "請在本地遊戲中套用畫質",
+   "ゲーム内で画質を設定してください",
+   "Apply in the local game"
+  ],
+  "当前分辨率不支持该档，已使用 TSR": [
+   "目前解析度不支援此模式，已改用 TSR",
+   "この解像度には対応していないため、TSR を使用します",
+   "This resolution uses TSR"
+  ],
+  "已应用画质设置": [
+   "已套用畫質設定",
+   "画質設定を適用しました",
+   "Graphics applied"
+  ],
+  "地图": [
+   "地圖",
+   "マップ",
+   "Map"
+  ],
+  "E   切换舞台": [
+   "E   切換舞台",
+   "E   ステージ変更",
+   "E   Switch stage"
+  ],
+  "传送   T": [
+   "傳送   T",
+   "移動   T",
+   "Travel   T"
+  ],
+  "四季与天气   B": [
+   "四季與天氣   B",
+   "四季と天気   B",
+   "Seasons & weather   B"
+  ],
+  "音乐   M": [
+   "音樂   M",
+   "音楽   M",
+   "Music   M"
+  ],
+  "时段   1–4": [
+   "時段   1–4",
+   "時間帯   1–4",
+   "Time of day   1–4"
+  ],
+  "关闭   Esc": [
+   "關閉   Esc",
+   "閉じる   Esc",
+   "Close   Esc"
+  ],
+  "设置   Esc": [
+   "設定   Esc",
+   "設定   Esc",
+   "Settings   Esc"
+  ],
+  "相机   C": [
+   "相機   C",
+   "カメラ   C",
+   "Camera   C"
+  ],
+  "自由相机": [
+   "自由相機",
+   "フリーカメラ",
+   "Free camera"
+  ],
+  "第一人称  V": [
+   "第一人稱  V",
+   "一人称  V",
+   "First person  V"
+  ],
+  "第三人称  V": [
+   "第三人稱  V",
+   "三人稱  V",
+   "Third person  V"
+  ],
+  "操控": [
+   "操作",
+   "操作",
+   "Control"
+  ],
+  "退出  X": [
+   "退出  X",
+   "戻る  X",
+   "Leave  X"
+  ],
+  "‹   角色": [
+   "‹   角色",
+   "‹   メンバー",
+   "‹   Members"
+  ],
+  "上一页": [
+   "上一頁",
+   "前へ",
+   "Previous"
+  ],
+  "下一页": [
+   "下一頁",
+   "次へ",
+   "Next"
+  ],
+  "姿势": [
+   "姿勢",
+   "ポーズ",
+   "Pose"
+  ],
+  "服装": [
+   "服裝",
+   "衣装",
+   "Outfit"
+  ],
+  "表情": [
+   "表情",
+   "表情",
+   "Expression"
+  ],
+  "请靠近校园人物": [
+   "請靠近校園人物",
+   "メンバーに近づいてください",
+   "Approach a member on campus"
+  ],
+  "输入编号，回车查找": [
+   "輸入編號，按 Enter 搜尋",
+   "番号を入力して検索",
+   "Search by number"
+  ],
+  "读取失败，请切换曲目": [
+   "讀取失敗，請切換曲目",
+   "読み込めません。曲を変更してください",
+   "Can’t open this track"
+  ],
+  "拍照超时": [
+   "拍照逾時",
+   "撮影がタイムアウトしました",
+   "Photo timed out"
+  ],
+  "正在这里": [
+   "正在這裡",
+   "現在地",
+   "You are here"
+  ],
+  "清空搜索": [
+   "清空搜尋",
+   "検索をクリア",
+   "Clear search"
+  ],
+  "没找到这个地点": [
+   "找不到這個地點",
+   "該当する場所がありません",
+   "No matching places"
+  ],
+  "复位": [
+   "重設",
+   "リセット",
+   "Reset"
+  ],
+  "嘴型": [
+   "嘴型",
+   "口の形",
+   "Mouth"
+  ],
+  "常用动作": [
+   "常用動作",
+   "よく使うポーズ",
+   "Favorites"
+  ],
+  "全部动作": [
+   "全部動作",
+   "全ポーズ",
+   "All poses"
+  ],
+  "跟随表情": [
+   "跟隨表情",
+   "表情に合わせる",
+   "Follow expression"
+  ],
+  "自然站立": [
+   "自然站立",
+   "自然に立つ",
+   "Standing"
+  ],
+  "上一个": [
+   "上一個",
+   "前へ",
+   "Previous"
+  ],
+  "下一个": [
+   "下一個",
+   "次へ",
+   "Next"
+  ],
+  "编号或关键词，如 06080": [
+   "編號或關鍵字，如 06080",
+   "番号またはキーワード (06080)",
+   "Search by keyword or ID (06080)"
+  ],
+  "恢复所有角色的默认服装、表情和姿势。": [
+   "恢復所有角色的預設服裝、表情和姿勢。",
+   "全員の衣装、表情、ポーズを初期設定に戻します。",
+   "Restore the default outfit, expression and pose for everyone."
+  ],
+  "全部角色复位": [
+   "重設所有角色",
+   "全員をリセット",
+   "Reset all members"
+  ],
+  " 套": [
+   " 套",
+   " 着",
+   " outfits"
+  ],
+  "舞台服": [
+   "舞台服",
+   "ステージ衣装",
+   "Stage"
+  ],
+  "练习及其他": [
+   "練習及其他",
+   "練習着など",
+   "Practice"
+  ],
+  "校服与运动服": [
+   "校服與運動服",
+   "制服・体操服",
+   "Uniforms"
+  ],
+  "日常服装": [
+   "日常服裝",
+   "私服",
+   "Everyday"
+  ],
+  "冬制服": [
+   "冬制服",
+   "冬制服",
+   "Winter uniform"
+  ],
+  "夏制服": [
+   "夏制服",
+   "夏制服",
+   "Summer uniform"
+  ],
+  "动作分类": [
+   "動作分類",
+   "ポーズ分類",
+   "Categories"
+  ],
+  "照片未保存": [
+   "相片未儲存",
+   "写真を保存できませんでした",
+   "Photo not saved"
+  ],
+  "照片已保存  ·  Screenshots": [
+   "相片已儲存  ·  Screenshots",
+   "写真を保存しました  ·  Screenshots",
+   "Photo saved  ·  Screenshots"
+  ]
+ }
+}
